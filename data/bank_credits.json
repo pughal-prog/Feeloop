@@ -1,0 +1,548 @@
+[
+ {
+  "utr": "N20440883050",
+  "date": "2026-12-06T08:51:00+05:30",
+  "amount": 140000,
+  "narration": "NEFT-IDIB000T012-SHANKAR VELAN-FEES",
+  "rail": "NEFT"
+ },
+ {
+  "utr": "U21655475994",
+  "date": "2026-12-17T15:43:00+05:30",
+  "amount": 81000,
+  "narration": "UPI/21655475994/SELVAMSUNDARAM/FEES 24IT001",
+  "rail": "UPI"
+ },
+ {
+  "utr": "U57823471523",
+  "date": "2026-12-02T11:53:00+05:30",
+  "amount": 90000,
+  "narration": "UPI/57823471523/SRVANANVELAN/COLLEGE FEE",
+  "rail": "UPI"
+ },
+ {
+  "utr": "N76311703959",
+  "date": "2026-12-16T12:25:00+05:30",
+  "amount": 80000,
+  "narration": "NEFT-CNRB0003344-SUBRAMANI PANDIAN-FEES 25IT001",
+  "rail": "NEFT"
+ },
+ {
+  "utr": "U13993582832",
+  "date": "2026-12-09T13:45:00+05:30",
+  "amount": 89985,
+  "narration": "UPI/13993582832/SHANKARRAMAN/FEES 25AD002",
+  "rail": "UPI"
+ },
+ {
+  "utr": "U69736159525",
+  "date": "2026-12-04T08:41:00+05:30",
+  "amount": 60000,
+  "narration": "UPI/69736159525/KRISHNANDURAI/26CE001 TUITION",
+  "rail": "UPI"
+ },
+ {
+  "utr": "U50918218975",
+  "date": "2026-12-05T09:41:00+05:30",
+  "amount": 75000,
+  "narration": "UPI/50918218975/RAVI/FEES",
+  "rail": "UPI"
+ },
+ {
+  "utr": "U61385870170",
+  "date": "2026-12-09T14:50:00+05:30",
+  "amount": 85000,
+  "narration": "UPI/61385870170/PALANI/FEES",
+  "rail": "UPI"
+ },
+ {
+  "utr": "N88097020356",
+  "date": "2026-12-17T10:30:00+05:30",
+  "amount": 65000,
+  "narration": "NEFT-HDFC0000456-SARAVANAN-FEES",
+  "rail": "NEFT"
+ },
+ {
+  "utr": "U32783940894",
+  "date": "2026-12-10T11:56:00+05:30",
+  "amount": 80000,
+  "narration": "UPI/32783940894/VELUNATESAN/23CS001",
+  "rail": "UPI"
+ },
+ {
+  "utr": "I79390876033",
+  "date": "2026-12-06T15:57:00+05:30",
+  "amount": 135000,
+  "narration": "IMPS/79390876033/JAYAKUMAR ARJUNAN/FEES",
+  "rail": "IMPS"
+ },
+ {
+  "utr": "U65483408041",
+  "date": "2026-12-06T13:51:00+05:30",
+  "amount": 75000,
+  "narration": "UPI/65483408041/PRAKASHPANDIAN/FEES 26EC040",
+  "rail": "UPI"
+ },
+ {
+  "utr": "N96303044900",
+  "date": "2026-12-12T20:48:00+05:30",
+  "amount": 84975,
+  "narration": "NEFT-CNRB0003344-RAVI SUNDARAM-FEES 25CS002",
+  "rail": "NEFT"
+ },
+ {
+  "utr": "I74062426796",
+  "date": "2026-12-02T09:34:00+05:30",
+  "amount": 75000,
+  "narration": "IMPS/74062426796/ILANGO GOPAL/25EC004 TUITION",
+  "rail": "IMPS"
+ },
+ {
+  "utr": "N48106431298",
+  "date": "2026-12-13T08:14:00+05:30",
+  "amount": 60000,
+  "narration": "NEFT-IDIB000T012-NIRMALA DEVI-FEES",
+  "rail": "NEFT"
+ },
+ {
+  "utr": "I30577309313",
+  "date": "2026-12-03T17:32:00+05:30",
+  "amount": 65000,
+  "narration": "IMPS/30577309313/K ARJUNAN/FEES",
+  "rail": "IMPS"
+ },
+ {
+  "utr": "I63411181212",
+  "date": "2026-12-14T13:00:00+05:30",
+  "amount": 85000,
+  "narration": "IMPS/63411181212/K JOSEPH/TRF",
+  "rail": "IMPS"
+ },
+ {
+  "utr": "U36155807956",
+  "date": "2026-12-11T18:35:00+05:30",
+  "amount": 60000,
+  "narration": "UPI/36155807956/SENTHILDURAI/25CE001",
+  "rail": "UPI"
+ },
+ {
+  "utr": "U23458727969",
+  "date": "2026-12-13T19:36:00+05:30",
+  "amount": 60000,
+  "narration": "UPI/23458727969/ELANGSWAMY/COLLEGE FEE",
+  "rail": "UPI"
+ },
+ {
+  "utr": "N07495328671",
+  "date": "2026-12-06T10:59:00+05:30",
+  "amount": 80000,
+  "narration": "NEFT-CNRB0003344-SELVAM NATESAN-COLLEGE FEE",
+  "rail": "NEFT"
+ },
+ {
+  "utr": "N93802789186",
+  "date": "2026-12-03T15:16:00+05:30",
+  "amount": 60000,
+  "narration": "NEFT-ICIC0002211-SUBRAMANI PONNUSAMY-FEES 23CE003",
+  "rail": "NEFT"
+ },
+ {
+  "utr": "I77711962114",
+  "date": "2026-12-06T15:48:00+05:30",
+  "amount": 65000,
+  "narration": "IMPS/77711962114/GANESAN PILLAI/FEES 25ME001",
+  "rail": "IMPS"
+ },
+ {
+  "utr": "N24066449081",
+  "date": "2026-12-08T08:14:00+05:30",
+  "amount": 170000,
+  "narration": "NEFT-IOBA0000789-VENKATESH RAJAN-FEES",
+  "rail": "NEFT"
+ },
+ {
+  "utr": "U76903325650",
+  "date": "2026-12-14T10:52:00+05:30",
+  "amount": 80000,
+  "narration": "UPI/76903325650/NATARAJANPILLAI/FEES",
+  "rail": "UPI"
+ },
+ {
+  "utr": "U21802474590",
+  "date": "2026-12-01T20:28:00+05:30",
+  "amount": 65000,
+  "narration": "UPI/21802474590/SURESHRAJAN/FEES 26CE005",
+  "rail": "UPI"
+ },
+ {
+  "utr": "N78502110897",
+  "date": "2026-12-12T11:06:00+05:30",
+  "amount": 80000,
+  "narration": "NEFT-HDFC0000456-VEU KUMAR-FEE SATHISH",
+  "rail": "NEFT"
+ },
+ {
+  "utr": "N85315125163",
+  "date": "2026-12-17T16:56:00+05:30",
+  "amount": 165000,
+  "narration": "NEFT-SBIN0001234-MURUGAN MARIMUTHU-FEES",
+  "rail": "NEFT"
+ },
+ {
+  "utr": "U23287058361",
+  "date": "2026-12-14T13:53:00+05:30",
+  "amount": 75000,
+  "narration": "UPI/23287058361/RAJAPONNUSAMY/FEES 26EC006",
+  "rail": "UPI"
+ },
+ {
+  "utr": "I50323558649",
+  "date": "2026-12-06T17:51:00+05:30",
+  "amount": 75000,
+  "narration": "IMPS/50323558649/SEKAR GOPAL/FEES 23EC005",
+  "rail": "IMPS"
+ },
+ {
+  "utr": "N83667507908",
+  "date": "2026-12-14T17:13:00+05:30",
+  "amount": 85000,
+  "narration": "NEFT-ICIC0002211-SEKAR ARJUNAN-FEES 25CS050",
+  "rail": "NEFT"
+ },
+ {
+  "utr": "N48547309253",
+  "date": "2026-12-08T15:31:00+05:30",
+  "amount": 95000,
+  "narration": "NEFT-ICIC0002211-MOHAN GOPAL-FEES 25AD005",
+  "rail": "NEFT"
+ },
+ {
+  "utr": "I77032550454",
+  "date": "2026-12-04T20:24:00+05:30",
+  "amount": 84985,
+  "narration": "IMPS/77032550454/KANNAN ARJUNAN/FEES 23CS002",
+  "rail": "IMPS"
+ },
+ {
+  "utr": "N64632146635",
+  "date": "2026-12-13T17:01:00+05:30",
+  "amount": 85000,
+  "narration": "NEFT-IDIB000T012-KRISHNAN PILLAI-FEES 26CS050",
+  "rail": "NEFT"
+ },
+ {
+  "utr": "I04983599132",
+  "date": "2026-12-02T18:13:00+05:30",
+  "amount": 65000,
+  "narration": "IMPS/04983599132/GANESAN SWAMY/FEES 26CE006",
+  "rail": "IMPS"
+ },
+ {
+  "utr": "U43874974724",
+  "date": "2026-12-15T11:03:00+05:30",
+  "amount": 85000,
+  "narration": "UPI/43874974724/ABUKUMAR/FEES",
+  "rail": "UPI"
+ },
+ {
+  "utr": "I05373598153",
+  "date": "2026-12-15T18:11:00+05:30",
+  "amount": 75000,
+  "narration": "IMPS/05373598153/MAN IDUAI/COLLEGE FEE",
+  "rail": "IMPS"
+ },
+ {
+  "utr": "N42076075275",
+  "date": "2026-12-14T11:11:00+05:30",
+  "amount": 59975,
+  "narration": "NEFT-HDFC0000456-SARAVANAN KUMAR-FEES 24CE009",
+  "rail": "NEFT"
+ },
+ {
+  "utr": "I81506157269",
+  "date": "2026-12-12T19:14:00+05:30",
+  "amount": 80000,
+  "narration": "IMPS/81506157269/PRAKASH RAMAN/FEES 25IT040",
+  "rail": "IMPS"
+ },
+ {
+  "utr": "N22245236604",
+  "date": "2026-12-02T13:57:00+05:30",
+  "amount": 85000,
+  "narration": "NEFT-IDIB000T012-ANBU DURAI-FEES 26CS007",
+  "rail": "NEFT"
+ },
+ {
+  "utr": "N11489676746",
+  "date": "2026-12-04T16:59:00+05:30",
+  "amount": 65000,
+  "narration": "NEFT-IOBA0000789-ARUMUGAM-FEES",
+  "rail": "NEFT"
+ },
+ {
+  "utr": "N74196849518",
+  "date": "2026-12-13T11:11:00+05:30",
+  "amount": 55000,
+  "narration": "NEFT-CNRB0003344-ELANGO ARJUNAN-26ME009",
+  "rail": "NEFT"
+ },
+ {
+  "utr": "N03513959255",
+  "date": "2026-12-01T14:38:00+05:30",
+  "amount": 65000,
+  "narration": "NEFT-ICIC0002211-GLOBAL EXPORTS-PAYMENT",
+  "rail": "NEFT"
+ },
+ {
+  "utr": "N38665203389",
+  "date": "2026-12-05T11:27:00+05:30",
+  "amount": 75000,
+  "narration": "NEFT-IDIB000T012-MOHAN PONNUSAMY-24EC004",
+  "rail": "NEFT"
+ },
+ {
+  "utr": "U60404951839",
+  "date": "2026-12-06T10:26:00+05:30",
+  "amount": 90000,
+  "narration": "UPI/60404951839/SARAVNAANMARIMUTHU/COLLEGE FEE",
+  "rail": "UPI"
+ },
+ {
+  "utr": "U78357419432",
+  "date": "2026-12-07T13:48:00+05:30",
+  "amount": 65000,
+  "narration": "UPI/78357419432/RAIVARJAN/FEES",
+  "rail": "UPI"
+ },
+ {
+  "utr": "N91532390853",
+  "date": "2026-12-03T15:44:00+05:30",
+  "amount": 60000,
+  "narration": "NEFT-SBIN0001234-PALANI ARUJNAN-COLLEGE FEE",
+  "rail": "NEFT"
+ },
+ {
+  "utr": "I13730207050",
+  "date": "2026-12-13T14:08:00+05:30",
+  "amount": 65000,
+  "narration": "IMPS/13730207050/RAJA/FEES",
+  "rail": "IMPS"
+ },
+ {
+  "utr": "N88110342817",
+  "date": "2026-12-03T16:16:00+05:30",
+  "amount": 85000,
+  "narration": "NEFT-IDIB000T012-ARUMUGAM KUMAR-FEES 23CS030",
+  "rail": "NEFT"
+ },
+ {
+  "utr": "I20893789846",
+  "date": "2026-12-07T17:55:00+05:30",
+  "amount": 80000,
+  "narration": "IMPS/20893789846/VENKATESH NATESAN/FEES",
+  "rail": "IMPS"
+ },
+ {
+  "utr": "I72434519965",
+  "date": "2026-12-13T20:16:00+05:30",
+  "amount": 77500,
+  "narration": "IMPS/72434519965/MURUGAN PANDIAN/FEES 26EC009",
+  "rail": "IMPS"
+ },
+ {
+  "utr": "N29507880276",
+  "date": "2026-12-09T21:38:00+05:30",
+  "amount": 90000,
+  "narration": "NEFT-HDFC0000456-MURUGAN VELAN-FEE SANJAY",
+  "rail": "NEFT"
+ },
+ {
+  "utr": "U25811759566",
+  "date": "2026-12-07T10:08:00+05:30",
+  "amount": 90000,
+  "narration": "UPI/25811759566/GLOBALEXPORTS/PAYMENT",
+  "rail": "UPI"
+ },
+ {
+  "utr": "N51629473577",
+  "date": "2026-12-17T20:17:00+05:30",
+  "amount": 85000,
+  "narration": "NEFT-HDFC0000456-CHANDRAN PANDIAN-FEES 23CS050",
+  "rail": "NEFT"
+ },
+ {
+  "utr": "I10482990089",
+  "date": "2026-12-17T11:06:00+05:30",
+  "amount": 65000,
+  "narration": "IMPS/10482990089/VELU DURAI/COLLEGE FEE",
+  "rail": "IMPS"
+ },
+ {
+  "utr": "N97815437876",
+  "date": "2026-12-04T20:09:00+05:30",
+  "amount": 84950,
+  "narration": "NEFT-IDIB000T012-ELANGO SUNDARAM-FEES 23CS006",
+  "rail": "NEFT"
+ },
+ {
+  "utr": "I11755694796",
+  "date": "2026-12-16T19:16:00+05:30",
+  "amount": 60000,
+  "narration": "IMPS/11755694796/CHANDRAN/FEES",
+  "rail": "IMPS"
+ },
+ {
+  "utr": "U75715134534",
+  "date": "2026-12-12T19:01:00+05:30",
+  "amount": 75000,
+  "narration": "UPI/75715134534/MANINATESAN/23EC010 TUITION",
+  "rail": "UPI"
+ },
+ {
+  "utr": "U32190781626",
+  "date": "2026-12-01T10:20:00+05:30",
+  "amount": 90000,
+  "narration": "UPI/32190781626/NATARAJANPANDIAN/25AD014",
+  "rail": "UPI"
+ },
+ {
+  "utr": "N90927634513",
+  "date": "2026-12-10T15:48:00+05:30",
+  "amount": 60000,
+  "narration": "NEFT-SBIN0001234-NATARAJANIYER-FEES",
+  "rail": "NEFT"
+ },
+ {
+  "utr": "I52516359122",
+  "date": "2026-12-04T20:13:00+05:30",
+  "amount": 65000,
+  "narration": "IMPS/52516359122/NATARAJAN DURAI/FEES 26ME031",
+  "rail": "IMPS"
+ },
+ {
+  "utr": "N52733215818",
+  "date": "2026-12-10T14:50:00+05:30",
+  "amount": 90000,
+  "narration": "NEFT-ICIC0002211-KANNN ARMAN-FEES",
+  "rail": "NEFT"
+ },
+ {
+  "utr": "I54634231374",
+  "date": "2026-12-07T13:03:00+05:30",
+  "amount": 90000,
+  "narration": "IMPS/54634231374/S KUMAR/FEES",
+  "rail": "IMPS"
+ },
+ {
+  "utr": "I73366700558",
+  "date": "2026-12-15T15:27:00+05:30",
+  "amount": 90000,
+  "narration": "IMPS/73366700558/V SWAMY/FEES",
+  "rail": "IMPS"
+ },
+ {
+  "utr": "N07439559126",
+  "date": "2026-12-10T11:01:00+05:30",
+  "amount": 80000,
+  "narration": "NEFT-HDFC0000456-SURESH GOPAL-FEES 26IT11",
+  "rail": "NEFT"
+ },
+ {
+  "utr": "I71977652621",
+  "date": "2026-12-05T20:28:00+05:30",
+  "amount": 85000,
+  "narration": "IMPS/71977652621/SEKAR PILLAI/FEES 23CS070",
+  "rail": "IMPS"
+ },
+ {
+  "utr": "U62094743421",
+  "date": "2026-12-05T19:03:00+05:30",
+  "amount": 60000,
+  "narration": "UPI/62094743421/ILANGOIYER/25CE014 TUITION",
+  "rail": "UPI"
+ },
+ {
+  "utr": "I63769185726",
+  "date": "2026-12-10T10:43:00+05:30",
+  "amount": 60000,
+  "narration": "IMPS/63769185726/J PANDIAN/FEES",
+  "rail": "IMPS"
+ },
+ {
+  "utr": "N67603037735",
+  "date": "2026-12-01T08:51:00+05:30",
+  "amount": 67500,
+  "narration": "NEFT-CNRB0003344-ARUMUGAM PILLAI-FEES 24ME007",
+  "rail": "NEFT"
+ },
+ {
+  "utr": "N46786128893",
+  "date": "2026-12-05T15:56:00+05:30",
+  "amount": 80000,
+  "narration": "NEFT-IDIB000T012-NIRMALA DEVI-FEES",
+  "rail": "NEFT"
+ },
+ {
+  "utr": "U00850410985",
+  "date": "2026-12-03T08:03:00+05:30",
+  "amount": 75000,
+  "narration": "UPI/00850410985/KJOSEPH/FEES",
+  "rail": "UPI"
+ },
+ {
+  "utr": "I38659425960",
+  "date": "2026-12-04T16:31:00+05:30",
+  "amount": 80000,
+  "narration": "IMPS/38659425960/SUBRAMANI ARJUNAN/23IT006 TUITION",
+  "rail": "IMPS"
+ },
+ {
+  "utr": "N93700079148",
+  "date": "2026-12-10T08:35:00+05:30",
+  "amount": 85000,
+  "narration": "NEFT-IOBA0000789-SEKARI YER-COLLEGE FEE",
+  "rail": "NEFT"
+ },
+ {
+  "utr": "N18485663879",
+  "date": "2026-12-17T17:18:00+05:30",
+  "amount": 75000,
+  "narration": "NEFT-IDIB000T012-RAVI PANDIAN-FEES",
+  "rail": "NEFT"
+ },
+ {
+  "utr": "I83161032173",
+  "date": "2026-12-09T10:35:00+05:30",
+  "amount": 85000,
+  "narration": "IMPS/83161032173/VELU RAJAN/FEES 25CS041",
+  "rail": "IMPS"
+ },
+ {
+  "utr": "N49383666944",
+  "date": "2026-12-08T13:06:00+05:30",
+  "amount": 135000,
+  "narration": "NEFT-CNRB0003344-GANESAN NATESAN-FEES",
+  "rail": "NEFT"
+ },
+ {
+  "utr": "I03651897428",
+  "date": "2026-12-16T08:19:00+05:30",
+  "amount": 59975,
+  "narration": "IMPS/03651897428/SUBRAMANI MARIMUTHU/FEES 25CE015",
+  "rail": "IMPS"
+ },
+ {
+  "utr": "U95058021162",
+  "date": "2026-12-09T20:14:00+05:30",
+  "amount": 84985,
+  "narration": "UPI/95058021162/KANNANRAJAN/FEES 26CS011",
+  "rail": "UPI"
+ },
+ {
+  "utr": "I57852585463",
+  "date": "2026-12-16T13:43:00+05:30",
+  "amount": 125000,
+  "narration": "IMPS/57852585463/BALAJI GOPAL/FEES",
+  "rail": "IMPS"
+ }
+]

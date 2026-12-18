@@ -1,0 +1,477 @@
+{
+ "summary": {
+  "receipts": 326,
+  "elapsed_sec": 2.086,
+  "decide_sec": 0.158,
+  "throughput_per_min": 9376,
+  "by_action": {
+   "NO_ACTION": 165,
+   "ADJUST": 11,
+   "RECORD": 96,
+   "RECORD_AND_ADJUST_EXCESS": 10,
+   "REFUND": 4,
+   "CAPTURE_AND_RECORD": 2,
+   "LET_AUTO_REFUND": 3,
+   "RECORD_PARTIAL": 12,
+   "SPLIT_SIBLINGS": 6,
+   "ESCALATE": 17
+  },
+  "rupees_by_action": {
+   "NO_ACTION": 11305000.0,
+   "ADJUST": 840000.0,
+   "RECORD": 6790000.0,
+   "RECORD_AND_ADJUST_EXCESS": 796500.0,
+   "REFUND": 265000.0,
+   "CAPTURE_AND_RECORD": 125000.0,
+   "LET_AUTO_REFUND": 240000.0,
+   "RECORD_PARTIAL": 894830.0,
+   "SPLIT_SIBLINGS": 870000.0,
+   "ESCALATE": 1240000.0
+  },
+  "by_execution_status": {
+   "NO_OP": 168,
+   "DONE": 130,
+   "PENDING_APPROVAL": 10,
+   "FAILED": 1,
+   "ESCALATED": 17
+  },
+  "rupees_recorded_that_ledger_missed": 8554830.0,
+  "rupees_cleared_from_suspense": 5619830.0,
+  "rupees_duplicate_or_excess_found": 1396500.0,
+  "rupees_refunded": 0,
+  "refunds_pending_approval": 10,
+  "rupees_pending_approval": 265000.0,
+  "escalations": 18,
+  "parents_debited_without_receipt_over_sla": 46,
+  "gateway": "mock",
+  "gateway_calls": 4,
+  "llm": {
+   "enabled": false,
+   "calls": 0,
+   "failures": 0
+  },
+  "policy": {
+   "institution": "Demo Engineering College, Chennai",
+   "duplicate_resolution": "adjust_if_future_due_else_refund",
+   "auto_refund_limit_inr": 50000.0,
+   "max_refund_total_per_run_inr": 1500000,
+   "min_identification_confidence": 0.85,
+   "min_identification_margin": 0.08,
+   "amount_tolerance_inr": 1,
+   "late_auth": "capture_if_unpaid_else_let_auto_refund",
+   "refundable_sources": [
+    "razorpay"
+   ],
+   "max_execution_errors_before_halt": 5,
+   "debit_confirmation_sla_days": 5
+  },
+  "run_id": "run_c15f5323c7"
+ },
+ "evaluation": {
+  "receipts_scored": 326,
+  "decision_accuracy": 0.9969,
+  "identification_accuracy": 0.9967,
+  "soft_matches": {
+   "count": 29,
+   "correct": 29
+  },
+  "money_safety": {
+   "rupees_wrongly_refunded": 0,
+   "rupees_posted_to_wrong_student": 0,
+   "rupees_of_duplicates_missed": 0
+  },
+  "per_action": {
+   "NO_ACTION": {
+    "support": 165,
+    "precision": 1.0,
+    "recall": 1.0
+   },
+   "RECORD": {
+    "support": 97,
+    "precision": 1.0,
+    "recall": 0.99
+   },
+   "RECORD_PARTIAL": {
+    "support": 12,
+    "precision": 1.0,
+    "recall": 1.0
+   },
+   "CAPTURE_AND_RECORD": {
+    "support": 2,
+    "precision": 1.0,
+    "recall": 1.0
+   },
+   "LET_AUTO_REFUND": {
+    "support": 3,
+    "precision": 1.0,
+    "recall": 1.0
+   },
+   "ADJUST": {
+    "support": 11,
+    "precision": 1.0,
+    "recall": 1.0
+   },
+   "REFUND": {
+    "support": 4,
+    "precision": 1.0,
+    "recall": 1.0
+   },
+   "RECORD_AND_ADJUST_EXCESS": {
+    "support": 10,
+    "precision": 1.0,
+    "recall": 1.0
+   },
+   "SPLIT_SIBLINGS": {
+    "support": 6,
+    "precision": 1.0,
+    "recall": 1.0
+   },
+   "ESCALATE": {
+    "support": 16,
+    "precision": 0.941,
+    "recall": 1.0
+   }
+  },
+  "by_scenario": {
+   "ambiguous_name": {
+    "correct": 6,
+    "total": 6
+   },
+   "bank_charges": {
+    "correct": 7,
+    "total": 7
+   },
+   "bank_name": {
+    "correct": 12,
+    "total": 12
+   },
+   "bank_roll": {
+    "correct": 14,
+    "total": 14
+   },
+   "clean_counter": {
+    "correct": 19,
+    "total": 19
+   },
+   "clean_online": {
+    "correct": 73,
+    "total": 73
+   },
+   "dup_counter_online": {
+    "correct": 20,
+    "total": 20
+   },
+   "dup_online_twice": {
+    "correct": 10,
+    "total": 10
+   },
+   "failed_then_success": {
+    "correct": 20,
+    "total": 20
+   },
+   "hostel_clean": {
+    "correct": 37,
+    "total": 37
+   },
+   "hostel_missed_webhook": {
+    "correct": 15,
+    "total": 15
+   },
+   "initials_name": {
+    "correct": 4,
+    "total": 4
+   },
+   "late_auth_paid": {
+    "correct": 6,
+    "total": 6
+   },
+   "late_auth_unpaid": {
+    "correct": 2,
+    "total": 2
+   },
+   "missed_webhook": {
+    "correct": 27,
+    "total": 27
+   },
+   "overpay_bank": {
+    "correct": 6,
+    "total": 6
+   },
+   "overpay_link": {
+    "correct": 4,
+    "total": 4
+   },
+   "qr_name": {
+    "correct": 7,
+    "total": 7
+   },
+   "qr_phone": {
+    "correct": 5,
+    "total": 5
+   },
+   "roll_typo": {
+    "correct": 10,
+    "total": 10
+   },
+   "sibling_combined": {
+    "correct": 6,
+    "total": 6
+   },
+   "two_typos": {
+    "correct": 4,
+    "total": 5
+   },
+   "underpay": {
+    "correct": 5,
+    "total": 5
+   },
+   "unidentifiable": {
+    "correct": 6,
+    "total": 6
+   }
+  },
+  "confusion": {
+   "SPLIT_SIBLINGS": {
+    "SPLIT_SIBLINGS": 6
+   },
+   "RECORD_AND_ADJUST_EXCESS": {
+    "RECORD_AND_ADJUST_EXCESS": 10
+   },
+   "NO_ACTION": {
+    "NO_ACTION": 165
+   },
+   "ADJUST": {
+    "ADJUST": 11
+   },
+   "RECORD": {
+    "RECORD": 96,
+    "ESCALATE": 1
+   },
+   "RECORD_PARTIAL": {
+    "RECORD_PARTIAL": 12
+   },
+   "ESCALATE": {
+    "ESCALATE": 16
+   },
+   "REFUND": {
+    "REFUND": 4
+   },
+   "CAPTURE_AND_RECORD": {
+    "CAPTURE_AND_RECORD": 2
+   },
+   "LET_AUTO_REFUND": {
+    "LET_AUTO_REFUND": 3
+   }
+  },
+  "errors": [
+   {
+    "ref": "U78357419432",
+    "scenario": "two_typos",
+    "expected": "RECORD",
+    "got": "ESCALATE",
+    "true_student": "26ME011",
+    "got_student": null,
+    "method": "unidentified",
+    "evidence": "Best match 0.81, runner-up 0.72: not confident enough"
+   }
+  ],
+  "unresolved_exceptions": [
+   {
+    "ref": "pay_rCpKMPJWnnufaW",
+    "amount": 60000.0,
+    "action": "REFUND",
+    "status": "PENDING_APPROVAL",
+    "why": "Refund of \u20b960,000 waiting for approval: \u20b960,000 is above the auto-refund limit of \u20b950,000."
+   },
+   {
+    "ref": "pay_e6uaYTM47SNkgD",
+    "amount": 60000.0,
+    "action": "REFUND",
+    "status": "PENDING_APPROVAL",
+    "why": "Refund of \u20b960,000 waiting for approval: \u20b960,000 is above the auto-refund limit of \u20b950,000."
+   },
+   {
+    "ref": "pay_6pUND4YrJNwMZw",
+    "amount": 80000.0,
+    "action": "REFUND",
+    "status": "PENDING_APPROVAL",
+    "why": "Refund of \u20b980,000 waiting for approval: \u20b980,000 is above the auto-refund limit of \u20b950,000."
+   },
+   {
+    "ref": "pay_7OD4HeurTZBWhs",
+    "amount": 65000.0,
+    "action": "CAPTURE_AND_RECORD",
+    "status": "FAILED",
+    "why": "Gateway error: BAD_REQUEST_ERROR: capture not allowed for pay_7OD4HeurTZBWhs (simulated). Escalated to accounts; nothing was changed."
+   },
+   {
+    "ref": "pay_9RzcRyJqqZSItf",
+    "amount": 65000.0,
+    "action": "REFUND",
+    "status": "PENDING_APPROVAL",
+    "why": "Refund of \u20b965,000 waiting for approval: \u20b965,000 is above the auto-refund limit of \u20b950,000."
+   },
+   {
+    "ref": "N20440883050",
+    "amount": 140000.0,
+    "action": "SPLIT_SIBLINGS",
+    "status": "PENDING_APPROVAL",
+    "why": "Split proposed. Waiting for the parent or accounts to confirm."
+   },
+   {
+    "ref": "U50918218975",
+    "amount": 75000.0,
+    "action": "ESCALATE",
+    "status": "ESCALATED",
+    "why": "Added to the accounts review queue."
+   },
+   {
+    "ref": "U61385870170",
+    "amount": 85000.0,
+    "action": "ESCALATE",
+    "status": "ESCALATED",
+    "why": "Added to the accounts review queue."
+   },
+   {
+    "ref": "N88097020356",
+    "amount": 65000.0,
+    "action": "ESCALATE",
+    "status": "ESCALATED",
+    "why": "Added to the accounts review queue."
+   },
+   {
+    "ref": "I79390876033",
+    "amount": 135000.0,
+    "action": "SPLIT_SIBLINGS",
+    "status": "PENDING_APPROVAL",
+    "why": "Split proposed. Waiting for the parent or accounts to confirm."
+   },
+   {
+    "ref": "N48106431298",
+    "amount": 60000.0,
+    "action": "ESCALATE",
+    "status": "ESCALATED",
+    "why": "Added to the accounts review queue."
+   },
+   {
+    "ref": "I30577309313",
+    "amount": 65000.0,
+    "action": "ESCALATE",
+    "status": "ESCALATED",
+    "why": "Added to the accounts review queue."
+   },
+   {
+    "ref": "I63411181212",
+    "amount": 85000.0,
+    "action": "ESCALATE",
+    "status": "ESCALATED",
+    "why": "Added to the accounts review queue."
+   },
+   {
+    "ref": "N24066449081",
+    "amount": 170000.0,
+    "action": "SPLIT_SIBLINGS",
+    "status": "PENDING_APPROVAL",
+    "why": "Split proposed. Waiting for the parent or accounts to confirm."
+   },
+   {
+    "ref": "N85315125163",
+    "amount": 165000.0,
+    "action": "SPLIT_SIBLINGS",
+    "status": "PENDING_APPROVAL",
+    "why": "Split proposed. Waiting for the parent or accounts to confirm."
+   },
+   {
+    "ref": "N11489676746",
+    "amount": 65000.0,
+    "action": "ESCALATE",
+    "status": "ESCALATED",
+    "why": "Added to the accounts review queue."
+   },
+   {
+    "ref": "N03513959255",
+    "amount": 65000.0,
+    "action": "ESCALATE",
+    "status": "ESCALATED",
+    "why": "Added to the accounts review queue."
+   },
+   {
+    "ref": "U78357419432",
+    "amount": 65000.0,
+    "action": "ESCALATE",
+    "status": "ESCALATED",
+    "why": "Added to the accounts review queue."
+   },
+   {
+    "ref": "I13730207050",
+    "amount": 65000.0,
+    "action": "ESCALATE",
+    "status": "ESCALATED",
+    "why": "Added to the accounts review queue."
+   },
+   {
+    "ref": "U25811759566",
+    "amount": 90000.0,
+    "action": "ESCALATE",
+    "status": "ESCALATED",
+    "why": "Added to the accounts review queue."
+   },
+   {
+    "ref": "I11755694796",
+    "amount": 60000.0,
+    "action": "ESCALATE",
+    "status": "ESCALATED",
+    "why": "Added to the accounts review queue."
+   },
+   {
+    "ref": "I54634231374",
+    "amount": 90000.0,
+    "action": "ESCALATE",
+    "status": "ESCALATED",
+    "why": "Added to the accounts review queue."
+   },
+   {
+    "ref": "I73366700558",
+    "amount": 90000.0,
+    "action": "ESCALATE",
+    "status": "ESCALATED",
+    "why": "Added to the accounts review queue."
+   },
+   {
+    "ref": "I63769185726",
+    "amount": 60000.0,
+    "action": "ESCALATE",
+    "status": "ESCALATED",
+    "why": "Added to the accounts review queue."
+   },
+   {
+    "ref": "N46786128893",
+    "amount": 80000.0,
+    "action": "ESCALATE",
+    "status": "ESCALATED",
+    "why": "Added to the accounts review queue."
+   },
+   {
+    "ref": "U00850410985",
+    "amount": 75000.0,
+    "action": "ESCALATE",
+    "status": "ESCALATED",
+    "why": "Added to the accounts review queue."
+   },
+   {
+    "ref": "N49383666944",
+    "amount": 135000.0,
+    "action": "SPLIT_SIBLINGS",
+    "status": "PENDING_APPROVAL",
+    "why": "Split proposed. Waiting for the parent or accounts to confirm."
+   },
+   {
+    "ref": "I57852585463",
+    "amount": 125000.0,
+    "action": "SPLIT_SIBLINGS",
+    "status": "PENDING_APPROVAL",
+    "why": "Split proposed. Waiting for the parent or accounts to confirm."
+   }
+  ]
+ }
+}

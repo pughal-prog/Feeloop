@@ -1,0 +1,15 @@
+{
+  "institution": "Demo Engineering College, Chennai",
+  "duplicate_resolution": "adjust_if_future_due_else_refund",
+  "auto_refund_limit_inr": 50000.0,
+  "max_refund_total_per_run_inr": 1500000,
+  "min_identification_confidence": 0.85,
+  "min_identification_margin": 0.08,
+  "amount_tolerance_inr": 1,
+  "late_auth": "capture_if_unpaid_else_let_auto_refund",
+  "refundable_sources": [
+    "razorpay"
+  ],
+  "max_execution_errors_before_halt": 5,
+  "debit_confirmation_sla_days": 5
+}

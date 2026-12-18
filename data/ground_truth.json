@@ -1,0 +1,2634 @@
+[
+ {
+  "source": "bank",
+  "ref": "N20440883050",
+  "true_student_id": "26ME001",
+  "true_demand_id": "D-26ME001-TUI-EVEN-2026-27",
+  "expected_action": "SPLIT_SIBLINGS",
+  "scenario": "sibling_combined",
+  "expected_splits": [
+   "26EC015",
+   "26ME001"
+  ]
+ },
+ {
+  "source": "bank",
+  "ref": "U21655475994",
+  "true_student_id": "24IT001",
+  "true_demand_id": "D-24IT001-TUI-EVEN-2026-27",
+  "expected_action": "RECORD_AND_ADJUST_EXCESS",
+  "scenario": "overpay_bank"
+ },
+ {
+  "source": "razorpay",
+  "ref": "pay_Iuxg5K1ONlN25R",
+  "true_student_id": "26AD001",
+  "true_demand_id": "D-26AD001-TUI-EVEN-2026-27",
+  "expected_action": "NO_ACTION",
+  "scenario": "dup_online_twice"
+ },
+ {
+  "source": "razorpay",
+  "ref": "pay_rHa77WqyRocB9y",
+  "true_student_id": "26AD001",
+  "true_demand_id": "D-26AD001-TUI-EVEN-2026-27",
+  "expected_action": "ADJUST",
+  "scenario": "dup_online_twice"
+ },
+ {
+  "source": "razorpay",
+  "ref": "pay_gnS3v8cpIfuZbk",
+  "true_student_id": "25AD001",
+  "true_demand_id": "D-25AD001-TUI-EVEN-2026-27",
+  "expected_action": "NO_ACTION",
+  "scenario": "clean_online"
+ },
+ {
+  "source": "razorpay",
+  "ref": "pay_RKJHcH4ayZjqBz",
+  "true_student_id": "26ME002",
+  "true_demand_id": "D-26ME002-TUI-EVEN-2026-27",
+  "expected_action": "NO_ACTION",
+  "scenario": "clean_online"
+ },
+ {
+  "source": "razorpay",
+  "ref": "pay_fvqtOgMSQdQDwR",
+  "true_student_id": "26ME002",
+  "true_demand_id": "D-26ME002-HOS-EVEN-2026-27",
+  "expected_action": "NO_ACTION",
+  "scenario": "hostel_clean"
+ },
+ {
+  "source": "bank",
+  "ref": "U57823471523",
+  "true_student_id": "24AD001",
+  "true_demand_id": "D-24AD001-TUI-EVEN-2026-27",
+  "expected_action": "RECORD",
+  "scenario": "two_typos"
+ },
+ {
+  "source": "razorpay",
+  "ref": "pay_MAzuBkY5t1EBHb",
+  "true_student_id": "25EC001",
+  "true_demand_id": "D-25EC001-TUI-EVEN-2026-27",
+  "expected_action": "NO_ACTION",
+  "scenario": "clean_online"
+ },
+ {
+  "source": "razorpay",
+  "ref": "pay_rgNLv5a5A1hjlV",
+  "true_student_id": "25EC001",
+  "true_demand_id": "D-25EC001-HOS-EVEN-2026-27",
+  "expected_action": "RECORD",
+  "scenario": "hostel_missed_webhook"
+ },
+ {
+  "source": "bank",
+  "ref": "N76311703959",
+  "true_student_id": "25IT001",
+  "true_demand_id": "D-25IT001-TUI-EVEN-2026-27",
+  "expected_action": "RECORD",
+  "scenario": "bank_roll"
+ },
+ {
+  "source": "razorpay",
+  "ref": "pay_8aDGyS9h2kK6BW",
+  "true_student_id": "26IT001",
+  "true_demand_id": "D-26IT001-TUI-EVEN-2026-27",
+  "expected_action": "RECORD_AND_ADJUST_EXCESS",
+  "scenario": "overpay_link"
+ },
+ {
+  "source": "razorpay",
+  "ref": "pay_RoupX8qb6pOrCT",
+  "true_student_id": "26EC001",
+  "true_demand_id": "D-26EC001-TUI-EVEN-2026-27",
+  "expected_action": "NO_ACTION",
+  "scenario": "clean_online"
+ },
+ {
+  "source": "razorpay",
+  "ref": "pay_sNUEb1IxkeDSOd",
+  "true_student_id": "25IT002",
+  "true_demand_id": "D-25IT002-TUI-EVEN-2026-27",
+  "expected_action": "NO_ACTION",
+  "scenario": "clean_online"
+ },
+ {
+  "source": "bank",
+  "ref": "U13993582832",
+  "true_student_id": "25AD002",
+  "true_demand_id": "D-25AD002-TUI-EVEN-2026-27",
+  "expected_action": "RECORD_PARTIAL",
+  "scenario": "bank_charges"
+ },
+ {
+  "source": "counter",
+  "ref": "CR-00001",
+  "true_student_id": "23IT001",
+  "true_demand_id": "D-23IT001-TUI-EVEN-2026-27",
+  "expected_action": "NO_ACTION",
+  "scenario": "clean_counter"
+ },
+ {
+  "source": "razorpay",
+  "ref": "pay_FFeA9rpPwqdGY2",
+  "true_student_id": "26AD002",
+  "true_demand_id": "D-26AD002-TUI-EVEN-2026-27",
+  "expected_action": "RECORD",
+  "scenario": "qr_phone"
+ },
+ {
+  "source": "bank",
+  "ref": "U69736159525",
+  "true_student_id": "26CE001",
+  "true_demand_id": "D-26CE001-TUI-EVEN-2026-27",
+  "expected_action": "RECORD",
+  "scenario": "bank_roll"
+ },
+ {
+  "source": "razorpay",
+  "ref": "pay_cfTLUxpq4ZOKko",
+  "true_student_id": "26CE002",
+  "true_demand_id": "D-26CE002-TUI-EVEN-2026-27",
+  "expected_action": "RECORD",
+  "scenario": "missed_webhook"
+ },
+ {
+  "source": "bank",
+  "ref": "U50918218975",
+  "true_student_id": "26EC002",
+  "true_demand_id": "D-26EC002-TUI-EVEN-2026-27",
+  "expected_action": "ESCALATE",
+  "scenario": "ambiguous_name"
+ },
+ {
+  "source": "razorpay",
+  "ref": "pay_XDxafsxXr4oI5O",
+  "true_student_id": "26CE003",
+  "true_demand_id": "D-26CE003-TUI-EVEN-2026-27",
+  "expected_action": "NO_ACTION",
+  "scenario": "clean_online"
+ },
+ {
+  "source": "bank",
+  "ref": "U61385870170",
+  "true_student_id": "26CS001",
+  "true_demand_id": "D-26CS001-TUI-EVEN-2026-27",
+  "expected_action": "ESCALATE",
+  "scenario": "ambiguous_name"
+ },
+ {
+  "source": "razorpay",
+  "ref": "pay_4yx1RR369aBuyY",
+  "true_student_id": "23IT002",
+  "true_demand_id": "D-23IT002-TUI-EVEN-2026-27",
+  "expected_action": "RECORD",
+  "scenario": "missed_webhook"
+ },
+ {
+  "source": "counter",
+  "ref": "CR-00002",
+  "true_student_id": "26IT002",
+  "true_demand_id": "D-26IT002-TUI-EVEN-2026-27",
+  "expected_action": "NO_ACTION",
+  "scenario": "clean_counter"
+ },
+ {
+  "source": "razorpay",
+  "ref": "pay_hGQNWebXAw0J3b",
+  "true_student_id": "26EC003",
+  "true_demand_id": "D-26EC003-TUI-EVEN-2026-27",
+  "expected_action": "RECORD",
+  "scenario": "missed_webhook"
+ },
+ {
+  "source": "razorpay",
+  "ref": "pay_J56WwF8hEsfUEx",
+  "true_student_id": "26EC003",
+  "true_demand_id": "D-26EC003-HOS-EVEN-2026-27",
+  "expected_action": "NO_ACTION",
+  "scenario": "hostel_clean"
+ },
+ {
+  "source": "razorpay",
+  "ref": "pay_LK6Bki6uKBY24q",
+  "true_student_id": "24CE001",
+  "true_demand_id": "D-24CE001-TUI-EVEN-2026-27",
+  "expected_action": "RECORD",
+  "scenario": "qr_name"
+ },
+ {
+  "source": "razorpay",
+  "ref": "pay_9F5L32rdEO4Gjq",
+  "true_student_id": "25CS001",
+  "true_demand_id": "D-25CS001-TUI-EVEN-2026-27",
+  "expected_action": "NO_ACTION",
+  "scenario": "clean_online"
+ },
+ {
+  "source": "razorpay",
+  "ref": "pay_L02gYflf2UoYXd",
+  "true_student_id": "24CE002",
+  "true_demand_id": "D-24CE002-TUI-EVEN-2026-27",
+  "expected_action": "NO_ACTION",
+  "scenario": "clean_online"
+ },
+ {
+  "source": "razorpay",
+  "ref": "pay_YiJDKJ1zip7VzT",
+  "true_student_id": "26CE004",
+  "true_demand_id": "D-26CE004-TUI-EVEN-2026-27",
+  "expected_action": "NO_ACTION",
+  "scenario": "clean_online"
+ },
+ {
+  "source": "bank",
+  "ref": "N88097020356",
+  "true_student_id": "23ME001",
+  "true_demand_id": "D-23ME001-TUI-EVEN-2026-27",
+  "expected_action": "ESCALATE",
+  "scenario": "ambiguous_name"
+ },
+ {
+  "source": "bank",
+  "ref": "U32783940894",
+  "true_student_id": "23CS001",
+  "true_demand_id": "D-23CS001-TUI-EVEN-2026-27",
+  "expected_action": "RECORD_PARTIAL",
+  "scenario": "underpay"
+ },
+ {
+  "source": "razorpay",
+  "ref": "pay_zicuBBrdwMvwym",
+  "true_student_id": "26CS002",
+  "true_demand_id": "D-26CS002-TUI-EVEN-2026-27",
+  "expected_action": "NO_ACTION",
+  "scenario": "failed_then_success"
+ },
+ {
+  "source": "razorpay",
+  "ref": "pay_yLQiXRByQkNzM5",
+  "true_student_id": "26CS002",
+  "true_demand_id": "D-26CS002-TUI-EVEN-2026-27",
+  "expected_action": "RECORD",
+  "scenario": "failed_then_success"
+ },
+ {
+  "source": "bank",
+  "ref": "I79390876033",
+  "true_student_id": "25EC003",
+  "true_demand_id": "D-25EC003-TUI-EVEN-2026-27",
+  "expected_action": "SPLIT_SIBLINGS",
+  "scenario": "sibling_combined",
+  "expected_splits": [
+   "25CE016",
+   "25EC003"
+  ]
+ },
+ {
+  "source": "bank",
+  "ref": "U65483408041",
+  "true_student_id": "26EC004",
+  "true_demand_id": "D-26EC004-TUI-EVEN-2026-27",
+  "expected_action": "RECORD",
+  "scenario": "roll_typo"
+ },
+ {
+  "source": "razorpay",
+  "ref": "pay_3hrhbncL8resMf",
+  "true_student_id": "26EC004",
+  "true_demand_id": "D-26EC004-HOS-EVEN-2026-27",
+  "expected_action": "NO_ACTION",
+  "scenario": "hostel_clean"
+ },
+ {
+  "source": "bank",
+  "ref": "N96303044900",
+  "true_student_id": "25CS002",
+  "true_demand_id": "D-25CS002-TUI-EVEN-2026-27",
+  "expected_action": "RECORD_PARTIAL",
+  "scenario": "bank_charges"
+ },
+ {
+  "source": "bank",
+  "ref": "I74062426796",
+  "true_student_id": "25EC004",
+  "true_demand_id": "D-25EC004-TUI-EVEN-2026-27",
+  "expected_action": "RECORD",
+  "scenario": "bank_roll"
+ },
+ {
+  "source": "counter",
+  "ref": "CR-00003",
+  "true_student_id": "23CE001",
+  "true_demand_id": "D-23CE001-TUI-EVEN-2026-27",
+  "expected_action": "NO_ACTION",
+  "scenario": "dup_counter_online"
+ },
+ {
+  "source": "razorpay",
+  "ref": "pay_rCpKMPJWnnufaW",
+  "true_student_id": "23CE001",
+  "true_demand_id": "D-23CE001-TUI-EVEN-2026-27",
+  "expected_action": "REFUND",
+  "scenario": "dup_counter_online"
+ },
+ {
+  "source": "razorpay",
+  "ref": "pay_a3u84u2IWHuJlk",
+  "true_student_id": "23CE001",
+  "true_demand_id": "D-23CE001-HOS-EVEN-2026-27",
+  "expected_action": "RECORD",
+  "scenario": "hostel_missed_webhook"
+ },
+ {
+  "source": "bank",
+  "ref": "N48106431298",
+  "true_student_id": null,
+  "true_demand_id": null,
+  "expected_action": "ESCALATE",
+  "scenario": "unidentifiable"
+ },
+ {
+  "source": "counter",
+  "ref": "CR-00004",
+  "true_student_id": "24AD002",
+  "true_demand_id": "D-24AD002-TUI-EVEN-2026-27",
+  "expected_action": "NO_ACTION",
+  "scenario": "dup_counter_online"
+ },
+ {
+  "source": "razorpay",
+  "ref": "pay_EawfggBHuIT2JC",
+  "true_student_id": "24AD002",
+  "true_demand_id": "D-24AD002-TUI-EVEN-2026-27",
+  "expected_action": "ADJUST",
+  "scenario": "dup_counter_online"
+ },
+ {
+  "source": "razorpay",
+  "ref": "pay_3Xr7tdfFkUkdIM",
+  "true_student_id": "24AD002",
+  "true_demand_id": "D-24AD002-HOS-EVEN-2026-27",
+  "expected_action": "NO_ACTION",
+  "scenario": "hostel_clean"
+ },
+ {
+  "source": "razorpay",
+  "ref": "pay_SRPTThN8rSj0iB",
+  "true_student_id": "26CS003",
+  "true_demand_id": "D-26CS003-TUI-EVEN-2026-27",
+  "expected_action": "NO_ACTION",
+  "scenario": "clean_online"
+ },
+ {
+  "source": "razorpay",
+  "ref": "pay_w3fHiebkLz2QUD",
+  "true_student_id": "23EC001",
+  "true_demand_id": "D-23EC001-TUI-EVEN-2026-27",
+  "expected_action": "NO_ACTION",
+  "scenario": "clean_online"
+ },
+ {
+  "source": "razorpay",
+  "ref": "pay_6Aadz28z8y72co",
+  "true_student_id": "23EC001",
+  "true_demand_id": "D-23EC001-HOS-EVEN-2026-27",
+  "expected_action": "RECORD",
+  "scenario": "hostel_missed_webhook"
+ },
+ {
+  "source": "bank",
+  "ref": "I30577309313",
+  "true_student_id": "26ME004",
+  "true_demand_id": "D-26ME004-TUI-EVEN-2026-27",
+  "expected_action": "ESCALATE",
+  "scenario": "initials_name"
+ },
+ {
+  "source": "bank",
+  "ref": "I63411181212",
+  "true_student_id": null,
+  "true_demand_id": null,
+  "expected_action": "ESCALATE",
+  "scenario": "unidentifiable"
+ },
+ {
+  "source": "bank",
+  "ref": "U36155807956",
+  "true_student_id": "25CE001",
+  "true_demand_id": "D-25CE001-TUI-EVEN-2026-27",
+  "expected_action": "RECORD",
+  "scenario": "bank_roll"
+ },
+ {
+  "source": "razorpay",
+  "ref": "pay_8lwdGnqmYYoeZ0",
+  "true_student_id": "24AD003",
+  "true_demand_id": "D-24AD003-TUI-EVEN-2026-27",
+  "expected_action": "NO_ACTION",
+  "scenario": "clean_online"
+ },
+ {
+  "source": "bank",
+  "ref": "U23458727969",
+  "true_student_id": "25CE002",
+  "true_demand_id": "D-25CE002-TUI-EVEN-2026-27",
+  "expected_action": "RECORD",
+  "scenario": "bank_name"
+ },
+ {
+  "source": "razorpay",
+  "ref": "pay_Rau0M6FYlyiWxx",
+  "true_student_id": "24IT002",
+  "true_demand_id": "D-24IT002-TUI-EVEN-2026-27",
+  "expected_action": "RECORD",
+  "scenario": "missed_webhook"
+ },
+ {
+  "source": "razorpay",
+  "ref": "pay_XjzhW2nYCzOCg4",
+  "true_student_id": "25CE003",
+  "true_demand_id": "D-25CE003-TUI-EVEN-2026-27",
+  "expected_action": "NO_ACTION",
+  "scenario": "clean_online"
+ },
+ {
+  "source": "bank",
+  "ref": "N07495328671",
+  "true_student_id": "26IT003",
+  "true_demand_id": "D-26IT003-TUI-EVEN-2026-27",
+  "expected_action": "RECORD",
+  "scenario": "bank_name"
+ },
+ {
+  "source": "razorpay",
+  "ref": "pay_yulDg4OcVRYY5d",
+  "true_student_id": "24CE004",
+  "true_demand_id": "D-24CE004-HOS-EVEN-2026-27",
+  "expected_action": "NO_ACTION",
+  "scenario": "hostel_clean"
+ },
+ {
+  "source": "razorpay",
+  "ref": "pay_yXREkchxvRGy4b",
+  "true_student_id": "23AD001",
+  "true_demand_id": "D-23AD001-TUI-EVEN-2026-27",
+  "expected_action": "NO_ACTION",
+  "scenario": "clean_online"
+ },
+ {
+  "source": "razorpay",
+  "ref": "pay_kr0QZWnviAfvcy",
+  "true_student_id": "23AD001",
+  "true_demand_id": "D-23AD001-HOS-EVEN-2026-27",
+  "expected_action": "RECORD",
+  "scenario": "hostel_missed_webhook"
+ },
+ {
+  "source": "razorpay",
+  "ref": "pay_3II7R7EXN5VHqy",
+  "true_student_id": "23EC002",
+  "true_demand_id": "D-23EC002-TUI-EVEN-2026-27",
+  "expected_action": "NO_ACTION",
+  "scenario": "clean_online"
+ },
+ {
+  "source": "razorpay",
+  "ref": "pay_TjY9NlTvdl39ux",
+  "true_student_id": "23CE002",
+  "true_demand_id": "D-23CE002-TUI-EVEN-2026-27",
+  "expected_action": "NO_ACTION",
+  "scenario": "failed_then_success"
+ },
+ {
+  "source": "razorpay",
+  "ref": "pay_hIj3eWkOFryJSO",
+  "true_student_id": "23CE002",
+  "true_demand_id": "D-23CE002-TUI-EVEN-2026-27",
+  "expected_action": "NO_ACTION",
+  "scenario": "failed_then_success"
+ },
+ {
+  "source": "razorpay",
+  "ref": "pay_JPJx9KBEXdXYbk",
+  "true_student_id": "24AD004",
+  "true_demand_id": "D-24AD004-TUI-EVEN-2026-27",
+  "expected_action": "NO_ACTION",
+  "scenario": "failed_then_success"
+ },
+ {
+  "source": "razorpay",
+  "ref": "pay_GnkEEeLViOPb7R",
+  "true_student_id": "24AD004",
+  "true_demand_id": "D-24AD004-TUI-EVEN-2026-27",
+  "expected_action": "NO_ACTION",
+  "scenario": "failed_then_success"
+ },
+ {
+  "source": "razorpay",
+  "ref": "pay_WNlhche0WEx9IC",
+  "true_student_id": "24AD004",
+  "true_demand_id": "D-24AD004-HOS-EVEN-2026-27",
+  "expected_action": "NO_ACTION",
+  "scenario": "hostel_clean"
+ },
+ {
+  "source": "razorpay",
+  "ref": "pay_A9pubptnmKxqAl",
+  "true_student_id": "24CE005",
+  "true_demand_id": "D-24CE005-TUI-EVEN-2026-27",
+  "expected_action": "CAPTURE_AND_RECORD",
+  "scenario": "late_auth_unpaid"
+ },
+ {
+  "source": "razorpay",
+  "ref": "pay_s90M4MIJuy5zAs",
+  "true_student_id": "24CE005",
+  "true_demand_id": "D-24CE005-HOS-EVEN-2026-27",
+  "expected_action": "NO_ACTION",
+  "scenario": "hostel_clean"
+ },
+ {
+  "source": "razorpay",
+  "ref": "pay_qzbVZRknKFhSSn",
+  "true_student_id": "23AD002",
+  "true_demand_id": "D-23AD002-TUI-EVEN-2026-27",
+  "expected_action": "NO_ACTION",
+  "scenario": "failed_then_success"
+ },
+ {
+  "source": "razorpay",
+  "ref": "pay_Ds0vrSzuXiWcas",
+  "true_student_id": "23AD002",
+  "true_demand_id": "D-23AD002-TUI-EVEN-2026-27",
+  "expected_action": "NO_ACTION",
+  "scenario": "failed_then_success"
+ },
+ {
+  "source": "counter",
+  "ref": "CR-00005",
+  "true_student_id": "26EC005",
+  "true_demand_id": "D-26EC005-TUI-EVEN-2026-27",
+  "expected_action": "NO_ACTION",
+  "scenario": "clean_counter"
+ },
+ {
+  "source": "counter",
+  "ref": "CR-00006",
+  "true_student_id": "25AD003",
+  "true_demand_id": "D-25AD003-TUI-EVEN-2026-27",
+  "expected_action": "NO_ACTION",
+  "scenario": "dup_counter_online"
+ },
+ {
+  "source": "razorpay",
+  "ref": "pay_X5L6qwsquyfnHx",
+  "true_student_id": "25AD003",
+  "true_demand_id": "D-25AD003-TUI-EVEN-2026-27",
+  "expected_action": "ADJUST",
+  "scenario": "dup_counter_online"
+ },
+ {
+  "source": "razorpay",
+  "ref": "pay_HbI36tRi1xKd2O",
+  "true_student_id": "23EC003",
+  "true_demand_id": "D-23EC003-TUI-EVEN-2026-27",
+  "expected_action": "RECORD",
+  "scenario": "missed_webhook"
+ },
+ {
+  "source": "bank",
+  "ref": "N93802789186",
+  "true_student_id": "23CE003",
+  "true_demand_id": "D-23CE003-TUI-EVEN-2026-27",
+  "expected_action": "RECORD",
+  "scenario": "bank_roll"
+ },
+ {
+  "source": "bank",
+  "ref": "I77711962114",
+  "true_student_id": "25ME001",
+  "true_demand_id": "D-25ME001-TUI-EVEN-2026-27",
+  "expected_action": "RECORD",
+  "scenario": "bank_roll"
+ },
+ {
+  "source": "bank",
+  "ref": "N24066449081",
+  "true_student_id": "23AD003",
+  "true_demand_id": "D-23AD003-TUI-EVEN-2026-27",
+  "expected_action": "SPLIT_SIBLINGS",
+  "scenario": "sibling_combined",
+  "expected_splits": [
+   "23AD003",
+   "26IT014"
+  ]
+ },
+ {
+  "source": "razorpay",
+  "ref": "pay_q4XcHC6XYX4bCk",
+  "true_student_id": "23AD003",
+  "true_demand_id": "D-23AD003-HOS-EVEN-2026-27",
+  "expected_action": "NO_ACTION",
+  "scenario": "hostel_clean"
+ },
+ {
+  "source": "razorpay",
+  "ref": "pay_WL15dwHH5jQMv2",
+  "true_student_id": "25CE004",
+  "true_demand_id": "D-25CE004-TUI-EVEN-2026-27",
+  "expected_action": "NO_ACTION",
+  "scenario": "clean_online"
+ },
+ {
+  "source": "counter",
+  "ref": "CR-00007",
+  "true_student_id": "26IT004",
+  "true_demand_id": "D-26IT004-TUI-EVEN-2026-27",
+  "expected_action": "NO_ACTION",
+  "scenario": "clean_counter"
+ },
+ {
+  "source": "razorpay",
+  "ref": "pay_FovQz4MP33CdZs",
+  "true_student_id": "26CS004",
+  "true_demand_id": "D-26CS004-TUI-EVEN-2026-27",
+  "expected_action": "RECORD",
+  "scenario": "missed_webhook"
+ },
+ {
+  "source": "razorpay",
+  "ref": "pay_rixxtYKO0lmTQY",
+  "true_student_id": "26CS004",
+  "true_demand_id": "D-26CS004-HOS-EVEN-2026-27",
+  "expected_action": "NO_ACTION",
+  "scenario": "hostel_clean"
+ },
+ {
+  "source": "counter",
+  "ref": "CR-00008",
+  "true_student_id": "25CS004",
+  "true_demand_id": "D-25CS004-TUI-EVEN-2026-27",
+  "expected_action": "NO_ACTION",
+  "scenario": "clean_counter"
+ },
+ {
+  "source": "razorpay",
+  "ref": "pay_CXaxQVQeVtWBpR",
+  "true_student_id": "23EC004",
+  "true_demand_id": "D-23EC004-TUI-EVEN-2026-27",
+  "expected_action": "RECORD",
+  "scenario": "qr_phone"
+ },
+ {
+  "source": "razorpay",
+  "ref": "pay_wSjKht15zcKtPK",
+  "true_student_id": "26IT005",
+  "true_demand_id": "D-26IT005-TUI-EVEN-2026-27",
+  "expected_action": "NO_ACTION",
+  "scenario": "clean_online"
+ },
+ {
+  "source": "bank",
+  "ref": "U76903325650",
+  "true_student_id": "23IT003",
+  "true_demand_id": "D-23IT003-TUI-EVEN-2026-27",
+  "expected_action": "RECORD",
+  "scenario": "bank_name"
+ },
+ {
+  "source": "razorpay",
+  "ref": "pay_UF4gxjAzEy3gKG",
+  "true_student_id": "23AD004",
+  "true_demand_id": "D-23AD004-TUI-EVEN-2026-27",
+  "expected_action": "NO_ACTION",
+  "scenario": "clean_online"
+ },
+ {
+  "source": "razorpay",
+  "ref": "pay_y6ytUKSnOgi5Yl",
+  "true_student_id": "24CS001",
+  "true_demand_id": "D-24CS001-TUI-EVEN-2026-27",
+  "expected_action": "RECORD",
+  "scenario": "missed_webhook"
+ },
+ {
+  "source": "razorpay",
+  "ref": "pay_VKKMJGOFmTbnAz",
+  "true_student_id": "24CS001",
+  "true_demand_id": "D-24CS001-HOS-EVEN-2026-27",
+  "expected_action": "NO_ACTION",
+  "scenario": "hostel_clean"
+ },
+ {
+  "source": "razorpay",
+  "ref": "pay_kzYkWVdBHAZU51",
+  "true_student_id": "25AD004",
+  "true_demand_id": "D-25AD004-TUI-EVEN-2026-27",
+  "expected_action": "NO_ACTION",
+  "scenario": "clean_online"
+ },
+ {
+  "source": "razorpay",
+  "ref": "pay_ygAsWaejFj3SjP",
+  "true_student_id": "25AD004",
+  "true_demand_id": "D-25AD004-HOS-EVEN-2026-27",
+  "expected_action": "RECORD",
+  "scenario": "hostel_missed_webhook"
+ },
+ {
+  "source": "razorpay",
+  "ref": "pay_NwKa3HgOqVMCBz",
+  "true_student_id": "24EC001",
+  "true_demand_id": "D-24EC001-TUI-EVEN-2026-27",
+  "expected_action": "NO_ACTION",
+  "scenario": "failed_then_success"
+ },
+ {
+  "source": "razorpay",
+  "ref": "pay_xRYHVLvZiBtFJ7",
+  "true_student_id": "24EC001",
+  "true_demand_id": "D-24EC001-TUI-EVEN-2026-27",
+  "expected_action": "RECORD",
+  "scenario": "failed_then_success"
+ },
+ {
+  "source": "bank",
+  "ref": "U21802474590",
+  "true_student_id": "26CE005",
+  "true_demand_id": "D-26CE005-TUI-EVEN-2026-27",
+  "expected_action": "RECORD_AND_ADJUST_EXCESS",
+  "scenario": "overpay_bank"
+ },
+ {
+  "source": "razorpay",
+  "ref": "pay_0gCrC6vyKYgxWH",
+  "true_student_id": "26CE005",
+  "true_demand_id": "D-26CE005-HOS-EVEN-2026-27",
+  "expected_action": "NO_ACTION",
+  "scenario": "hostel_clean"
+ },
+ {
+  "source": "razorpay",
+  "ref": "pay_HqZwgnIHI2XusY",
+  "true_student_id": "24EC002",
+  "true_demand_id": "D-24EC002-TUI-EVEN-2026-27",
+  "expected_action": "NO_ACTION",
+  "scenario": "clean_online"
+ },
+ {
+  "source": "razorpay",
+  "ref": "pay_Qg3Wwm46ygqJZ8",
+  "true_student_id": "26IT006",
+  "true_demand_id": "D-26IT006-TUI-EVEN-2026-27",
+  "expected_action": "NO_ACTION",
+  "scenario": "clean_online"
+ },
+ {
+  "source": "razorpay",
+  "ref": "pay_s6pL6yrvA3y4k6",
+  "true_student_id": "26IT006",
+  "true_demand_id": "D-26IT006-HOS-EVEN-2026-27",
+  "expected_action": "NO_ACTION",
+  "scenario": "hostel_clean"
+ },
+ {
+  "source": "razorpay",
+  "ref": "pay_BbEDyHQuLLufZo",
+  "true_student_id": "24EC003",
+  "true_demand_id": "D-24EC003-TUI-EVEN-2026-27",
+  "expected_action": "NO_ACTION",
+  "scenario": "clean_online"
+ },
+ {
+  "source": "bank",
+  "ref": "N78502110897",
+  "true_student_id": "24IT003",
+  "true_demand_id": "D-24IT003-TUI-EVEN-2026-27",
+  "expected_action": "RECORD",
+  "scenario": "bank_name"
+ },
+ {
+  "source": "razorpay",
+  "ref": "pay_VHHpvtPIkKsQvS",
+  "true_student_id": "24ME001",
+  "true_demand_id": "D-24ME001-TUI-EVEN-2026-27",
+  "expected_action": "RECORD_AND_ADJUST_EXCESS",
+  "scenario": "overpay_link"
+ },
+ {
+  "source": "counter",
+  "ref": "CR-00009",
+  "true_student_id": "24ME002",
+  "true_demand_id": "D-24ME002-TUI-EVEN-2026-27",
+  "expected_action": "NO_ACTION",
+  "scenario": "clean_counter"
+ },
+ {
+  "source": "razorpay",
+  "ref": "pay_r3muEHnhnfWQoN",
+  "true_student_id": "25EC005",
+  "true_demand_id": "D-25EC005-TUI-EVEN-2026-27",
+  "expected_action": "NO_ACTION",
+  "scenario": "clean_online"
+ },
+ {
+  "source": "bank",
+  "ref": "N85315125163",
+  "true_student_id": "24IT004",
+  "true_demand_id": "D-24IT004-TUI-EVEN-2026-27",
+  "expected_action": "SPLIT_SIBLINGS",
+  "scenario": "sibling_combined",
+  "expected_splits": [
+   "23CS009",
+   "24IT004"
+  ]
+ },
+ {
+  "source": "bank",
+  "ref": "U23287058361",
+  "true_student_id": "26EC006",
+  "true_demand_id": "D-26EC006-TUI-EVEN-2026-27",
+  "expected_action": "RECORD",
+  "scenario": "bank_roll"
+ },
+ {
+  "source": "counter",
+  "ref": "CR-00010",
+  "true_student_id": "24CE006",
+  "true_demand_id": "D-24CE006-TUI-EVEN-2026-27",
+  "expected_action": "NO_ACTION",
+  "scenario": "clean_counter"
+ },
+ {
+  "source": "bank",
+  "ref": "I50323558649",
+  "true_student_id": "23EC005",
+  "true_demand_id": "D-23EC005-TUI-EVEN-2026-27",
+  "expected_action": "RECORD",
+  "scenario": "bank_roll"
+ },
+ {
+  "source": "razorpay",
+  "ref": "pay_4ksr6WsU3PSKBI",
+  "true_student_id": "26ME005",
+  "true_demand_id": "D-26ME005-TUI-EVEN-2026-27",
+  "expected_action": "RECORD",
+  "scenario": "missed_webhook"
+ },
+ {
+  "source": "razorpay",
+  "ref": "pay_GlL13C5UG4qugq",
+  "true_student_id": "23CE004",
+  "true_demand_id": "D-23CE004-TUI-EVEN-2026-27",
+  "expected_action": "NO_ACTION",
+  "scenario": "dup_online_twice"
+ },
+ {
+  "source": "razorpay",
+  "ref": "pay_e6uaYTM47SNkgD",
+  "true_student_id": "23CE004",
+  "true_demand_id": "D-23CE004-TUI-EVEN-2026-27",
+  "expected_action": "REFUND",
+  "scenario": "dup_online_twice"
+ },
+ {
+  "source": "bank",
+  "ref": "N83667507908",
+  "true_student_id": "25CS005",
+  "true_demand_id": "D-25CS005-TUI-EVEN-2026-27",
+  "expected_action": "RECORD",
+  "scenario": "roll_typo"
+ },
+ {
+  "source": "razorpay",
+  "ref": "pay_cdGZX1Scu2sSme",
+  "true_student_id": "24CE007",
+  "true_demand_id": "D-24CE007-TUI-EVEN-2026-27",
+  "expected_action": "NO_ACTION",
+  "scenario": "clean_online"
+ },
+ {
+  "source": "razorpay",
+  "ref": "pay_8fNsPfuxxKJwWh",
+  "true_student_id": "23EC006",
+  "true_demand_id": "D-23EC006-TUI-EVEN-2026-27",
+  "expected_action": "NO_ACTION",
+  "scenario": "clean_online"
+ },
+ {
+  "source": "counter",
+  "ref": "CR-00011",
+  "true_student_id": "25CE005",
+  "true_demand_id": "D-25CE005-TUI-EVEN-2026-27",
+  "expected_action": "NO_ACTION",
+  "scenario": "clean_counter"
+ },
+ {
+  "source": "bank",
+  "ref": "N48547309253",
+  "true_student_id": "25AD005",
+  "true_demand_id": "D-25AD005-TUI-EVEN-2026-27",
+  "expected_action": "RECORD_AND_ADJUST_EXCESS",
+  "scenario": "overpay_bank"
+ },
+ {
+  "source": "razorpay",
+  "ref": "pay_lIaEnqEmi12qqq",
+  "true_student_id": "25AD005",
+  "true_demand_id": "D-25AD005-HOS-EVEN-2026-27",
+  "expected_action": "NO_ACTION",
+  "scenario": "hostel_clean"
+ },
+ {
+  "source": "counter",
+  "ref": "CR-00012",
+  "true_student_id": "24IT005",
+  "true_demand_id": "D-24IT005-TUI-EVEN-2026-27",
+  "expected_action": "NO_ACTION",
+  "scenario": "dup_counter_online"
+ },
+ {
+  "source": "razorpay",
+  "ref": "pay_2Uv1oZuUC0hqmN",
+  "true_student_id": "24IT005",
+  "true_demand_id": "D-24IT005-TUI-EVEN-2026-27",
+  "expected_action": "ADJUST",
+  "scenario": "dup_counter_online"
+ },
+ {
+  "source": "bank",
+  "ref": "I77032550454",
+  "true_student_id": "23CS002",
+  "true_demand_id": "D-23CS002-TUI-EVEN-2026-27",
+  "expected_action": "RECORD_PARTIAL",
+  "scenario": "bank_charges"
+ },
+ {
+  "source": "razorpay",
+  "ref": "pay_8lhiqkcqOk13LS",
+  "true_student_id": "23EC007",
+  "true_demand_id": "D-23EC007-TUI-EVEN-2026-27",
+  "expected_action": "NO_ACTION",
+  "scenario": "failed_then_success"
+ },
+ {
+  "source": "razorpay",
+  "ref": "pay_dDMgNiUHCKTDU8",
+  "true_student_id": "23EC007",
+  "true_demand_id": "D-23EC007-TUI-EVEN-2026-27",
+  "expected_action": "NO_ACTION",
+  "scenario": "failed_then_success"
+ },
+ {
+  "source": "razorpay",
+  "ref": "pay_gxdaHBOd5WbuXy",
+  "true_student_id": "24ME003",
+  "true_demand_id": "D-24ME003-TUI-EVEN-2026-27",
+  "expected_action": "NO_ACTION",
+  "scenario": "clean_online"
+ },
+ {
+  "source": "razorpay",
+  "ref": "pay_MfUcBjgHxcF2OE",
+  "true_student_id": "23ME002",
+  "true_demand_id": "D-23ME002-TUI-EVEN-2026-27",
+  "expected_action": "NO_ACTION",
+  "scenario": "late_auth_paid"
+ },
+ {
+  "source": "razorpay",
+  "ref": "pay_8ZVsW3liOavnKU",
+  "true_student_id": "23ME002",
+  "true_demand_id": "D-23ME002-TUI-EVEN-2026-27",
+  "expected_action": "LET_AUTO_REFUND",
+  "scenario": "late_auth_paid"
+ },
+ {
+  "source": "counter",
+  "ref": "CR-00013",
+  "true_student_id": "26AD003",
+  "true_demand_id": "D-26AD003-TUI-EVEN-2026-27",
+  "expected_action": "NO_ACTION",
+  "scenario": "clean_counter"
+ },
+ {
+  "source": "bank",
+  "ref": "N64632146635",
+  "true_student_id": "26CS005",
+  "true_demand_id": "D-26CS005-TUI-EVEN-2026-27",
+  "expected_action": "RECORD",
+  "scenario": "roll_typo"
+ },
+ {
+  "source": "razorpay",
+  "ref": "pay_UrLHzDA28PhC94",
+  "true_student_id": "24AD005",
+  "true_demand_id": "D-24AD005-TUI-EVEN-2026-27",
+  "expected_action": "NO_ACTION",
+  "scenario": "clean_online"
+ },
+ {
+  "source": "razorpay",
+  "ref": "pay_bUBO88gcs0iBcz",
+  "true_student_id": "25AD006",
+  "true_demand_id": "D-25AD006-TUI-EVEN-2026-27",
+  "expected_action": "RECORD",
+  "scenario": "qr_phone"
+ },
+ {
+  "source": "razorpay",
+  "ref": "pay_1k9mTQU1wu2Vab",
+  "true_student_id": "24CS002",
+  "true_demand_id": "D-24CS002-TUI-EVEN-2026-27",
+  "expected_action": "RECORD",
+  "scenario": "missed_webhook"
+ },
+ {
+  "source": "razorpay",
+  "ref": "pay_1fJTjoQmCZP6JC",
+  "true_student_id": "24CS002",
+  "true_demand_id": "D-24CS002-HOS-EVEN-2026-27",
+  "expected_action": "NO_ACTION",
+  "scenario": "hostel_clean"
+ },
+ {
+  "source": "razorpay",
+  "ref": "pay_FQphgZ7ff2tPIw",
+  "true_student_id": "25AD007",
+  "true_demand_id": "D-25AD007-TUI-EVEN-2026-27",
+  "expected_action": "NO_ACTION",
+  "scenario": "clean_online"
+ },
+ {
+  "source": "razorpay",
+  "ref": "pay_KR1Ajddi2SYRHf",
+  "true_student_id": "25EC006",
+  "true_demand_id": "D-25EC006-TUI-EVEN-2026-27",
+  "expected_action": "NO_ACTION",
+  "scenario": "failed_then_success"
+ },
+ {
+  "source": "razorpay",
+  "ref": "pay_io4Nlt6n9bsjfV",
+  "true_student_id": "25EC006",
+  "true_demand_id": "D-25EC006-TUI-EVEN-2026-27",
+  "expected_action": "NO_ACTION",
+  "scenario": "failed_then_success"
+ },
+ {
+  "source": "razorpay",
+  "ref": "pay_hpiff24m4J9Mef",
+  "true_student_id": "23EC008",
+  "true_demand_id": "D-23EC008-TUI-EVEN-2026-27",
+  "expected_action": "NO_ACTION",
+  "scenario": "clean_online"
+ },
+ {
+  "source": "razorpay",
+  "ref": "pay_Nx7gfowSX87t0q",
+  "true_student_id": "24CS003",
+  "true_demand_id": "D-24CS003-TUI-EVEN-2026-27",
+  "expected_action": "NO_ACTION",
+  "scenario": "clean_online"
+ },
+ {
+  "source": "razorpay",
+  "ref": "pay_W71re522zHF0Ws",
+  "true_student_id": "26CS006",
+  "true_demand_id": "D-26CS006-TUI-EVEN-2026-27",
+  "expected_action": "NO_ACTION",
+  "scenario": "clean_online"
+ },
+ {
+  "source": "bank",
+  "ref": "I04983599132",
+  "true_student_id": "26CE006",
+  "true_demand_id": "D-26CE006-TUI-EVEN-2026-27",
+  "expected_action": "RECORD_AND_ADJUST_EXCESS",
+  "scenario": "overpay_bank"
+ },
+ {
+  "source": "razorpay",
+  "ref": "pay_8OrrYVgSEmIGCa",
+  "true_student_id": "26ME006",
+  "true_demand_id": "D-26ME006-TUI-EVEN-2026-27",
+  "expected_action": "NO_ACTION",
+  "scenario": "clean_online"
+ },
+ {
+  "source": "razorpay",
+  "ref": "pay_ggcfYxmUfTpbRd",
+  "true_student_id": "24ME004",
+  "true_demand_id": "D-24ME004-TUI-EVEN-2026-27",
+  "expected_action": "NO_ACTION",
+  "scenario": "clean_online"
+ },
+ {
+  "source": "razorpay",
+  "ref": "pay_L7eYcas6YoUEgZ",
+  "true_student_id": "26ME007",
+  "true_demand_id": "D-26ME007-TUI-EVEN-2026-27",
+  "expected_action": "NO_ACTION",
+  "scenario": "failed_then_success"
+ },
+ {
+  "source": "razorpay",
+  "ref": "pay_r8CG15Me7vukhD",
+  "true_student_id": "26ME007",
+  "true_demand_id": "D-26ME007-TUI-EVEN-2026-27",
+  "expected_action": "NO_ACTION",
+  "scenario": "failed_then_success"
+ },
+ {
+  "source": "razorpay",
+  "ref": "pay_VNxDWHEZc2Ig3l",
+  "true_student_id": "26IT007",
+  "true_demand_id": "D-26IT007-TUI-EVEN-2026-27",
+  "expected_action": "NO_ACTION",
+  "scenario": "clean_online"
+ },
+ {
+  "source": "razorpay",
+  "ref": "pay_8bkp1mVnyl8hKW",
+  "true_student_id": "25AD008",
+  "true_demand_id": "D-25AD008-TUI-EVEN-2026-27",
+  "expected_action": "RECORD_PARTIAL",
+  "scenario": "underpay"
+ },
+ {
+  "source": "counter",
+  "ref": "CR-00014",
+  "true_student_id": "24AD006",
+  "true_demand_id": "D-24AD006-TUI-EVEN-2026-27",
+  "expected_action": "NO_ACTION",
+  "scenario": "clean_counter"
+ },
+ {
+  "source": "razorpay",
+  "ref": "pay_0RRM1Jr1Fna4TL",
+  "true_student_id": "25ME002",
+  "true_demand_id": "D-25ME002-TUI-EVEN-2026-27",
+  "expected_action": "NO_ACTION",
+  "scenario": "clean_online"
+ },
+ {
+  "source": "razorpay",
+  "ref": "pay_IfuY2rEq9EYKA7",
+  "true_student_id": "25ME002",
+  "true_demand_id": "D-25ME002-HOS-EVEN-2026-27",
+  "expected_action": "RECORD",
+  "scenario": "hostel_missed_webhook"
+ },
+ {
+  "source": "razorpay",
+  "ref": "pay_eBEYiKVEgwj0NV",
+  "true_student_id": "24IT006",
+  "true_demand_id": "D-24IT006-TUI-EVEN-2026-27",
+  "expected_action": "RECORD",
+  "scenario": "qr_name"
+ },
+ {
+  "source": "bank",
+  "ref": "U43874974724",
+  "true_student_id": "24CS004",
+  "true_demand_id": "D-24CS004-TUI-EVEN-2026-27",
+  "expected_action": "RECORD",
+  "scenario": "bank_name"
+ },
+ {
+  "source": "counter",
+  "ref": "CR-00015",
+  "true_student_id": "25CE006",
+  "true_demand_id": "D-25CE006-TUI-EVEN-2026-27",
+  "expected_action": "NO_ACTION",
+  "scenario": "clean_counter"
+ },
+ {
+  "source": "bank",
+  "ref": "I05373598153",
+  "true_student_id": "26EC007",
+  "true_demand_id": "D-26EC007-TUI-EVEN-2026-27",
+  "expected_action": "RECORD",
+  "scenario": "two_typos"
+ },
+ {
+  "source": "razorpay",
+  "ref": "pay_wh3AFDd3RXG69K",
+  "true_student_id": "26EC007",
+  "true_demand_id": "D-26EC007-HOS-EVEN-2026-27",
+  "expected_action": "NO_ACTION",
+  "scenario": "hostel_clean"
+ },
+ {
+  "source": "razorpay",
+  "ref": "pay_WQ6Limzf4KB6Wt",
+  "true_student_id": "24IT007",
+  "true_demand_id": "D-24IT007-TUI-EVEN-2026-27",
+  "expected_action": "RECORD_PARTIAL",
+  "scenario": "underpay"
+ },
+ {
+  "source": "razorpay",
+  "ref": "pay_2AhEAdsMHhqIJo",
+  "true_student_id": "26IT008",
+  "true_demand_id": "D-26IT008-HOS-EVEN-2026-27",
+  "expected_action": "NO_ACTION",
+  "scenario": "hostel_clean"
+ },
+ {
+  "source": "razorpay",
+  "ref": "pay_eC2bn9ym2cvacK",
+  "true_student_id": "24CS005",
+  "true_demand_id": "D-24CS005-TUI-EVEN-2026-27",
+  "expected_action": "NO_ACTION",
+  "scenario": "clean_online"
+ },
+ {
+  "source": "razorpay",
+  "ref": "pay_d2ML9uRnLhR9EH",
+  "true_student_id": "24IT008",
+  "true_demand_id": "D-24IT008-TUI-EVEN-2026-27",
+  "expected_action": "NO_ACTION",
+  "scenario": "clean_online"
+ },
+ {
+  "source": "razorpay",
+  "ref": "pay_UKbSFHsaU9U0bc",
+  "true_student_id": "23AD005",
+  "true_demand_id": "D-23AD005-TUI-EVEN-2026-27",
+  "expected_action": "NO_ACTION",
+  "scenario": "clean_online"
+ },
+ {
+  "source": "razorpay",
+  "ref": "pay_k7pejxOu0dMT9r",
+  "true_student_id": "23AD005",
+  "true_demand_id": "D-23AD005-HOS-EVEN-2026-27",
+  "expected_action": "NO_ACTION",
+  "scenario": "hostel_clean"
+ },
+ {
+  "source": "counter",
+  "ref": "CR-00016",
+  "true_student_id": "24CE008",
+  "true_demand_id": "D-24CE008-TUI-EVEN-2026-27",
+  "expected_action": "NO_ACTION",
+  "scenario": "dup_counter_online"
+ },
+ {
+  "source": "razorpay",
+  "ref": "pay_h7qqkJBuLt2Lid",
+  "true_student_id": "24CE008",
+  "true_demand_id": "D-24CE008-TUI-EVEN-2026-27",
+  "expected_action": "ADJUST",
+  "scenario": "dup_counter_online"
+ },
+ {
+  "source": "razorpay",
+  "ref": "pay_eoDoy61qtPF4pg",
+  "true_student_id": "24IT009",
+  "true_demand_id": "D-24IT009-TUI-EVEN-2026-27",
+  "expected_action": "NO_ACTION",
+  "scenario": "clean_online"
+ },
+ {
+  "source": "razorpay",
+  "ref": "pay_qSiKgo0GB4CiC8",
+  "true_student_id": "25IT003",
+  "true_demand_id": "D-25IT003-TUI-EVEN-2026-27",
+  "expected_action": "NO_ACTION",
+  "scenario": "clean_online"
+ },
+ {
+  "source": "razorpay",
+  "ref": "pay_xJ72UK9Af26kCH",
+  "true_student_id": "25IT003",
+  "true_demand_id": "D-25IT003-HOS-EVEN-2026-27",
+  "expected_action": "NO_ACTION",
+  "scenario": "hostel_clean"
+ },
+ {
+  "source": "razorpay",
+  "ref": "pay_yhKksnW2TeKkjl",
+  "true_student_id": "25CE007",
+  "true_demand_id": "D-25CE007-TUI-EVEN-2026-27",
+  "expected_action": "NO_ACTION",
+  "scenario": "clean_online"
+ },
+ {
+  "source": "razorpay",
+  "ref": "pay_2skzKpla0kk5fJ",
+  "true_student_id": "25ME004",
+  "true_demand_id": "D-25ME004-TUI-EVEN-2026-27",
+  "expected_action": "RECORD",
+  "scenario": "qr_name"
+ },
+ {
+  "source": "bank",
+  "ref": "N42076075275",
+  "true_student_id": "24CE009",
+  "true_demand_id": "D-24CE009-TUI-EVEN-2026-27",
+  "expected_action": "RECORD_PARTIAL",
+  "scenario": "bank_charges"
+ },
+ {
+  "source": "razorpay",
+  "ref": "pay_z0DBirRSvauCmA",
+  "true_student_id": "25ME005",
+  "true_demand_id": "D-25ME005-TUI-EVEN-2026-27",
+  "expected_action": "NO_ACTION",
+  "scenario": "clean_online"
+ },
+ {
+  "source": "razorpay",
+  "ref": "pay_v3r4mlD3GDA4b1",
+  "true_student_id": "25ME005",
+  "true_demand_id": "D-25ME005-HOS-EVEN-2026-27",
+  "expected_action": "RECORD",
+  "scenario": "hostel_missed_webhook"
+ },
+ {
+  "source": "razorpay",
+  "ref": "pay_kIBqqVkqAumZJB",
+  "true_student_id": "25CS006",
+  "true_demand_id": "D-25CS006-TUI-EVEN-2026-27",
+  "expected_action": "NO_ACTION",
+  "scenario": "clean_online"
+ },
+ {
+  "source": "bank",
+  "ref": "I81506157269",
+  "true_student_id": "25IT004",
+  "true_demand_id": "D-25IT004-TUI-EVEN-2026-27",
+  "expected_action": "RECORD",
+  "scenario": "roll_typo"
+ },
+ {
+  "source": "razorpay",
+  "ref": "pay_ePdEOzfnF4qndT",
+  "true_student_id": "25IT005",
+  "true_demand_id": "D-25IT005-TUI-EVEN-2026-27",
+  "expected_action": "NO_ACTION",
+  "scenario": "clean_online"
+ },
+ {
+  "source": "razorpay",
+  "ref": "pay_LcdC5k0aGuROZx",
+  "true_student_id": "26CE008",
+  "true_demand_id": "D-26CE008-TUI-EVEN-2026-27",
+  "expected_action": "RECORD",
+  "scenario": "missed_webhook"
+ },
+ {
+  "source": "bank",
+  "ref": "N22245236604",
+  "true_student_id": "26CS007",
+  "true_demand_id": "D-26CS007-TUI-EVEN-2026-27",
+  "expected_action": "RECORD",
+  "scenario": "bank_roll"
+ },
+ {
+  "source": "bank",
+  "ref": "N11489676746",
+  "true_student_id": "23ME003",
+  "true_demand_id": "D-23ME003-TUI-EVEN-2026-27",
+  "expected_action": "ESCALATE",
+  "scenario": "ambiguous_name"
+ },
+ {
+  "source": "razorpay",
+  "ref": "pay_Tt9ubPsiZRdOIV",
+  "true_student_id": "26EC008",
+  "true_demand_id": "D-26EC008-TUI-EVEN-2026-27",
+  "expected_action": "RECORD",
+  "scenario": "missed_webhook"
+ },
+ {
+  "source": "bank",
+  "ref": "N74196849518",
+  "true_student_id": "26ME009",
+  "true_demand_id": "D-26ME009-TUI-EVEN-2026-27",
+  "expected_action": "RECORD_PARTIAL",
+  "scenario": "underpay"
+ },
+ {
+  "source": "razorpay",
+  "ref": "pay_KjmRH7o2PouQNQ",
+  "true_student_id": "26ME010",
+  "true_demand_id": "D-26ME010-TUI-EVEN-2026-27",
+  "expected_action": "NO_ACTION",
+  "scenario": "clean_online"
+ },
+ {
+  "source": "bank",
+  "ref": "N03513959255",
+  "true_student_id": null,
+  "true_demand_id": null,
+  "expected_action": "ESCALATE",
+  "scenario": "unidentifiable"
+ },
+ {
+  "source": "razorpay",
+  "ref": "pay_h2G1V5gOpV5O3O",
+  "true_student_id": "25ME006",
+  "true_demand_id": "D-25ME006-HOS-EVEN-2026-27",
+  "expected_action": "NO_ACTION",
+  "scenario": "hostel_clean"
+ },
+ {
+  "source": "razorpay",
+  "ref": "pay_jjk6IOVZ0u6Obj",
+  "true_student_id": "24CE010",
+  "true_demand_id": "D-24CE010-TUI-EVEN-2026-27",
+  "expected_action": "NO_ACTION",
+  "scenario": "clean_online"
+ },
+ {
+  "source": "razorpay",
+  "ref": "pay_acibMCNX9AP2rn",
+  "true_student_id": "24CE010",
+  "true_demand_id": "D-24CE010-HOS-EVEN-2026-27",
+  "expected_action": "NO_ACTION",
+  "scenario": "hostel_clean"
+ },
+ {
+  "source": "razorpay",
+  "ref": "pay_bf57Cpl4JzYRpx",
+  "true_student_id": "25AD009",
+  "true_demand_id": "D-25AD009-TUI-EVEN-2026-27",
+  "expected_action": "RECORD",
+  "scenario": "missed_webhook"
+ },
+ {
+  "source": "razorpay",
+  "ref": "pay_bpyR03Hh2J9pw6",
+  "true_student_id": "25CS007",
+  "true_demand_id": "D-25CS007-TUI-EVEN-2026-27",
+  "expected_action": "NO_ACTION",
+  "scenario": "clean_online"
+ },
+ {
+  "source": "bank",
+  "ref": "N38665203389",
+  "true_student_id": "24EC004",
+  "true_demand_id": "D-24EC004-TUI-EVEN-2026-27",
+  "expected_action": "RECORD",
+  "scenario": "bank_roll"
+ },
+ {
+  "source": "bank",
+  "ref": "U60404951839",
+  "true_student_id": "25AD010",
+  "true_demand_id": "D-25AD010-TUI-EVEN-2026-27",
+  "expected_action": "RECORD",
+  "scenario": "two_typos"
+ },
+ {
+  "source": "bank",
+  "ref": "U78357419432",
+  "true_student_id": "26ME011",
+  "true_demand_id": "D-26ME011-TUI-EVEN-2026-27",
+  "expected_action": "RECORD",
+  "scenario": "two_typos"
+ },
+ {
+  "source": "razorpay",
+  "ref": "pay_Y3YfmGlVf9yb3r",
+  "true_student_id": "26CE009",
+  "true_demand_id": "D-26CE009-TUI-EVEN-2026-27",
+  "expected_action": "RECORD",
+  "scenario": "qr_phone"
+ },
+ {
+  "source": "razorpay",
+  "ref": "pay_iKHNZxjW6i4u8O",
+  "true_student_id": "26CE009",
+  "true_demand_id": "D-26CE009-HOS-EVEN-2026-27",
+  "expected_action": "RECORD",
+  "scenario": "hostel_missed_webhook"
+ },
+ {
+  "source": "razorpay",
+  "ref": "pay_YO1yiaDwMaMz6A",
+  "true_student_id": "24ME005",
+  "true_demand_id": "D-24ME005-TUI-EVEN-2026-27",
+  "expected_action": "NO_ACTION",
+  "scenario": "clean_online"
+ },
+ {
+  "source": "razorpay",
+  "ref": "pay_gdEmkE8dzUVlcR",
+  "true_student_id": "26CS008",
+  "true_demand_id": "D-26CS008-TUI-EVEN-2026-27",
+  "expected_action": "NO_ACTION",
+  "scenario": "failed_then_success"
+ },
+ {
+  "source": "razorpay",
+  "ref": "pay_qAB7zhn952QDtW",
+  "true_student_id": "26CS008",
+  "true_demand_id": "D-26CS008-TUI-EVEN-2026-27",
+  "expected_action": "NO_ACTION",
+  "scenario": "failed_then_success"
+ },
+ {
+  "source": "bank",
+  "ref": "N91532390853",
+  "true_student_id": "26CE010",
+  "true_demand_id": "D-26CE010-TUI-EVEN-2026-27",
+  "expected_action": "RECORD",
+  "scenario": "bank_name"
+ },
+ {
+  "source": "razorpay",
+  "ref": "pay_apZat3hrbVLWHl",
+  "true_student_id": "26CE011",
+  "true_demand_id": "D-26CE011-TUI-EVEN-2026-27",
+  "expected_action": "RECORD",
+  "scenario": "missed_webhook"
+ },
+ {
+  "source": "razorpay",
+  "ref": "pay_ayjRf3rBL1Svzm",
+  "true_student_id": "25CS008",
+  "true_demand_id": "D-25CS008-TUI-EVEN-2026-27",
+  "expected_action": "NO_ACTION",
+  "scenario": "clean_online"
+ },
+ {
+  "source": "counter",
+  "ref": "CR-00017",
+  "true_student_id": "25CE008",
+  "true_demand_id": "D-25CE008-TUI-EVEN-2026-27",
+  "expected_action": "NO_ACTION",
+  "scenario": "clean_counter"
+ },
+ {
+  "source": "razorpay",
+  "ref": "pay_81em1jygurucky",
+  "true_student_id": "24ME006",
+  "true_demand_id": "D-24ME006-TUI-EVEN-2026-27",
+  "expected_action": "NO_ACTION",
+  "scenario": "failed_then_success"
+ },
+ {
+  "source": "razorpay",
+  "ref": "pay_RW1QQiNmBdyeMv",
+  "true_student_id": "24ME006",
+  "true_demand_id": "D-24ME006-TUI-EVEN-2026-27",
+  "expected_action": "NO_ACTION",
+  "scenario": "failed_then_success"
+ },
+ {
+  "source": "bank",
+  "ref": "I13730207050",
+  "true_student_id": "25ME007",
+  "true_demand_id": "D-25ME007-TUI-EVEN-2026-27",
+  "expected_action": "ESCALATE",
+  "scenario": "ambiguous_name"
+ },
+ {
+  "source": "razorpay",
+  "ref": "pay_AZMKanchkXobwb",
+  "true_student_id": "26CE012",
+  "true_demand_id": "D-26CE012-TUI-EVEN-2026-27",
+  "expected_action": "RECORD",
+  "scenario": "missed_webhook"
+ },
+ {
+  "source": "razorpay",
+  "ref": "pay_65PpqN7crILQ5n",
+  "true_student_id": "26CE012",
+  "true_demand_id": "D-26CE012-HOS-EVEN-2026-27",
+  "expected_action": "NO_ACTION",
+  "scenario": "hostel_clean"
+ },
+ {
+  "source": "razorpay",
+  "ref": "pay_Etza8zY0tABs1j",
+  "true_student_id": "25CE009",
+  "true_demand_id": "D-25CE009-TUI-EVEN-2026-27",
+  "expected_action": "NO_ACTION",
+  "scenario": "dup_online_twice"
+ },
+ {
+  "source": "razorpay",
+  "ref": "pay_AvBdhpepuBqR8T",
+  "true_student_id": "25CE009",
+  "true_demand_id": "D-25CE009-TUI-EVEN-2026-27",
+  "expected_action": "ADJUST",
+  "scenario": "dup_online_twice"
+ },
+ {
+  "source": "razorpay",
+  "ref": "pay_yho2SEMIy7xDV8",
+  "true_student_id": "25CE009",
+  "true_demand_id": "D-25CE009-HOS-EVEN-2026-27",
+  "expected_action": "NO_ACTION",
+  "scenario": "hostel_clean"
+ },
+ {
+  "source": "bank",
+  "ref": "N88110342817",
+  "true_student_id": "23CS003",
+  "true_demand_id": "D-23CS003-TUI-EVEN-2026-27",
+  "expected_action": "RECORD",
+  "scenario": "roll_typo"
+ },
+ {
+  "source": "bank",
+  "ref": "I20893789846",
+  "true_student_id": "23IT004",
+  "true_demand_id": "D-23IT004-TUI-EVEN-2026-27",
+  "expected_action": "RECORD",
+  "scenario": "bank_name"
+ },
+ {
+  "source": "counter",
+  "ref": "CR-00018",
+  "true_student_id": "26CS009",
+  "true_demand_id": "D-26CS009-TUI-EVEN-2026-27",
+  "expected_action": "NO_ACTION",
+  "scenario": "dup_counter_online"
+ },
+ {
+  "source": "razorpay",
+  "ref": "pay_XGsnsOLG3aPutf",
+  "true_student_id": "26CS009",
+  "true_demand_id": "D-26CS009-TUI-EVEN-2026-27",
+  "expected_action": "ADJUST",
+  "scenario": "dup_counter_online"
+ },
+ {
+  "source": "razorpay",
+  "ref": "pay_SjhBCme2F77ysD",
+  "true_student_id": "25ME008",
+  "true_demand_id": "D-25ME008-TUI-EVEN-2026-27",
+  "expected_action": "NO_ACTION",
+  "scenario": "clean_online"
+ },
+ {
+  "source": "razorpay",
+  "ref": "pay_qP1DVFAAx50Aj0",
+  "true_student_id": "26ME012",
+  "true_demand_id": "D-26ME012-TUI-EVEN-2026-27",
+  "expected_action": "NO_ACTION",
+  "scenario": "clean_online"
+ },
+ {
+  "source": "bank",
+  "ref": "I72434519965",
+  "true_student_id": "26EC009",
+  "true_demand_id": "D-26EC009-TUI-EVEN-2026-27",
+  "expected_action": "RECORD_AND_ADJUST_EXCESS",
+  "scenario": "overpay_bank"
+ },
+ {
+  "source": "bank",
+  "ref": "N29507880276",
+  "true_student_id": "25AD011",
+  "true_demand_id": "D-25AD011-TUI-EVEN-2026-27",
+  "expected_action": "RECORD",
+  "scenario": "bank_name"
+ },
+ {
+  "source": "bank",
+  "ref": "U25811759566",
+  "true_student_id": null,
+  "true_demand_id": null,
+  "expected_action": "ESCALATE",
+  "scenario": "unidentifiable"
+ },
+ {
+  "source": "razorpay",
+  "ref": "pay_Ek3NvSURdFFi7m",
+  "true_student_id": "26AD004",
+  "true_demand_id": "D-26AD004-TUI-EVEN-2026-27",
+  "expected_action": "RECORD",
+  "scenario": "missed_webhook"
+ },
+ {
+  "source": "razorpay",
+  "ref": "pay_H0eGxeTRpNyC8L",
+  "true_student_id": "25AD013",
+  "true_demand_id": "D-25AD013-TUI-EVEN-2026-27",
+  "expected_action": "RECORD_AND_ADJUST_EXCESS",
+  "scenario": "overpay_link"
+ },
+ {
+  "source": "razorpay",
+  "ref": "pay_PGyuV3v9kDraxB",
+  "true_student_id": "25CS009",
+  "true_demand_id": "D-25CS009-TUI-EVEN-2026-27",
+  "expected_action": "NO_ACTION",
+  "scenario": "clean_online"
+ },
+ {
+  "source": "razorpay",
+  "ref": "pay_aXZmzHAFotDcdb",
+  "true_student_id": "25CS009",
+  "true_demand_id": "D-25CS009-HOS-EVEN-2026-27",
+  "expected_action": "RECORD",
+  "scenario": "hostel_missed_webhook"
+ },
+ {
+  "source": "razorpay",
+  "ref": "pay_nPaVNZDE0YJE0u",
+  "true_student_id": "24AD008",
+  "true_demand_id": "D-24AD008-TUI-EVEN-2026-27",
+  "expected_action": "NO_ACTION",
+  "scenario": "clean_online"
+ },
+ {
+  "source": "razorpay",
+  "ref": "pay_npbuZVcOAkMqOY",
+  "true_student_id": "26EC010",
+  "true_demand_id": "D-26EC010-TUI-EVEN-2026-27",
+  "expected_action": "NO_ACTION",
+  "scenario": "clean_online"
+ },
+ {
+  "source": "razorpay",
+  "ref": "pay_w6Oe3T9QSmFUiL",
+  "true_student_id": "26EC010",
+  "true_demand_id": "D-26EC010-HOS-EVEN-2026-27",
+  "expected_action": "NO_ACTION",
+  "scenario": "hostel_clean"
+ },
+ {
+  "source": "bank",
+  "ref": "N51629473577",
+  "true_student_id": "23CS005",
+  "true_demand_id": "D-23CS005-TUI-EVEN-2026-27",
+  "expected_action": "RECORD",
+  "scenario": "roll_typo"
+ },
+ {
+  "source": "bank",
+  "ref": "I10482990089",
+  "true_student_id": "23ME004",
+  "true_demand_id": "D-23ME004-TUI-EVEN-2026-27",
+  "expected_action": "RECORD",
+  "scenario": "bank_name"
+ },
+ {
+  "source": "razorpay",
+  "ref": "pay_nDBFJ82oQJcYVA",
+  "true_student_id": "23ME004",
+  "true_demand_id": "D-23ME004-HOS-EVEN-2026-27",
+  "expected_action": "RECORD",
+  "scenario": "hostel_missed_webhook"
+ },
+ {
+  "source": "razorpay",
+  "ref": "pay_CnFveEdKw9VMkZ",
+  "true_student_id": "23CE006",
+  "true_demand_id": "D-23CE006-TUI-EVEN-2026-27",
+  "expected_action": "NO_ACTION",
+  "scenario": "clean_online"
+ },
+ {
+  "source": "razorpay",
+  "ref": "pay_7QyjKQl6WLNuf2",
+  "true_student_id": "23EC009",
+  "true_demand_id": "D-23EC009-TUI-EVEN-2026-27",
+  "expected_action": "RECORD",
+  "scenario": "qr_name"
+ },
+ {
+  "source": "razorpay",
+  "ref": "pay_4F5Bs35ptAuFzG",
+  "true_student_id": "23EC009",
+  "true_demand_id": "D-23EC009-HOS-EVEN-2026-27",
+  "expected_action": "NO_ACTION",
+  "scenario": "hostel_clean"
+ },
+ {
+  "source": "razorpay",
+  "ref": "pay_hfDL2nqYqt8Hge",
+  "true_student_id": "25IT006",
+  "true_demand_id": "D-25IT006-TUI-EVEN-2026-27",
+  "expected_action": "RECORD",
+  "scenario": "missed_webhook"
+ },
+ {
+  "source": "bank",
+  "ref": "N97815437876",
+  "true_student_id": "23CS006",
+  "true_demand_id": "D-23CS006-TUI-EVEN-2026-27",
+  "expected_action": "RECORD_PARTIAL",
+  "scenario": "bank_charges"
+ },
+ {
+  "source": "razorpay",
+  "ref": "pay_VoVSAsbA6MDVFm",
+  "true_student_id": "24CE011",
+  "true_demand_id": "D-24CE011-TUI-EVEN-2026-27",
+  "expected_action": "NO_ACTION",
+  "scenario": "clean_online"
+ },
+ {
+  "source": "razorpay",
+  "ref": "pay_kYosx9xIMppAy6",
+  "true_student_id": "25CE010",
+  "true_demand_id": "D-25CE010-TUI-EVEN-2026-27",
+  "expected_action": "RECORD",
+  "scenario": "missed_webhook"
+ },
+ {
+  "source": "bank",
+  "ref": "I11755694796",
+  "true_student_id": "24CE012",
+  "true_demand_id": "D-24CE012-TUI-EVEN-2026-27",
+  "expected_action": "ESCALATE",
+  "scenario": "ambiguous_name"
+ },
+ {
+  "source": "razorpay",
+  "ref": "pay_x3RpIRYrThY1Hr",
+  "true_student_id": "24CE012",
+  "true_demand_id": "D-24CE012-HOS-EVEN-2026-27",
+  "expected_action": "NO_ACTION",
+  "scenario": "hostel_clean"
+ },
+ {
+  "source": "bank",
+  "ref": "U75715134534",
+  "true_student_id": "23EC010",
+  "true_demand_id": "D-23EC010-TUI-EVEN-2026-27",
+  "expected_action": "RECORD",
+  "scenario": "bank_roll"
+ },
+ {
+  "source": "bank",
+  "ref": "U32190781626",
+  "true_student_id": "25AD014",
+  "true_demand_id": "D-25AD014-TUI-EVEN-2026-27",
+  "expected_action": "RECORD",
+  "scenario": "bank_roll"
+ },
+ {
+  "source": "razorpay",
+  "ref": "pay_nAwTf1MuNrzrbk",
+  "true_student_id": "26CE013",
+  "true_demand_id": "D-26CE013-TUI-EVEN-2026-27",
+  "expected_action": "RECORD",
+  "scenario": "qr_name"
+ },
+ {
+  "source": "razorpay",
+  "ref": "pay_cn1XYu8UudSm68",
+  "true_student_id": "26CE013",
+  "true_demand_id": "D-26CE013-HOS-EVEN-2026-27",
+  "expected_action": "NO_ACTION",
+  "scenario": "hostel_clean"
+ },
+ {
+  "source": "bank",
+  "ref": "N90927634513",
+  "true_student_id": "25CE011",
+  "true_demand_id": "D-25CE011-TUI-EVEN-2026-27",
+  "expected_action": "RECORD",
+  "scenario": "bank_name"
+ },
+ {
+  "source": "counter",
+  "ref": "CR-00019",
+  "true_student_id": "24CE013",
+  "true_demand_id": "D-24CE013-TUI-EVEN-2026-27",
+  "expected_action": "NO_ACTION",
+  "scenario": "clean_counter"
+ },
+ {
+  "source": "counter",
+  "ref": "CR-00020",
+  "true_student_id": "24CS006",
+  "true_demand_id": "D-24CS006-TUI-EVEN-2026-27",
+  "expected_action": "NO_ACTION",
+  "scenario": "dup_counter_online"
+ },
+ {
+  "source": "razorpay",
+  "ref": "pay_tKu6pAHkgXEIIg",
+  "true_student_id": "24CS006",
+  "true_demand_id": "D-24CS006-TUI-EVEN-2026-27",
+  "expected_action": "ADJUST",
+  "scenario": "dup_counter_online"
+ },
+ {
+  "source": "razorpay",
+  "ref": "pay_RmzdmlF28QuRP4",
+  "true_student_id": "25CE012",
+  "true_demand_id": "D-25CE012-TUI-EVEN-2026-27",
+  "expected_action": "NO_ACTION",
+  "scenario": "dup_online_twice"
+ },
+ {
+  "source": "razorpay",
+  "ref": "pay_iiic9o8iPcxOfP",
+  "true_student_id": "25CE012",
+  "true_demand_id": "D-25CE012-TUI-EVEN-2026-27",
+  "expected_action": "ADJUST",
+  "scenario": "dup_online_twice"
+ },
+ {
+  "source": "bank",
+  "ref": "I52516359122",
+  "true_student_id": "26ME013",
+  "true_demand_id": "D-26ME013-TUI-EVEN-2026-27",
+  "expected_action": "RECORD",
+  "scenario": "roll_typo"
+ },
+ {
+  "source": "counter",
+  "ref": "CR-00021",
+  "true_student_id": "23IT005",
+  "true_demand_id": "D-23IT005-TUI-EVEN-2026-27",
+  "expected_action": "NO_ACTION",
+  "scenario": "dup_counter_online"
+ },
+ {
+  "source": "razorpay",
+  "ref": "pay_6pUND4YrJNwMZw",
+  "true_student_id": "23IT005",
+  "true_demand_id": "D-23IT005-TUI-EVEN-2026-27",
+  "expected_action": "REFUND",
+  "scenario": "dup_counter_online"
+ },
+ {
+  "source": "razorpay",
+  "ref": "pay_zKwrB9qVAtomJQ",
+  "true_student_id": "23CE007",
+  "true_demand_id": "D-23CE007-TUI-EVEN-2026-27",
+  "expected_action": "RECORD",
+  "scenario": "missed_webhook"
+ },
+ {
+  "source": "razorpay",
+  "ref": "pay_UHnq6rIFAPbWyH",
+  "true_student_id": "25ME009",
+  "true_demand_id": "D-25ME009-TUI-EVEN-2026-27",
+  "expected_action": "NO_ACTION",
+  "scenario": "clean_online"
+ },
+ {
+  "source": "razorpay",
+  "ref": "pay_bXDxDkZafHADIS",
+  "true_student_id": "25ME009",
+  "true_demand_id": "D-25ME009-HOS-EVEN-2026-27",
+  "expected_action": "NO_ACTION",
+  "scenario": "hostel_clean"
+ },
+ {
+  "source": "bank",
+  "ref": "N52733215818",
+  "true_student_id": "26AD005",
+  "true_demand_id": "D-26AD005-TUI-EVEN-2026-27",
+  "expected_action": "RECORD",
+  "scenario": "two_typos"
+ },
+ {
+  "source": "razorpay",
+  "ref": "pay_lz4SJfz9bQInng",
+  "true_student_id": "25ME010",
+  "true_demand_id": "D-25ME010-TUI-EVEN-2026-27",
+  "expected_action": "RECORD",
+  "scenario": "missed_webhook"
+ },
+ {
+  "source": "razorpay",
+  "ref": "pay_7qXrZHQfdeALc9",
+  "true_student_id": "25CE013",
+  "true_demand_id": "D-25CE013-TUI-EVEN-2026-27",
+  "expected_action": "NO_ACTION",
+  "scenario": "clean_online"
+ },
+ {
+  "source": "razorpay",
+  "ref": "pay_h49UeMcsh0mFUu",
+  "true_student_id": "23AD006",
+  "true_demand_id": "D-23AD006-TUI-EVEN-2026-27",
+  "expected_action": "NO_ACTION",
+  "scenario": "clean_online"
+ },
+ {
+  "source": "counter",
+  "ref": "CR-00022",
+  "true_student_id": "25ME011",
+  "true_demand_id": "D-25ME011-TUI-EVEN-2026-27",
+  "expected_action": "NO_ACTION",
+  "scenario": "clean_counter"
+ },
+ {
+  "source": "razorpay",
+  "ref": "pay_miRKt0bi4Pa8GX",
+  "true_student_id": "25ME011",
+  "true_demand_id": "D-25ME011-HOS-EVEN-2026-27",
+  "expected_action": "NO_ACTION",
+  "scenario": "hostel_clean"
+ },
+ {
+  "source": "razorpay",
+  "ref": "pay_We4EMg9hJrpjv2",
+  "true_student_id": "23CE008",
+  "true_demand_id": "D-23CE008-TUI-EVEN-2026-27",
+  "expected_action": "NO_ACTION",
+  "scenario": "clean_online"
+ },
+ {
+  "source": "bank",
+  "ref": "I54634231374",
+  "true_student_id": "24AD009",
+  "true_demand_id": "D-24AD009-TUI-EVEN-2026-27",
+  "expected_action": "ESCALATE",
+  "scenario": "initials_name"
+ },
+ {
+  "source": "counter",
+  "ref": "CR-00023",
+  "true_student_id": "26IT010",
+  "true_demand_id": "D-26IT010-TUI-EVEN-2026-27",
+  "expected_action": "NO_ACTION",
+  "scenario": "clean_counter"
+ },
+ {
+  "source": "counter",
+  "ref": "CR-00024",
+  "true_student_id": "24AD010",
+  "true_demand_id": "D-24AD010-TUI-EVEN-2026-27",
+  "expected_action": "NO_ACTION",
+  "scenario": "clean_counter"
+ },
+ {
+  "source": "razorpay",
+  "ref": "pay_LF8L8bg9RvB64m",
+  "true_student_id": "26AD006",
+  "true_demand_id": "D-26AD006-TUI-EVEN-2026-27",
+  "expected_action": "RECORD",
+  "scenario": "qr_phone"
+ },
+ {
+  "source": "razorpay",
+  "ref": "pay_9xO71qWFWga88z",
+  "true_student_id": "26AD006",
+  "true_demand_id": "D-26AD006-HOS-EVEN-2026-27",
+  "expected_action": "NO_ACTION",
+  "scenario": "hostel_clean"
+ },
+ {
+  "source": "counter",
+  "ref": "CR-00025",
+  "true_student_id": "26EC011",
+  "true_demand_id": "D-26EC011-TUI-EVEN-2026-27",
+  "expected_action": "NO_ACTION",
+  "scenario": "dup_counter_online"
+ },
+ {
+  "source": "razorpay",
+  "ref": "pay_D1GwLKbqcUqLhx",
+  "true_student_id": "26EC011",
+  "true_demand_id": "D-26EC011-TUI-EVEN-2026-27",
+  "expected_action": "ADJUST",
+  "scenario": "dup_counter_online"
+ },
+ {
+  "source": "razorpay",
+  "ref": "pay_8LCohH0bsM4Sus",
+  "true_student_id": "23AD007",
+  "true_demand_id": "D-23AD007-TUI-EVEN-2026-27",
+  "expected_action": "NO_ACTION",
+  "scenario": "clean_online"
+ },
+ {
+  "source": "razorpay",
+  "ref": "pay_nxUE4N8PoIVPgZ",
+  "true_student_id": "23EC011",
+  "true_demand_id": "D-23EC011-TUI-EVEN-2026-27",
+  "expected_action": "RECORD",
+  "scenario": "missed_webhook"
+ },
+ {
+  "source": "razorpay",
+  "ref": "pay_Vl3az7Jds3GXAx",
+  "true_student_id": "24AD011",
+  "true_demand_id": "D-24AD011-TUI-EVEN-2026-27",
+  "expected_action": "NO_ACTION",
+  "scenario": "late_auth_paid"
+ },
+ {
+  "source": "razorpay",
+  "ref": "pay_nbrDyMN0ssVE4u",
+  "true_student_id": "24AD011",
+  "true_demand_id": "D-24AD011-TUI-EVEN-2026-27",
+  "expected_action": "LET_AUTO_REFUND",
+  "scenario": "late_auth_paid"
+ },
+ {
+  "source": "razorpay",
+  "ref": "pay_tr75xZIxkkCoVn",
+  "true_student_id": "24AD011",
+  "true_demand_id": "D-24AD011-HOS-EVEN-2026-27",
+  "expected_action": "NO_ACTION",
+  "scenario": "hostel_clean"
+ },
+ {
+  "source": "razorpay",
+  "ref": "pay_E6LZbfC5khQK3x",
+  "true_student_id": "26CS010",
+  "true_demand_id": "D-26CS010-TUI-EVEN-2026-27",
+  "expected_action": "RECORD",
+  "scenario": "missed_webhook"
+ },
+ {
+  "source": "razorpay",
+  "ref": "pay_opxnLfddbROAxl",
+  "true_student_id": "26AD007",
+  "true_demand_id": "D-26AD007-TUI-EVEN-2026-27",
+  "expected_action": "RECORD",
+  "scenario": "missed_webhook"
+ },
+ {
+  "source": "razorpay",
+  "ref": "pay_7OD4HeurTZBWhs",
+  "true_student_id": "23ME005",
+  "true_demand_id": "D-23ME005-TUI-EVEN-2026-27",
+  "expected_action": "CAPTURE_AND_RECORD",
+  "scenario": "late_auth_unpaid"
+ },
+ {
+  "source": "bank",
+  "ref": "I73366700558",
+  "true_student_id": "23AD008",
+  "true_demand_id": "D-23AD008-TUI-EVEN-2026-27",
+  "expected_action": "ESCALATE",
+  "scenario": "initials_name"
+ },
+ {
+  "source": "razorpay",
+  "ref": "pay_uimEHKeiYGrFz4",
+  "true_student_id": "23AD008",
+  "true_demand_id": "D-23AD008-HOS-EVEN-2026-27",
+  "expected_action": "NO_ACTION",
+  "scenario": "hostel_clean"
+ },
+ {
+  "source": "bank",
+  "ref": "N07439559126",
+  "true_student_id": "26IT011",
+  "true_demand_id": "D-26IT011-TUI-EVEN-2026-27",
+  "expected_action": "RECORD",
+  "scenario": "roll_typo"
+ },
+ {
+  "source": "razorpay",
+  "ref": "pay_2vnGcgr1YXkAsA",
+  "true_student_id": "25CS010",
+  "true_demand_id": "D-25CS010-TUI-EVEN-2026-27",
+  "expected_action": "NO_ACTION",
+  "scenario": "clean_online"
+ },
+ {
+  "source": "razorpay",
+  "ref": "pay_rXrwhtMt7J8zx5",
+  "true_student_id": "24IT010",
+  "true_demand_id": "D-24IT010-HOS-EVEN-2026-27",
+  "expected_action": "NO_ACTION",
+  "scenario": "hostel_clean"
+ },
+ {
+  "source": "bank",
+  "ref": "I71977652621",
+  "true_student_id": "23CS007",
+  "true_demand_id": "D-23CS007-TUI-EVEN-2026-27",
+  "expected_action": "RECORD",
+  "scenario": "roll_typo"
+ },
+ {
+  "source": "razorpay",
+  "ref": "pay_8SC2x1sOCmOGfC",
+  "true_student_id": "23CS007",
+  "true_demand_id": "D-23CS007-HOS-EVEN-2026-27",
+  "expected_action": "NO_ACTION",
+  "scenario": "hostel_clean"
+ },
+ {
+  "source": "bank",
+  "ref": "U62094743421",
+  "true_student_id": "25CE014",
+  "true_demand_id": "D-25CE014-TUI-EVEN-2026-27",
+  "expected_action": "RECORD",
+  "scenario": "bank_roll"
+ },
+ {
+  "source": "razorpay",
+  "ref": "pay_7HmUABJbWk8HzS",
+  "true_student_id": "25CE014",
+  "true_demand_id": "D-25CE014-HOS-EVEN-2026-27",
+  "expected_action": "RECORD",
+  "scenario": "hostel_missed_webhook"
+ },
+ {
+  "source": "razorpay",
+  "ref": "pay_VfIndO3aguyDWG",
+  "true_student_id": "25ME012",
+  "true_demand_id": "D-25ME012-TUI-EVEN-2026-27",
+  "expected_action": "NO_ACTION",
+  "scenario": "clean_online"
+ },
+ {
+  "source": "razorpay",
+  "ref": "pay_GOrODCvdcNgz5x",
+  "true_student_id": "25ME012",
+  "true_demand_id": "D-25ME012-HOS-EVEN-2026-27",
+  "expected_action": "NO_ACTION",
+  "scenario": "hostel_clean"
+ },
+ {
+  "source": "razorpay",
+  "ref": "pay_w5AX8gJDZBJSmm",
+  "true_student_id": "24IT011",
+  "true_demand_id": "D-24IT011-TUI-EVEN-2026-27",
+  "expected_action": "NO_ACTION",
+  "scenario": "clean_online"
+ },
+ {
+  "source": "razorpay",
+  "ref": "pay_pOVFryOf4RucQH",
+  "true_student_id": "23EC012",
+  "true_demand_id": "D-23EC012-TUI-EVEN-2026-27",
+  "expected_action": "NO_ACTION",
+  "scenario": "clean_online"
+ },
+ {
+  "source": "razorpay",
+  "ref": "pay_WvjZlUAIOpexTd",
+  "true_student_id": "25CS011",
+  "true_demand_id": "D-25CS011-TUI-EVEN-2026-27",
+  "expected_action": "RECORD",
+  "scenario": "qr_name"
+ },
+ {
+  "source": "razorpay",
+  "ref": "pay_TO5mWdBfeZSrlP",
+  "true_student_id": "23EC013",
+  "true_demand_id": "D-23EC013-TUI-EVEN-2026-27",
+  "expected_action": "NO_ACTION",
+  "scenario": "clean_online"
+ },
+ {
+  "source": "razorpay",
+  "ref": "pay_SAVyCsLSx0mWaM",
+  "true_student_id": "25CS012",
+  "true_demand_id": "D-25CS012-TUI-EVEN-2026-27",
+  "expected_action": "NO_ACTION",
+  "scenario": "clean_online"
+ },
+ {
+  "source": "bank",
+  "ref": "I63769185726",
+  "true_student_id": "23CE009",
+  "true_demand_id": "D-23CE009-TUI-EVEN-2026-27",
+  "expected_action": "ESCALATE",
+  "scenario": "initials_name"
+ },
+ {
+  "source": "razorpay",
+  "ref": "pay_jaFivJmqDuCI0n",
+  "true_student_id": "23CE009",
+  "true_demand_id": "D-23CE009-HOS-EVEN-2026-27",
+  "expected_action": "NO_ACTION",
+  "scenario": "hostel_clean"
+ },
+ {
+  "source": "razorpay",
+  "ref": "pay_2f9EiOAjGtHq33",
+  "true_student_id": "23ME006",
+  "true_demand_id": "D-23ME006-TUI-EVEN-2026-27",
+  "expected_action": "RECORD",
+  "scenario": "missed_webhook"
+ },
+ {
+  "source": "bank",
+  "ref": "N67603037735",
+  "true_student_id": "24ME007",
+  "true_demand_id": "D-24ME007-TUI-EVEN-2026-27",
+  "expected_action": "RECORD_AND_ADJUST_EXCESS",
+  "scenario": "overpay_bank"
+ },
+ {
+  "source": "bank",
+  "ref": "N46786128893",
+  "true_student_id": null,
+  "true_demand_id": null,
+  "expected_action": "ESCALATE",
+  "scenario": "unidentifiable"
+ },
+ {
+  "source": "bank",
+  "ref": "U00850410985",
+  "true_student_id": null,
+  "true_demand_id": null,
+  "expected_action": "ESCALATE",
+  "scenario": "unidentifiable"
+ },
+ {
+  "source": "razorpay",
+  "ref": "pay_pzk4bWf9PAe01J",
+  "true_student_id": "23CE010",
+  "true_demand_id": "D-23CE010-TUI-EVEN-2026-27",
+  "expected_action": "NO_ACTION",
+  "scenario": "clean_online"
+ },
+ {
+  "source": "razorpay",
+  "ref": "pay_EmBF8fKhtPLDz1",
+  "true_student_id": "23CE010",
+  "true_demand_id": "D-23CE010-HOS-EVEN-2026-27",
+  "expected_action": "RECORD",
+  "scenario": "hostel_missed_webhook"
+ },
+ {
+  "source": "bank",
+  "ref": "I38659425960",
+  "true_student_id": "23IT006",
+  "true_demand_id": "D-23IT006-TUI-EVEN-2026-27",
+  "expected_action": "RECORD",
+  "scenario": "bank_roll"
+ },
+ {
+  "source": "razorpay",
+  "ref": "pay_9ul4L3HLCKotHi",
+  "true_student_id": "23IT006",
+  "true_demand_id": "D-23IT006-HOS-EVEN-2026-27",
+  "expected_action": "RECORD",
+  "scenario": "hostel_missed_webhook"
+ },
+ {
+  "source": "bank",
+  "ref": "N93700079148",
+  "true_student_id": "24CS007",
+  "true_demand_id": "D-24CS007-TUI-EVEN-2026-27",
+  "expected_action": "RECORD",
+  "scenario": "bank_name"
+ },
+ {
+  "source": "razorpay",
+  "ref": "pay_wcSlqRl6I3vCdo",
+  "true_student_id": "26IT012",
+  "true_demand_id": "D-26IT012-TUI-EVEN-2026-27",
+  "expected_action": "RECORD",
+  "scenario": "missed_webhook"
+ },
+ {
+  "source": "razorpay",
+  "ref": "pay_0znhIx2a7Nbiqk",
+  "true_student_id": "26IT012",
+  "true_demand_id": "D-26IT012-HOS-EVEN-2026-27",
+  "expected_action": "NO_ACTION",
+  "scenario": "hostel_clean"
+ },
+ {
+  "source": "razorpay",
+  "ref": "pay_XBo6TrbYEWfNry",
+  "true_student_id": "24IT013",
+  "true_demand_id": "D-24IT013-TUI-EVEN-2026-27",
+  "expected_action": "RECORD_AND_ADJUST_EXCESS",
+  "scenario": "overpay_link"
+ },
+ {
+  "source": "razorpay",
+  "ref": "pay_o6vHAjzEAystj1",
+  "true_student_id": "24ME008",
+  "true_demand_id": "D-24ME008-TUI-EVEN-2026-27",
+  "expected_action": "RECORD",
+  "scenario": "missed_webhook"
+ },
+ {
+  "source": "bank",
+  "ref": "N18485663879",
+  "true_student_id": "26EC013",
+  "true_demand_id": "D-26EC013-TUI-EVEN-2026-27",
+  "expected_action": "RECORD",
+  "scenario": "bank_name"
+ },
+ {
+  "source": "razorpay",
+  "ref": "pay_VVJRB4Ei8tN5P8",
+  "true_student_id": "26ME015",
+  "true_demand_id": "D-26ME015-TUI-EVEN-2026-27",
+  "expected_action": "RECORD",
+  "scenario": "missed_webhook"
+ },
+ {
+  "source": "razorpay",
+  "ref": "pay_CqQPonE1VlXSgi",
+  "true_student_id": "25CS013",
+  "true_demand_id": "D-25CS013-TUI-EVEN-2026-27",
+  "expected_action": "NO_ACTION",
+  "scenario": "clean_online"
+ },
+ {
+  "source": "counter",
+  "ref": "CR-00026",
+  "true_student_id": "23AD009",
+  "true_demand_id": "D-23AD009-TUI-EVEN-2026-27",
+  "expected_action": "NO_ACTION",
+  "scenario": "clean_counter"
+ },
+ {
+  "source": "bank",
+  "ref": "I83161032173",
+  "true_student_id": "25CS014",
+  "true_demand_id": "D-25CS014-TUI-EVEN-2026-27",
+  "expected_action": "RECORD",
+  "scenario": "roll_typo"
+ },
+ {
+  "source": "counter",
+  "ref": "CR-00027",
+  "true_student_id": "23CE011",
+  "true_demand_id": "D-23CE011-TUI-EVEN-2026-27",
+  "expected_action": "NO_ACTION",
+  "scenario": "clean_counter"
+ },
+ {
+  "source": "bank",
+  "ref": "N49383666944",
+  "true_student_id": "26EC014",
+  "true_demand_id": "D-26EC014-TUI-EVEN-2026-27",
+  "expected_action": "SPLIT_SIBLINGS",
+  "scenario": "sibling_combined",
+  "expected_splits": [
+   "26CE015",
+   "26EC014"
+  ]
+ },
+ {
+  "source": "razorpay",
+  "ref": "pay_kAFGFWBjK5AoLA",
+  "true_student_id": "26EC014",
+  "true_demand_id": "D-26EC014-HOS-EVEN-2026-27",
+  "expected_action": "RECORD",
+  "scenario": "hostel_missed_webhook"
+ },
+ {
+  "source": "bank",
+  "ref": "I03651897428",
+  "true_student_id": "25CE015",
+  "true_demand_id": "D-25CE015-TUI-EVEN-2026-27",
+  "expected_action": "RECORD_PARTIAL",
+  "scenario": "bank_charges"
+ },
+ {
+  "source": "bank",
+  "ref": "U95058021162",
+  "true_student_id": "26CS011",
+  "true_demand_id": "D-26CS011-TUI-EVEN-2026-27",
+  "expected_action": "RECORD_PARTIAL",
+  "scenario": "bank_charges"
+ },
+ {
+  "source": "counter",
+  "ref": "CR-00028",
+  "true_student_id": "25AD015",
+  "true_demand_id": "D-25AD015-TUI-EVEN-2026-27",
+  "expected_action": "NO_ACTION",
+  "scenario": "clean_counter"
+ },
+ {
+  "source": "razorpay",
+  "ref": "pay_DVBCLdSsbrq3GR",
+  "true_student_id": "26IT013",
+  "true_demand_id": "D-26IT013-TUI-EVEN-2026-27",
+  "expected_action": "RECORD",
+  "scenario": "qr_name"
+ },
+ {
+  "source": "razorpay",
+  "ref": "pay_dFoMjKpJetnCWh",
+  "true_student_id": "26AD008",
+  "true_demand_id": "D-26AD008-TUI-EVEN-2026-27",
+  "expected_action": "NO_ACTION",
+  "scenario": "clean_online"
+ },
+ {
+  "source": "razorpay",
+  "ref": "pay_UGIIcn6N2ktyVc",
+  "true_student_id": "26AD008",
+  "true_demand_id": "D-26AD008-HOS-EVEN-2026-27",
+  "expected_action": "NO_ACTION",
+  "scenario": "hostel_clean"
+ },
+ {
+  "source": "counter",
+  "ref": "CR-00029",
+  "true_student_id": "26ME016",
+  "true_demand_id": "D-26ME016-TUI-EVEN-2026-27",
+  "expected_action": "NO_ACTION",
+  "scenario": "dup_counter_online"
+ },
+ {
+  "source": "razorpay",
+  "ref": "pay_pxgtjgHHwobImT",
+  "true_student_id": "26ME016",
+  "true_demand_id": "D-26ME016-TUI-EVEN-2026-27",
+  "expected_action": "ADJUST",
+  "scenario": "dup_counter_online"
+ },
+ {
+  "source": "razorpay",
+  "ref": "pay_AlcvfRgdDahoI2",
+  "true_student_id": "24CS008",
+  "true_demand_id": "D-24CS008-TUI-EVEN-2026-27",
+  "expected_action": "NO_ACTION",
+  "scenario": "late_auth_paid"
+ },
+ {
+  "source": "razorpay",
+  "ref": "pay_uZLCEoBQhUFziA",
+  "true_student_id": "24CS008",
+  "true_demand_id": "D-24CS008-TUI-EVEN-2026-27",
+  "expected_action": "LET_AUTO_REFUND",
+  "scenario": "late_auth_paid"
+ },
+ {
+  "source": "razorpay",
+  "ref": "pay_kiQ5VrxesyxEmn",
+  "true_student_id": "26CE014",
+  "true_demand_id": "D-26CE014-TUI-EVEN-2026-27",
+  "expected_action": "RECORD",
+  "scenario": "missed_webhook"
+ },
+ {
+  "source": "razorpay",
+  "ref": "pay_tHJK35nIWobHEL",
+  "true_student_id": "26CE014",
+  "true_demand_id": "D-26CE014-HOS-EVEN-2026-27",
+  "expected_action": "RECORD",
+  "scenario": "hostel_missed_webhook"
+ },
+ {
+  "source": "razorpay",
+  "ref": "pay_WR6hNDdund4dUQ",
+  "true_student_id": "24EC005",
+  "true_demand_id": "D-24EC005-TUI-EVEN-2026-27",
+  "expected_action": "RECORD_PARTIAL",
+  "scenario": "underpay"
+ },
+ {
+  "source": "bank",
+  "ref": "I57852585463",
+  "true_student_id": "24ME009",
+  "true_demand_id": "D-24ME009-TUI-EVEN-2026-27",
+  "expected_action": "SPLIT_SIBLINGS",
+  "scenario": "sibling_combined",
+  "expected_splits": [
+   "24ME009",
+   "26CE016"
+  ]
+ },
+ {
+  "source": "razorpay",
+  "ref": "pay_Q7Rzp9mfK8wvYU",
+  "true_student_id": "23IT007",
+  "true_demand_id": "D-23IT007-TUI-EVEN-2026-27",
+  "expected_action": "NO_ACTION",
+  "scenario": "clean_online"
+ },
+ {
+  "source": "razorpay",
+  "ref": "pay_hmZEAElQkyXQAh",
+  "true_student_id": "24CE014",
+  "true_demand_id": "D-24CE014-TUI-EVEN-2026-27",
+  "expected_action": "NO_ACTION",
+  "scenario": "clean_online"
+ },
+ {
+  "source": "razorpay",
+  "ref": "pay_71Q4HZj09nNjt7",
+  "true_student_id": "23ME007",
+  "true_demand_id": "D-23ME007-TUI-EVEN-2026-27",
+  "expected_action": "NO_ACTION",
+  "scenario": "dup_online_twice"
+ },
+ {
+  "source": "razorpay",
+  "ref": "pay_9RzcRyJqqZSItf",
+  "true_student_id": "23ME007",
+  "true_demand_id": "D-23ME007-TUI-EVEN-2026-27",
+  "expected_action": "REFUND",
+  "scenario": "dup_online_twice"
+ },
+ {
+  "source": "razorpay",
+  "ref": "pay_4b9L1RCN3u65zF",
+  "true_student_id": "23CS008",
+  "true_demand_id": "D-23CS008-TUI-EVEN-2026-27",
+  "expected_action": "NO_ACTION",
+  "scenario": "clean_online"
+ }
+]

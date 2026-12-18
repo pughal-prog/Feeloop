@@ -1,0 +1,234 @@
+[
+ {
+  "receipt_no": "CR-00001",
+  "student_id": "23IT001",
+  "demand_id": "D-23IT001-TUI-EVEN-2026-27",
+  "amount": 80000,
+  "mode": "cash",
+  "date": "2026-12-02T21:58:00+05:30"
+ },
+ {
+  "receipt_no": "CR-00002",
+  "student_id": "26IT002",
+  "demand_id": "D-26IT002-TUI-EVEN-2026-27",
+  "amount": 80000,
+  "mode": "cash",
+  "date": "2026-12-16T08:33:00+05:30"
+ },
+ {
+  "receipt_no": "CR-00003",
+  "student_id": "23CE001",
+  "demand_id": "D-23CE001-TUI-EVEN-2026-27",
+  "amount": 60000,
+  "mode": "dd",
+  "date": "2026-12-05T12:37:00+05:30"
+ },
+ {
+  "receipt_no": "CR-00004",
+  "student_id": "24AD002",
+  "demand_id": "D-24AD002-TUI-EVEN-2026-27",
+  "amount": 90000,
+  "mode": "cash",
+  "date": "2026-12-01T15:07:00+05:30"
+ },
+ {
+  "receipt_no": "CR-00005",
+  "student_id": "26EC005",
+  "demand_id": "D-26EC005-TUI-EVEN-2026-27",
+  "amount": 75000,
+  "mode": "cash",
+  "date": "2026-12-03T10:46:00+05:30"
+ },
+ {
+  "receipt_no": "CR-00006",
+  "student_id": "25AD003",
+  "demand_id": "D-25AD003-TUI-EVEN-2026-27",
+  "amount": 90000,
+  "mode": "dd",
+  "date": "2026-12-01T10:57:00+05:30"
+ },
+ {
+  "receipt_no": "CR-00007",
+  "student_id": "26IT004",
+  "demand_id": "D-26IT004-TUI-EVEN-2026-27",
+  "amount": 80000,
+  "mode": "dd",
+  "date": "2026-12-02T20:37:00+05:30"
+ },
+ {
+  "receipt_no": "CR-00008",
+  "student_id": "25CS004",
+  "demand_id": "D-25CS004-TUI-EVEN-2026-27",
+  "amount": 85000,
+  "mode": "dd",
+  "date": "2026-12-01T12:32:00+05:30"
+ },
+ {
+  "receipt_no": "CR-00009",
+  "student_id": "24ME002",
+  "demand_id": "D-24ME002-TUI-EVEN-2026-27",
+  "amount": 65000,
+  "mode": "dd",
+  "date": "2026-12-15T12:17:00+05:30"
+ },
+ {
+  "receipt_no": "CR-00010",
+  "student_id": "24CE006",
+  "demand_id": "D-24CE006-TUI-EVEN-2026-27",
+  "amount": 60000,
+  "mode": "dd",
+  "date": "2026-12-13T15:05:00+05:30"
+ },
+ {
+  "receipt_no": "CR-00011",
+  "student_id": "25CE005",
+  "demand_id": "D-25CE005-TUI-EVEN-2026-27",
+  "amount": 60000,
+  "mode": "cash",
+  "date": "2026-12-13T18:39:00+05:30"
+ },
+ {
+  "receipt_no": "CR-00012",
+  "student_id": "24IT005",
+  "demand_id": "D-24IT005-TUI-EVEN-2026-27",
+  "amount": 80000,
+  "mode": "dd",
+  "date": "2026-12-04T08:36:00+05:30"
+ },
+ {
+  "receipt_no": "CR-00013",
+  "student_id": "26AD003",
+  "demand_id": "D-26AD003-TUI-EVEN-2026-27",
+  "amount": 90000,
+  "mode": "dd",
+  "date": "2026-12-15T20:53:00+05:30"
+ },
+ {
+  "receipt_no": "CR-00014",
+  "student_id": "24AD006",
+  "demand_id": "D-24AD006-TUI-EVEN-2026-27",
+  "amount": 90000,
+  "mode": "cash",
+  "date": "2026-12-12T19:47:00+05:30"
+ },
+ {
+  "receipt_no": "CR-00015",
+  "student_id": "25CE006",
+  "demand_id": "D-25CE006-TUI-EVEN-2026-27",
+  "amount": 60000,
+  "mode": "cash",
+  "date": "2026-12-08T16:01:00+05:30"
+ },
+ {
+  "receipt_no": "CR-00016",
+  "student_id": "24CE008",
+  "demand_id": "D-24CE008-TUI-EVEN-2026-27",
+  "amount": 60000,
+  "mode": "dd",
+  "date": "2026-12-09T20:35:00+05:30"
+ },
+ {
+  "receipt_no": "CR-00017",
+  "student_id": "25CE008",
+  "demand_id": "D-25CE008-TUI-EVEN-2026-27",
+  "amount": 60000,
+  "mode": "cash",
+  "date": "2026-12-01T16:58:00+05:30"
+ },
+ {
+  "receipt_no": "CR-00018",
+  "student_id": "26CS009",
+  "demand_id": "D-26CS009-TUI-EVEN-2026-27",
+  "amount": 85000,
+  "mode": "dd",
+  "date": "2026-12-03T12:10:00+05:30"
+ },
+ {
+  "receipt_no": "CR-00019",
+  "student_id": "24CE013",
+  "demand_id": "D-24CE013-TUI-EVEN-2026-27",
+  "amount": 60000,
+  "mode": "dd",
+  "date": "2026-12-15T16:33:00+05:30"
+ },
+ {
+  "receipt_no": "CR-00020",
+  "student_id": "24CS006",
+  "demand_id": "D-24CS006-TUI-EVEN-2026-27",
+  "amount": 85000,
+  "mode": "cash",
+  "date": "2026-12-06T11:04:00+05:30"
+ },
+ {
+  "receipt_no": "CR-00021",
+  "student_id": "23IT005",
+  "demand_id": "D-23IT005-TUI-EVEN-2026-27",
+  "amount": 80000,
+  "mode": "dd",
+  "date": "2026-12-06T21:55:00+05:30"
+ },
+ {
+  "receipt_no": "CR-00022",
+  "student_id": "25ME011",
+  "demand_id": "D-25ME011-TUI-EVEN-2026-27",
+  "amount": 65000,
+  "mode": "dd",
+  "date": "2026-12-05T08:13:00+05:30"
+ },
+ {
+  "receipt_no": "CR-00023",
+  "student_id": "26IT010",
+  "demand_id": "D-26IT010-TUI-EVEN-2026-27",
+  "amount": 80000,
+  "mode": "dd",
+  "date": "2026-12-03T08:08:00+05:30"
+ },
+ {
+  "receipt_no": "CR-00024",
+  "student_id": "24AD010",
+  "demand_id": "D-24AD010-TUI-EVEN-2026-27",
+  "amount": 90000,
+  "mode": "dd",
+  "date": "2026-12-03T19:29:00+05:30"
+ },
+ {
+  "receipt_no": "CR-00025",
+  "student_id": "26EC011",
+  "demand_id": "D-26EC011-TUI-EVEN-2026-27",
+  "amount": 75000,
+  "mode": "cash",
+  "date": "2026-12-05T20:48:00+05:30"
+ },
+ {
+  "receipt_no": "CR-00026",
+  "student_id": "23AD009",
+  "demand_id": "D-23AD009-TUI-EVEN-2026-27",
+  "amount": 90000,
+  "mode": "cash",
+  "date": "2026-12-06T14:22:00+05:30"
+ },
+ {
+  "receipt_no": "CR-00027",
+  "student_id": "23CE011",
+  "demand_id": "D-23CE011-TUI-EVEN-2026-27",
+  "amount": 60000,
+  "mode": "dd",
+  "date": "2026-12-03T12:40:00+05:30"
+ },
+ {
+  "receipt_no": "CR-00028",
+  "student_id": "25AD015",
+  "demand_id": "D-25AD015-TUI-EVEN-2026-27",
+  "amount": 90000,
+  "mode": "cash",
+  "date": "2026-12-02T21:43:00+05:30"
+ },
+ {
+  "receipt_no": "CR-00029",
+  "student_id": "26ME016",
+  "demand_id": "D-26ME016-TUI-EVEN-2026-27",
+  "amount": 65000,
+  "mode": "dd",
+  "date": "2026-12-04T12:26:00+05:30"
+ }
+]

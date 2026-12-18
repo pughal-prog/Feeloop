@@ -1,0 +1,102 @@
+[
+ {
+  "seed": 9001,
+  "receipts": 387,
+  "accuracy": 0.9948,
+  "errors": 2,
+  "errors_that_failed_safe": 2,
+  "wrong_refund_rs": 0,
+  "wrong_student_rs": 0,
+  "per_min": 9028
+ },
+ {
+  "seed": 9002,
+  "receipts": 393,
+  "accuracy": 0.9975,
+  "errors": 1,
+  "errors_that_failed_safe": 1,
+  "wrong_refund_rs": 0,
+  "wrong_student_rs": 0,
+  "per_min": 9345
+ },
+ {
+  "seed": 9003,
+  "receipts": 385,
+  "accuracy": 0.9948,
+  "errors": 2,
+  "errors_that_failed_safe": 2,
+  "wrong_refund_rs": 0,
+  "wrong_student_rs": 0,
+  "per_min": 9039
+ },
+ {
+  "seed": 9004,
+  "receipts": 393,
+  "accuracy": 0.9949,
+  "errors": 2,
+  "errors_that_failed_safe": 2,
+  "wrong_refund_rs": 0,
+  "wrong_student_rs": 0,
+  "per_min": 8985
+ },
+ {
+  "seed": 9005,
+  "receipts": 388,
+  "accuracy": 0.9948,
+  "errors": 2,
+  "errors_that_failed_safe": 2,
+  "wrong_refund_rs": 0,
+  "wrong_student_rs": 0,
+  "per_min": 9162
+ },
+ {
+  "seed": 9006,
+  "receipts": 393,
+  "accuracy": 0.9898,
+  "errors": 4,
+  "errors_that_failed_safe": 4,
+  "wrong_refund_rs": 0,
+  "wrong_student_rs": 0,
+  "per_min": 9028
+ },
+ {
+  "seed": 9007,
+  "receipts": 398,
+  "accuracy": 0.995,
+  "errors": 2,
+  "errors_that_failed_safe": 2,
+  "wrong_refund_rs": 0,
+  "wrong_student_rs": 0,
+  "per_min": 8959
+ },
+ {
+  "seed": 9008,
+  "receipts": 414,
+  "accuracy": 0.9952,
+  "errors": 2,
+  "errors_that_failed_safe": 2,
+  "wrong_refund_rs": 0,
+  "wrong_student_rs": 0,
+  "per_min": 9071
+ },
+ {
+  "seed": 9009,
+  "receipts": 391,
+  "accuracy": 0.9974,
+  "errors": 1,
+  "errors_that_failed_safe": 1,
+  "wrong_refund_rs": 0,
+  "wrong_student_rs": 0,
+  "per_min": 9276
+ },
+ {
+  "seed": 9010,
+  "receipts": 404,
+  "accuracy": 1.0,
+  "errors": 0,
+  "errors_that_failed_safe": 0,
+  "wrong_refund_rs": 0,
+  "wrong_student_rs": 0,
+  "per_min": 9301
+ }
+]

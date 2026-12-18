@@ -1,0 +1,2668 @@
+[
+ {
+  "student_id": "26ME001",
+  "name": "Priya Shankar",
+  "parent_name": "Shankar Velan",
+  "dept": "ME",
+  "year": 1,
+  "parent_phone": "+919208552378",
+  "parent_email": "shankar.velan39@gmail.com",
+  "hosteller": false
+ },
+ {
+  "student_id": "24IT001",
+  "name": "Ashwin Selvam",
+  "parent_name": "Selvam Sundaram",
+  "dept": "IT",
+  "year": 3,
+  "parent_phone": "+919067049165",
+  "parent_email": "selvam.sundaram77@gmail.com",
+  "hosteller": false
+ },
+ {
+  "student_id": "26AD001",
+  "name": "Sanjay Selvam",
+  "parent_name": "Selvam Raman",
+  "dept": "AD",
+  "year": 1,
+  "parent_phone": "+919941625300",
+  "parent_email": "selvam.raman42@gmail.com",
+  "hosteller": false
+ },
+ {
+  "student_id": "25AD001",
+  "name": "Pooja Raja",
+  "parent_name": "Raja Gopal",
+  "dept": "AD",
+  "year": 2,
+  "parent_phone": "+919375663380",
+  "parent_email": "raja.gopal37@gmail.com",
+  "hosteller": false
+ },
+ {
+  "student_id": "26ME002",
+  "name": "Rahul Ganesan",
+  "parent_name": "Ganesan Iyer",
+  "dept": "ME",
+  "year": 1,
+  "parent_phone": "+919807100159",
+  "parent_email": "ganesan.iyer31@gmail.com",
+  "hosteller": true
+ },
+ {
+  "student_id": "24AD001",
+  "name": "Divya Saravanan",
+  "parent_name": "Saravanan Velan",
+  "dept": "AD",
+  "year": 3,
+  "parent_phone": "+919347455631",
+  "parent_email": "saravanan.velan12@gmail.com",
+  "hosteller": false
+ },
+ {
+  "student_id": "25EC001",
+  "name": "Karthik Natarajan",
+  "parent_name": "Natarajan Kumar",
+  "dept": "EC",
+  "year": 2,
+  "parent_phone": "+919192265082",
+  "parent_email": "natarajan.kumar6@gmail.com",
+  "hosteller": true
+ },
+ {
+  "student_id": "25IT001",
+  "name": "Meena Subramani",
+  "parent_name": "Subramani Pandian",
+  "dept": "IT",
+  "year": 2,
+  "parent_phone": "+919913363520",
+  "parent_email": "subramani.pandian92@gmail.com",
+  "hosteller": false
+ },
+ {
+  "student_id": "26ME003",
+  "name": "Vignesh Mohan",
+  "parent_name": "Mohan Arjunan",
+  "dept": "ME",
+  "year": 1,
+  "parent_phone": "+919052507538",
+  "parent_email": "mohan.arjunan22@gmail.com",
+  "hosteller": false
+ },
+ {
+  "student_id": "26IT001",
+  "name": "Lakshmi Palani",
+  "parent_name": "Palani Pillai",
+  "dept": "IT",
+  "year": 1,
+  "parent_phone": "+919972551263",
+  "parent_email": "palani.pillai42@gmail.com",
+  "hosteller": false
+ },
+ {
+  "student_id": "26EC001",
+  "name": "Yogesh Palani",
+  "parent_name": "Palani Swamy",
+  "dept": "EC",
+  "year": 1,
+  "parent_phone": "+919644967213",
+  "parent_email": "palani.swamy14@gmail.com",
+  "hosteller": false
+ },
+ {
+  "student_id": "25IT002",
+  "name": "Anitha Arumugam",
+  "parent_name": "Arumugam Sundaram",
+  "dept": "IT",
+  "year": 2,
+  "parent_phone": "+919772625346",
+  "parent_email": "arumugam.sundaram30@gmail.com",
+  "hosteller": false
+ },
+ {
+  "student_id": "25AD002",
+  "name": "Bharath Shankar",
+  "parent_name": "Shankar Raman",
+  "dept": "AD",
+  "year": 2,
+  "parent_phone": "+919532134774",
+  "parent_email": "shankar.raman51@gmail.com",
+  "hosteller": false
+ },
+ {
+  "student_id": "23IT001",
+  "name": "Ashwin Suresh",
+  "parent_name": "Suresh Sundaram",
+  "dept": "IT",
+  "year": 4,
+  "parent_phone": "+919457690100",
+  "parent_email": "suresh.sundaram7@gmail.com",
+  "hosteller": false
+ },
+ {
+  "student_id": "26AD002",
+  "name": "Meena Palani",
+  "parent_name": "Palani Kumar",
+  "dept": "AD",
+  "year": 1,
+  "parent_phone": "+919335102148",
+  "parent_email": "palani.kumar10@gmail.com",
+  "hosteller": false
+ },
+ {
+  "student_id": "26CE001",
+  "name": "Sowmya Krishnan",
+  "parent_name": "Krishnan Durai",
+  "dept": "CE",
+  "year": 1,
+  "parent_phone": "+919201149991",
+  "parent_email": "krishnan.durai82@gmail.com",
+  "hosteller": false
+ },
+ {
+  "student_id": "26CE002",
+  "name": "Janani Anbu",
+  "parent_name": "Anbu Velan",
+  "dept": "CE",
+  "year": 1,
+  "parent_phone": "+919891174862",
+  "parent_email": "anbu.velan3@gmail.com",
+  "hosteller": false
+ },
+ {
+  "student_id": "26EC002",
+  "name": "Swetha Ravi",
+  "parent_name": "Ravi Durai",
+  "dept": "EC",
+  "year": 1,
+  "parent_phone": "+919710604849",
+  "parent_email": "ravi.durai74@gmail.com",
+  "hosteller": false
+ },
+ {
+  "student_id": "26CE003",
+  "name": "Brindha Kumar",
+  "parent_name": "Kumar Natesan",
+  "dept": "CE",
+  "year": 1,
+  "parent_phone": "+919987722691",
+  "parent_email": "kumar.natesan89@gmail.com",
+  "hosteller": false
+ },
+ {
+  "student_id": "26CS001",
+  "name": "Brindha Palani",
+  "parent_name": "Palani Velan",
+  "dept": "CS",
+  "year": 1,
+  "parent_phone": "+919884942803",
+  "parent_email": "palani.velan77@gmail.com",
+  "hosteller": false
+ },
+ {
+  "student_id": "25EC002",
+  "name": "Harish Chandran",
+  "parent_name": "Chandran Natesan",
+  "dept": "EC",
+  "year": 2,
+  "parent_phone": "+919397536453",
+  "parent_email": "chandran.natesan45@gmail.com",
+  "hosteller": false
+ },
+ {
+  "student_id": "23IT002",
+  "name": "Priya Saravanan",
+  "parent_name": "Saravanan Rajan",
+  "dept": "IT",
+  "year": 4,
+  "parent_phone": "+919649021964",
+  "parent_email": "saravanan.rajan70@gmail.com",
+  "hosteller": false
+ },
+ {
+  "student_id": "26IT002",
+  "name": "Sneha Venkatesh",
+  "parent_name": "Venkatesh Pillai",
+  "dept": "IT",
+  "year": 1,
+  "parent_phone": "+919399136785",
+  "parent_email": "venkatesh.pillai27@gmail.com",
+  "hosteller": false
+ },
+ {
+  "student_id": "26EC003",
+  "name": "Pooja Murugan",
+  "parent_name": "Murugan Gopal",
+  "dept": "EC",
+  "year": 1,
+  "parent_phone": "+919889555259",
+  "parent_email": "murugan.gopal95@gmail.com",
+  "hosteller": true
+ },
+ {
+  "student_id": "24CE001",
+  "name": "Vishnu Venkatesh",
+  "parent_name": "Venkatesh Sundaram",
+  "dept": "CE",
+  "year": 3,
+  "parent_phone": "+919438395823",
+  "parent_email": "venkatesh.sundaram53@gmail.com",
+  "hosteller": false
+ },
+ {
+  "student_id": "25CS001",
+  "name": "Sanjay Saravanan",
+  "parent_name": "Saravanan Gopal",
+  "dept": "CS",
+  "year": 2,
+  "parent_phone": "+919648810751",
+  "parent_email": "saravanan.gopal19@gmail.com",
+  "hosteller": false
+ },
+ {
+  "student_id": "24CE002",
+  "name": "Nivetha Balaji",
+  "parent_name": "Balaji Raman",
+  "dept": "CE",
+  "year": 3,
+  "parent_phone": "+919248508001",
+  "parent_email": "balaji.raman24@gmail.com",
+  "hosteller": false
+ },
+ {
+  "student_id": "26CE004",
+  "name": "Dinesh Anbu",
+  "parent_name": "Anbu Rajan",
+  "dept": "CE",
+  "year": 1,
+  "parent_phone": "+919041960533",
+  "parent_email": "anbu.rajan39@gmail.com",
+  "hosteller": false
+ },
+ {
+  "student_id": "23ME001",
+  "name": "Ashwin Saravanan",
+  "parent_name": "Saravanan Raman",
+  "dept": "ME",
+  "year": 4,
+  "parent_phone": "+919656943247",
+  "parent_email": "saravanan.raman97@gmail.com",
+  "hosteller": false
+ },
+ {
+  "student_id": "23CS001",
+  "name": "Thaslima Velu",
+  "parent_name": "Velu Natesan",
+  "dept": "CS",
+  "year": 4,
+  "parent_phone": "+919663940049",
+  "parent_email": "velu.natesan61@gmail.com",
+  "hosteller": false
+ },
+ {
+  "student_id": "26CS002",
+  "name": "Deepika Chandran",
+  "parent_name": "Chandran Velan",
+  "dept": "CS",
+  "year": 1,
+  "parent_phone": "+919286033643",
+  "parent_email": "chandran.velan71@gmail.com",
+  "hosteller": false
+ },
+ {
+  "student_id": "25EC003",
+  "name": "Sowmya Jayakumar",
+  "parent_name": "Jayakumar Arjunan",
+  "dept": "EC",
+  "year": 2,
+  "parent_phone": "+919606560501",
+  "parent_email": "jayakumar.arjunan36@gmail.com",
+  "hosteller": false
+ },
+ {
+  "student_id": "26EC004",
+  "name": "Deepika Prakash",
+  "parent_name": "Prakash Pandian",
+  "dept": "EC",
+  "year": 1,
+  "parent_phone": "+919215148064",
+  "parent_email": "prakash.pandian88@gmail.com",
+  "hosteller": true
+ },
+ {
+  "student_id": "25CS002",
+  "name": "Janani Ravi",
+  "parent_name": "Ravi Sundaram",
+  "dept": "CS",
+  "year": 2,
+  "parent_phone": "+919423761332",
+  "parent_email": "ravi.sundaram88@gmail.com",
+  "hosteller": false
+ },
+ {
+  "student_id": "25EC004",
+  "name": "Rahul Ilango",
+  "parent_name": "Ilango Gopal",
+  "dept": "EC",
+  "year": 2,
+  "parent_phone": "+919789111960",
+  "parent_email": "ilango.gopal64@gmail.com",
+  "hosteller": false
+ },
+ {
+  "student_id": "23CE001",
+  "name": "Revathi Natarajan",
+  "parent_name": "Natarajan Gopal",
+  "dept": "CE",
+  "year": 4,
+  "parent_phone": "+919056614254",
+  "parent_email": "natarajan.gopal9@gmail.com",
+  "hosteller": true
+ },
+ {
+  "student_id": "24CE003",
+  "name": "Arun Mani",
+  "parent_name": "Mani Raman",
+  "dept": "CE",
+  "year": 3,
+  "parent_phone": "+919452910011",
+  "parent_email": "mani.raman85@gmail.com",
+  "hosteller": false
+ },
+ {
+  "student_id": "24AD002",
+  "name": "Divya Murugan",
+  "parent_name": "Murugan Natesan",
+  "dept": "AD",
+  "year": 3,
+  "parent_phone": "+919496510237",
+  "parent_email": "murugan.natesan51@gmail.com",
+  "hosteller": true
+ },
+ {
+  "student_id": "26CS003",
+  "name": "Meena Kannan",
+  "parent_name": "Kannan Durai",
+  "dept": "CS",
+  "year": 1,
+  "parent_phone": "+919165081988",
+  "parent_email": "kannan.durai25@gmail.com",
+  "hosteller": false
+ },
+ {
+  "student_id": "23EC001",
+  "name": "Harish Selvam",
+  "parent_name": "Selvam Durai",
+  "dept": "EC",
+  "year": 4,
+  "parent_phone": "+919215680681",
+  "parent_email": "selvam.durai98@gmail.com",
+  "hosteller": true
+ },
+ {
+  "student_id": "26ME004",
+  "name": "Lakshmi Kumar",
+  "parent_name": "Kumar Arjunan",
+  "dept": "ME",
+  "year": 1,
+  "parent_phone": "+919527832204",
+  "parent_email": "kumar.arjunan42@gmail.com",
+  "hosteller": false
+ },
+ {
+  "student_id": "25CS003",
+  "name": "Ajith Subramani",
+  "parent_name": "Subramani Natesan",
+  "dept": "CS",
+  "year": 2,
+  "parent_phone": "+919693687167",
+  "parent_email": "subramani.natesan53@gmail.com",
+  "hosteller": false
+ },
+ {
+  "student_id": "25CE001",
+  "name": "Sowmya Senthil",
+  "parent_name": "Senthil Durai",
+  "dept": "CE",
+  "year": 2,
+  "parent_phone": "+919254054577",
+  "parent_email": "senthil.durai99@gmail.com",
+  "hosteller": false
+ },
+ {
+  "student_id": "24AD003",
+  "name": "Sharan Natarajan",
+  "parent_name": "Natarajan Arjunan",
+  "dept": "AD",
+  "year": 3,
+  "parent_phone": "+919348935339",
+  "parent_email": "natarajan.arjunan66@gmail.com",
+  "hosteller": false
+ },
+ {
+  "student_id": "25CE002",
+  "name": "Janani Elango",
+  "parent_name": "Elango Swamy",
+  "dept": "CE",
+  "year": 2,
+  "parent_phone": "+919404356222",
+  "parent_email": "elango.swamy37@gmail.com",
+  "hosteller": false
+ },
+ {
+  "student_id": "24IT002",
+  "name": "Karthik Venkatesh",
+  "parent_name": "Venkatesh Kumar",
+  "dept": "IT",
+  "year": 3,
+  "parent_phone": "+919932191362",
+  "parent_email": "venkatesh.kumar77@gmail.com",
+  "hosteller": false
+ },
+ {
+  "student_id": "25CE003",
+  "name": "Karthik Prakash",
+  "parent_name": "Prakash Kumar",
+  "dept": "CE",
+  "year": 2,
+  "parent_phone": "+919781726353",
+  "parent_email": "prakash.kumar60@gmail.com",
+  "hosteller": false
+ },
+ {
+  "student_id": "26IT003",
+  "name": "Sathish Selvam",
+  "parent_name": "Selvam Natesan",
+  "dept": "IT",
+  "year": 1,
+  "parent_phone": "+919786278164",
+  "parent_email": "selvam.natesan32@gmail.com",
+  "hosteller": false
+ },
+ {
+  "student_id": "24CE004",
+  "name": "Lakshmi Mani",
+  "parent_name": "Mani Iyer",
+  "dept": "CE",
+  "year": 3,
+  "parent_phone": "+919943201353",
+  "parent_email": "mani.iyer9@gmail.com",
+  "hosteller": true
+ },
+ {
+  "student_id": "23AD001",
+  "name": "Nivetha Ravi",
+  "parent_name": "Ravi Swamy",
+  "dept": "AD",
+  "year": 4,
+  "parent_phone": "+919495251049",
+  "parent_email": "ravi.swamy77@gmail.com",
+  "hosteller": true
+ },
+ {
+  "student_id": "23EC002",
+  "name": "Ajith Selvam",
+  "parent_name": "Selvam Marimuthu",
+  "dept": "EC",
+  "year": 4,
+  "parent_phone": "+919311790015",
+  "parent_email": "selvam.marimuthu17@gmail.com",
+  "hosteller": false
+ },
+ {
+  "student_id": "23CE002",
+  "name": "Bharath Elango",
+  "parent_name": "Elango Natesan",
+  "dept": "CE",
+  "year": 4,
+  "parent_phone": "+919285036242",
+  "parent_email": "elango.natesan80@gmail.com",
+  "hosteller": false
+ },
+ {
+  "student_id": "24AD004",
+  "name": "Sharan Mani",
+  "parent_name": "Mani Ponnusamy",
+  "dept": "AD",
+  "year": 3,
+  "parent_phone": "+919815328826",
+  "parent_email": "mani.ponnusamy21@gmail.com",
+  "hosteller": true
+ },
+ {
+  "student_id": "24CE005",
+  "name": "Bharath Balaji",
+  "parent_name": "Balaji Pandian",
+  "dept": "CE",
+  "year": 3,
+  "parent_phone": "+919812426892",
+  "parent_email": "balaji.pandian1@gmail.com",
+  "hosteller": true
+ },
+ {
+  "student_id": "23AD002",
+  "name": "Anitha Krishnan",
+  "parent_name": "Krishnan Swamy",
+  "dept": "AD",
+  "year": 4,
+  "parent_phone": "+919553210747",
+  "parent_email": "krishnan.swamy50@gmail.com",
+  "hosteller": false
+ },
+ {
+  "student_id": "26EC005",
+  "name": "Bharath Krishnan",
+  "parent_name": "Krishnan Raman",
+  "dept": "EC",
+  "year": 1,
+  "parent_phone": "+919528475346",
+  "parent_email": "krishnan.raman57@gmail.com",
+  "hosteller": false
+ },
+ {
+  "student_id": "25AD003",
+  "name": "Harini Kumar",
+  "parent_name": "Kumar Gopal",
+  "dept": "AD",
+  "year": 2,
+  "parent_phone": "+919766372342",
+  "parent_email": "kumar.gopal38@gmail.com",
+  "hosteller": false
+ },
+ {
+  "student_id": "23EC003",
+  "name": "Priya Ramesh",
+  "parent_name": "Ramesh Kumar",
+  "dept": "EC",
+  "year": 4,
+  "parent_phone": "+919965607053",
+  "parent_email": "ramesh.kumar3@gmail.com",
+  "hosteller": false
+ },
+ {
+  "student_id": "23CE003",
+  "name": "Sowmya Subramani",
+  "parent_name": "Subramani Ponnusamy",
+  "dept": "CE",
+  "year": 4,
+  "parent_phone": "+919902239418",
+  "parent_email": "subramani.ponnusamy83@gmail.com",
+  "hosteller": false
+ },
+ {
+  "student_id": "25ME001",
+  "name": "Sowmya Ganesan",
+  "parent_name": "Ganesan Pillai",
+  "dept": "ME",
+  "year": 2,
+  "parent_phone": "+919893709060",
+  "parent_email": "ganesan.pillai11@gmail.com",
+  "hosteller": false
+ },
+ {
+  "student_id": "23AD003",
+  "name": "Harini Venkatesh",
+  "parent_name": "Venkatesh Rajan",
+  "dept": "AD",
+  "year": 4,
+  "parent_phone": "+919114814108",
+  "parent_email": "venkatesh.rajan80@gmail.com",
+  "hosteller": true
+ },
+ {
+  "student_id": "25CE004",
+  "name": "Revathi Shankar",
+  "parent_name": "Shankar Marimuthu",
+  "dept": "CE",
+  "year": 2,
+  "parent_phone": "+919244109607",
+  "parent_email": "shankar.marimuthu35@gmail.com",
+  "hosteller": false
+ },
+ {
+  "student_id": "26IT004",
+  "name": "Naveen Mohan",
+  "parent_name": "Mohan Pillai",
+  "dept": "IT",
+  "year": 1,
+  "parent_phone": "+919753151731",
+  "parent_email": "mohan.pillai35@gmail.com",
+  "hosteller": false
+ },
+ {
+  "student_id": "26CS004",
+  "name": "Ajith Mohan",
+  "parent_name": "Mohan Swamy",
+  "dept": "CS",
+  "year": 1,
+  "parent_phone": "+919314826374",
+  "parent_email": "mohan.swamy59@gmail.com",
+  "hosteller": true
+ },
+ {
+  "student_id": "25CS004",
+  "name": "Ramya Rajendran",
+  "parent_name": "Rajendran Marimuthu",
+  "dept": "CS",
+  "year": 2,
+  "parent_phone": "+919160912547",
+  "parent_email": "rajendran.marimuthu71@gmail.com",
+  "hosteller": false
+ },
+ {
+  "student_id": "23EC004",
+  "name": "Dinesh Arumugam",
+  "parent_name": "Arumugam Marimuthu",
+  "dept": "EC",
+  "year": 4,
+  "parent_phone": "+919993677754",
+  "parent_email": "arumugam.marimuthu65@gmail.com",
+  "hosteller": false
+ },
+ {
+  "student_id": "26IT005",
+  "name": "Manoj Shankar",
+  "parent_name": "Shankar Arjunan",
+  "dept": "IT",
+  "year": 1,
+  "parent_phone": "+919253264333",
+  "parent_email": "shankar.arjunan26@gmail.com",
+  "hosteller": false
+ },
+ {
+  "student_id": "23IT003",
+  "name": "Ajith Natarajan",
+  "parent_name": "Natarajan Pillai",
+  "dept": "IT",
+  "year": 4,
+  "parent_phone": "+919774571731",
+  "parent_email": "natarajan.pillai30@gmail.com",
+  "hosteller": false
+ },
+ {
+  "student_id": "23AD004",
+  "name": "Ashwin Rajendran",
+  "parent_name": "Rajendran Durai",
+  "dept": "AD",
+  "year": 4,
+  "parent_phone": "+919373219216",
+  "parent_email": "rajendran.durai13@gmail.com",
+  "hosteller": false
+ },
+ {
+  "student_id": "24CS001",
+  "name": "Rahul Palani",
+  "parent_name": "Palani Gopal",
+  "dept": "CS",
+  "year": 3,
+  "parent_phone": "+919436453549",
+  "parent_email": "palani.gopal62@gmail.com",
+  "hosteller": true
+ },
+ {
+  "student_id": "25AD004",
+  "name": "Pradeep Mohan",
+  "parent_name": "Mohan Velan",
+  "dept": "AD",
+  "year": 2,
+  "parent_phone": "+919350175056",
+  "parent_email": "mohan.velan48@gmail.com",
+  "hosteller": true
+ },
+ {
+  "student_id": "24EC001",
+  "name": "Divya Arumugam",
+  "parent_name": "Arumugam Velan",
+  "dept": "EC",
+  "year": 3,
+  "parent_phone": "+919746205144",
+  "parent_email": "arumugam.velan98@gmail.com",
+  "hosteller": false
+ },
+ {
+  "student_id": "26CE005",
+  "name": "Manoj Suresh",
+  "parent_name": "Suresh Rajan",
+  "dept": "CE",
+  "year": 1,
+  "parent_phone": "+919918377617",
+  "parent_email": "suresh.rajan26@gmail.com",
+  "hosteller": true
+ },
+ {
+  "student_id": "24EC002",
+  "name": "Keerthana Mohan",
+  "parent_name": "Mohan Sundaram",
+  "dept": "EC",
+  "year": 3,
+  "parent_phone": "+919303915481",
+  "parent_email": "mohan.sundaram71@gmail.com",
+  "hosteller": false
+ },
+ {
+  "student_id": "26IT006",
+  "name": "Aishwarya Subramani",
+  "parent_name": "Subramani Gopal",
+  "dept": "IT",
+  "year": 1,
+  "parent_phone": "+919910772916",
+  "parent_email": "subramani.gopal15@gmail.com",
+  "hosteller": true
+ },
+ {
+  "student_id": "24EC003",
+  "name": "Pooja Senthil",
+  "parent_name": "Senthil Ponnusamy",
+  "dept": "EC",
+  "year": 3,
+  "parent_phone": "+919698925883",
+  "parent_email": "senthil.ponnusamy86@gmail.com",
+  "hosteller": false
+ },
+ {
+  "student_id": "24IT003",
+  "name": "Sathish Velu",
+  "parent_name": "Velu Kumar",
+  "dept": "IT",
+  "year": 3,
+  "parent_phone": "+919872842939",
+  "parent_email": "velu.kumar52@gmail.com",
+  "hosteller": true
+ },
+ {
+  "student_id": "24ME001",
+  "name": "Sowmya Mani",
+  "parent_name": "Mani Gopal",
+  "dept": "ME",
+  "year": 3,
+  "parent_phone": "+919828582941",
+  "parent_email": "mani.gopal13@gmail.com",
+  "hosteller": false
+ },
+ {
+  "student_id": "24ME002",
+  "name": "Karthik Raja",
+  "parent_name": "Raja Iyer",
+  "dept": "ME",
+  "year": 3,
+  "parent_phone": "+919435226967",
+  "parent_email": "raja.iyer8@gmail.com",
+  "hosteller": false
+ },
+ {
+  "student_id": "25EC005",
+  "name": "Thaslima Ramesh",
+  "parent_name": "Ramesh Arjunan",
+  "dept": "EC",
+  "year": 2,
+  "parent_phone": "+919493334993",
+  "parent_email": "ramesh.arjunan28@gmail.com",
+  "hosteller": false
+ },
+ {
+  "student_id": "24IT004",
+  "name": "Vishnu Murugan",
+  "parent_name": "Murugan Marimuthu",
+  "dept": "IT",
+  "year": 3,
+  "parent_phone": "+919283558107",
+  "parent_email": "murugan.marimuthu20@gmail.com",
+  "hosteller": false
+ },
+ {
+  "student_id": "26EC006",
+  "name": "Sathish Raja",
+  "parent_name": "Raja Ponnusamy",
+  "dept": "EC",
+  "year": 1,
+  "parent_phone": "+919976104028",
+  "parent_email": "raja.ponnusamy87@gmail.com",
+  "hosteller": false
+ },
+ {
+  "student_id": "24CE006",
+  "name": "Meena Sekar",
+  "parent_name": "Sekar Marimuthu",
+  "dept": "CE",
+  "year": 3,
+  "parent_phone": "+919601309000",
+  "parent_email": "sekar.marimuthu25@gmail.com",
+  "hosteller": false
+ },
+ {
+  "student_id": "23EC005",
+  "name": "Aishwarya Sekar",
+  "parent_name": "Sekar Gopal",
+  "dept": "EC",
+  "year": 4,
+  "parent_phone": "+919156582062",
+  "parent_email": "sekar.gopal83@gmail.com",
+  "hosteller": false
+ },
+ {
+  "student_id": "26ME005",
+  "name": "Keerthana Subramani",
+  "parent_name": "Subramani Sundaram",
+  "dept": "ME",
+  "year": 1,
+  "parent_phone": "+919422331449",
+  "parent_email": "subramani.sundaram40@gmail.com",
+  "hosteller": false
+ },
+ {
+  "student_id": "23CE004",
+  "name": "Meena Ravi",
+  "parent_name": "Ravi Natesan",
+  "dept": "CE",
+  "year": 4,
+  "parent_phone": "+919497862470",
+  "parent_email": "ravi.natesan8@gmail.com",
+  "hosteller": false
+ },
+ {
+  "student_id": "25CS005",
+  "name": "Arun Sekar",
+  "parent_name": "Sekar Arjunan",
+  "dept": "CS",
+  "year": 2,
+  "parent_phone": "+919141076574",
+  "parent_email": "sekar.arjunan16@gmail.com",
+  "hosteller": false
+ },
+ {
+  "student_id": "24CE007",
+  "name": "Ramya Suresh",
+  "parent_name": "Suresh Kumar",
+  "dept": "CE",
+  "year": 3,
+  "parent_phone": "+919924011008",
+  "parent_email": "suresh.kumar33@gmail.com",
+  "hosteller": false
+ },
+ {
+  "student_id": "23EC006",
+  "name": "Meena Rajendran",
+  "parent_name": "Rajendran Sundaram",
+  "dept": "EC",
+  "year": 4,
+  "parent_phone": "+919637313943",
+  "parent_email": "rajendran.sundaram97@gmail.com",
+  "hosteller": false
+ },
+ {
+  "student_id": "25CE005",
+  "name": "Naveen Arumugam",
+  "parent_name": "Arumugam Rajan",
+  "dept": "CE",
+  "year": 2,
+  "parent_phone": "+919079449182",
+  "parent_email": "arumugam.rajan78@gmail.com",
+  "hosteller": false
+ },
+ {
+  "student_id": "25AD005",
+  "name": "Priya Mohan",
+  "parent_name": "Mohan Gopal",
+  "dept": "AD",
+  "year": 2,
+  "parent_phone": "+919747678304",
+  "parent_email": "mohan.gopal65@gmail.com",
+  "hosteller": true
+ },
+ {
+  "student_id": "24IT005",
+  "name": "Brindha Arumugam",
+  "parent_name": "Arumugam Gopal",
+  "dept": "IT",
+  "year": 3,
+  "parent_phone": "+919687235591",
+  "parent_email": "arumugam.gopal99@gmail.com",
+  "hosteller": false
+ },
+ {
+  "student_id": "23CS002",
+  "name": "Vignesh Kannan",
+  "parent_name": "Kannan Arjunan",
+  "dept": "CS",
+  "year": 4,
+  "parent_phone": "+919952942059",
+  "parent_email": "kannan.arjunan9@gmail.com",
+  "hosteller": false
+ },
+ {
+  "student_id": "23EC007",
+  "name": "Aishwarya Senthil",
+  "parent_name": "Senthil Kumar",
+  "dept": "EC",
+  "year": 4,
+  "parent_phone": "+919962354360",
+  "parent_email": "senthil.kumar30@gmail.com",
+  "hosteller": false
+ },
+ {
+  "student_id": "24ME003",
+  "name": "Arun Raja",
+  "parent_name": "Raja Pillai",
+  "dept": "ME",
+  "year": 3,
+  "parent_phone": "+919302282000",
+  "parent_email": "raja.pillai36@gmail.com",
+  "hosteller": false
+ },
+ {
+  "student_id": "23ME002",
+  "name": "Dinesh Natarajan",
+  "parent_name": "Natarajan Natesan",
+  "dept": "ME",
+  "year": 4,
+  "parent_phone": "+919087777645",
+  "parent_email": "natarajan.natesan69@gmail.com",
+  "hosteller": false
+ },
+ {
+  "student_id": "26AD003",
+  "name": "Yogesh Ilango",
+  "parent_name": "Ilango Raman",
+  "dept": "AD",
+  "year": 1,
+  "parent_phone": "+919893716043",
+  "parent_email": "ilango.raman32@gmail.com",
+  "hosteller": false
+ },
+ {
+  "student_id": "26CS005",
+  "name": "Mohan Krishnan",
+  "parent_name": "Krishnan Pillai",
+  "dept": "CS",
+  "year": 1,
+  "parent_phone": "+919172664921",
+  "parent_email": "krishnan.pillai13@gmail.com",
+  "hosteller": false
+ },
+ {
+  "student_id": "24AD005",
+  "name": "Sowmya Balaji",
+  "parent_name": "Balaji Pillai",
+  "dept": "AD",
+  "year": 3,
+  "parent_phone": "+919966011990",
+  "parent_email": "balaji.pillai99@gmail.com",
+  "hosteller": false
+ },
+ {
+  "student_id": "25AD006",
+  "name": "Meena Ramesh",
+  "parent_name": "Ramesh Iyer",
+  "dept": "AD",
+  "year": 2,
+  "parent_phone": "+919141774162",
+  "parent_email": "ramesh.iyer11@gmail.com",
+  "hosteller": false
+ },
+ {
+  "student_id": "24CS002",
+  "name": "Ramya Elango",
+  "parent_name": "Elango Raman",
+  "dept": "CS",
+  "year": 3,
+  "parent_phone": "+919185209870",
+  "parent_email": "elango.raman9@gmail.com",
+  "hosteller": true
+ },
+ {
+  "student_id": "25AD007",
+  "name": "Revathi Ramesh",
+  "parent_name": "Ramesh Raman",
+  "dept": "AD",
+  "year": 2,
+  "parent_phone": "+919561973337",
+  "parent_email": "ramesh.raman14@gmail.com",
+  "hosteller": false
+ },
+ {
+  "student_id": "25EC006",
+  "name": "Keerthana Venkatesh",
+  "parent_name": "Venkatesh Swamy",
+  "dept": "EC",
+  "year": 2,
+  "parent_phone": "+919164569789",
+  "parent_email": "venkatesh.swamy64@gmail.com",
+  "hosteller": false
+ },
+ {
+  "student_id": "23EC008",
+  "name": "Keerthana Balaji",
+  "parent_name": "Balaji Velan",
+  "dept": "EC",
+  "year": 4,
+  "parent_phone": "+919338015063",
+  "parent_email": "balaji.velan44@gmail.com",
+  "hosteller": false
+ },
+ {
+  "student_id": "24CS003",
+  "name": "Pooja Krishnan",
+  "parent_name": "Krishnan Kumar",
+  "dept": "CS",
+  "year": 3,
+  "parent_phone": "+919808551149",
+  "parent_email": "krishnan.kumar93@gmail.com",
+  "hosteller": false
+ },
+ {
+  "student_id": "26CS006",
+  "name": "Mohan Subramani",
+  "parent_name": "Subramani Pillai",
+  "dept": "CS",
+  "year": 1,
+  "parent_phone": "+919762540196",
+  "parent_email": "subramani.pillai18@gmail.com",
+  "hosteller": false
+ },
+ {
+  "student_id": "25EC007",
+  "name": "Karthik Ramesh",
+  "parent_name": "Ramesh Pandian",
+  "dept": "EC",
+  "year": 2,
+  "parent_phone": "+919289934740",
+  "parent_email": "ramesh.pandian37@gmail.com",
+  "hosteller": false
+ },
+ {
+  "student_id": "26CE006",
+  "name": "Pooja Ganesan",
+  "parent_name": "Ganesan Swamy",
+  "dept": "CE",
+  "year": 1,
+  "parent_phone": "+919896830238",
+  "parent_email": "ganesan.swamy24@gmail.com",
+  "hosteller": false
+ },
+ {
+  "student_id": "26ME006",
+  "name": "Sanjay Ilango",
+  "parent_name": "Ilango Marimuthu",
+  "dept": "ME",
+  "year": 1,
+  "parent_phone": "+919228558855",
+  "parent_email": "ilango.marimuthu89@gmail.com",
+  "hosteller": false
+ },
+ {
+  "student_id": "24ME004",
+  "name": "Deepika Senthil",
+  "parent_name": "Senthil Velan",
+  "dept": "ME",
+  "year": 3,
+  "parent_phone": "+919149380371",
+  "parent_email": "senthil.velan13@gmail.com",
+  "hosteller": false
+ },
+ {
+  "student_id": "26ME007",
+  "name": "Priya Anbu",
+  "parent_name": "Anbu Sundaram",
+  "dept": "ME",
+  "year": 1,
+  "parent_phone": "+919144352557",
+  "parent_email": "anbu.sundaram11@gmail.com",
+  "hosteller": false
+ },
+ {
+  "student_id": "26IT007",
+  "name": "Vignesh Rajendran",
+  "parent_name": "Rajendran Pandian",
+  "dept": "IT",
+  "year": 1,
+  "parent_phone": "+919602719859",
+  "parent_email": "rajendran.pandian1@gmail.com",
+  "hosteller": false
+ },
+ {
+  "student_id": "25AD008",
+  "name": "Yogesh Suresh",
+  "parent_name": "Suresh Pandian",
+  "dept": "AD",
+  "year": 2,
+  "parent_phone": "+919424638219",
+  "parent_email": "suresh.pandian53@gmail.com",
+  "hosteller": false
+ },
+ {
+  "student_id": "24AD006",
+  "name": "Harish Ramesh",
+  "parent_name": "Ramesh Natesan",
+  "dept": "AD",
+  "year": 3,
+  "parent_phone": "+919281464941",
+  "parent_email": "ramesh.natesan33@gmail.com",
+  "hosteller": false
+ },
+ {
+  "student_id": "25ME002",
+  "name": "Sowmya Prakash",
+  "parent_name": "Prakash Sundaram",
+  "dept": "ME",
+  "year": 2,
+  "parent_phone": "+919859272200",
+  "parent_email": "prakash.sundaram51@gmail.com",
+  "hosteller": true
+ },
+ {
+  "student_id": "24IT006",
+  "name": "Priya Subramani",
+  "parent_name": "Subramani Durai",
+  "dept": "IT",
+  "year": 3,
+  "parent_phone": "+919956780121",
+  "parent_email": "subramani.durai93@gmail.com",
+  "hosteller": false
+ },
+ {
+  "student_id": "24CS004",
+  "name": "Karthik Anbu",
+  "parent_name": "Anbu Kumar",
+  "dept": "CS",
+  "year": 3,
+  "parent_phone": "+919346642623",
+  "parent_email": "anbu.kumar86@gmail.com",
+  "hosteller": false
+ },
+ {
+  "student_id": "25CE006",
+  "name": "Janani Chandran",
+  "parent_name": "Chandran Ponnusamy",
+  "dept": "CE",
+  "year": 2,
+  "parent_phone": "+919494241787",
+  "parent_email": "chandran.ponnusamy68@gmail.com",
+  "hosteller": false
+ },
+ {
+  "student_id": "26EC007",
+  "name": "Pooja Mani",
+  "parent_name": "Mani Durai",
+  "dept": "EC",
+  "year": 1,
+  "parent_phone": "+919812407553",
+  "parent_email": "mani.durai83@gmail.com",
+  "hosteller": true
+ },
+ {
+  "student_id": "24IT007",
+  "name": "Ramya Balaji",
+  "parent_name": "Balaji Swamy",
+  "dept": "IT",
+  "year": 3,
+  "parent_phone": "+919892441763",
+  "parent_email": "balaji.swamy71@gmail.com",
+  "hosteller": false
+ },
+ {
+  "student_id": "26IT008",
+  "name": "Deepika Suresh",
+  "parent_name": "Suresh Ponnusamy",
+  "dept": "IT",
+  "year": 1,
+  "parent_phone": "+919232085340",
+  "parent_email": "suresh.ponnusamy14@gmail.com",
+  "hosteller": true
+ },
+ {
+  "student_id": "24AD007",
+  "name": "Brindha Selvam",
+  "parent_name": "Selvam Rajan",
+  "dept": "AD",
+  "year": 3,
+  "parent_phone": "+919876567514",
+  "parent_email": "selvam.rajan68@gmail.com",
+  "hosteller": true
+ },
+ {
+  "student_id": "24CS005",
+  "name": "Naveen Ramesh",
+  "parent_name": "Ramesh Pillai",
+  "dept": "CS",
+  "year": 3,
+  "parent_phone": "+919774341774",
+  "parent_email": "ramesh.pillai90@gmail.com",
+  "hosteller": false
+ },
+ {
+  "student_id": "25ME003",
+  "name": "Kavya Ilango",
+  "parent_name": "Ilango Sundaram",
+  "dept": "ME",
+  "year": 2,
+  "parent_phone": "+919669533683",
+  "parent_email": "ilango.sundaram44@gmail.com",
+  "hosteller": false
+ },
+ {
+  "student_id": "24IT008",
+  "name": "Ramya Ilango",
+  "parent_name": "Ilango Pandian",
+  "dept": "IT",
+  "year": 3,
+  "parent_phone": "+919445618282",
+  "parent_email": "ilango.pandian53@gmail.com",
+  "hosteller": false
+ },
+ {
+  "student_id": "26CE007",
+  "name": "Harini Balaji",
+  "parent_name": "Balaji Kumar",
+  "dept": "CE",
+  "year": 1,
+  "parent_phone": "+919195722300",
+  "parent_email": "balaji.kumar76@gmail.com",
+  "hosteller": false
+ },
+ {
+  "student_id": "23AD005",
+  "name": "Gokul Kumar",
+  "parent_name": "Kumar Durai",
+  "dept": "AD",
+  "year": 4,
+  "parent_phone": "+919809602579",
+  "parent_email": "kumar.durai31@gmail.com",
+  "hosteller": true
+ },
+ {
+  "student_id": "24CE008",
+  "name": "Deepika Subramani",
+  "parent_name": "Subramani Swamy",
+  "dept": "CE",
+  "year": 3,
+  "parent_phone": "+919566088243",
+  "parent_email": "subramani.swamy12@gmail.com",
+  "hosteller": false
+ },
+ {
+  "student_id": "24IT009",
+  "name": "Vignesh Suresh",
+  "parent_name": "Suresh Iyer",
+  "dept": "IT",
+  "year": 3,
+  "parent_phone": "+919069751795",
+  "parent_email": "suresh.iyer86@gmail.com",
+  "hosteller": false
+ },
+ {
+  "student_id": "25IT003",
+  "name": "Rahul Jayakumar",
+  "parent_name": "Jayakumar Velan",
+  "dept": "IT",
+  "year": 2,
+  "parent_phone": "+919201812046",
+  "parent_email": "jayakumar.velan5@gmail.com",
+  "hosteller": true
+ },
+ {
+  "student_id": "25CE007",
+  "name": "Yogesh Saravanan",
+  "parent_name": "Saravanan Pillai",
+  "dept": "CE",
+  "year": 2,
+  "parent_phone": "+919377846813",
+  "parent_email": "saravanan.pillai22@gmail.com",
+  "hosteller": false
+ },
+ {
+  "student_id": "25ME004",
+  "name": "Kavya Ravi",
+  "parent_name": "Ravi Marimuthu",
+  "dept": "ME",
+  "year": 2,
+  "parent_phone": "+919681721128",
+  "parent_email": "ravi.marimuthu35@gmail.com",
+  "hosteller": false
+ },
+ {
+  "student_id": "24CE009",
+  "name": "Deepika Saravanan",
+  "parent_name": "Saravanan Kumar",
+  "dept": "CE",
+  "year": 3,
+  "parent_phone": "+919819559467",
+  "parent_email": "saravanan.kumar36@gmail.com",
+  "hosteller": false
+ },
+ {
+  "student_id": "25ME005",
+  "name": "Deepika Anbu",
+  "parent_name": "Anbu Ponnusamy",
+  "dept": "ME",
+  "year": 2,
+  "parent_phone": "+919978127405",
+  "parent_email": "anbu.ponnusamy89@gmail.com",
+  "hosteller": true
+ },
+ {
+  "student_id": "25CS006",
+  "name": "Vignesh Ganesan",
+  "parent_name": "Ganesan Raman",
+  "dept": "CS",
+  "year": 2,
+  "parent_phone": "+919758536780",
+  "parent_email": "ganesan.raman24@gmail.com",
+  "hosteller": false
+ },
+ {
+  "student_id": "25IT004",
+  "name": "Rahul Prakash",
+  "parent_name": "Prakash Raman",
+  "dept": "IT",
+  "year": 2,
+  "parent_phone": "+919208505050",
+  "parent_email": "prakash.raman34@gmail.com",
+  "hosteller": false
+ },
+ {
+  "student_id": "25IT005",
+  "name": "Ashwin Anbu",
+  "parent_name": "Anbu Pillai",
+  "dept": "IT",
+  "year": 2,
+  "parent_phone": "+919048176014",
+  "parent_email": "anbu.pillai55@gmail.com",
+  "hosteller": false
+ },
+ {
+  "student_id": "26ME008",
+  "name": "Karthik Kannan",
+  "parent_name": "Kannan Kumar",
+  "dept": "ME",
+  "year": 1,
+  "parent_phone": "+919731280777",
+  "parent_email": "kannan.kumar89@gmail.com",
+  "hosteller": true
+ },
+ {
+  "student_id": "26CE008",
+  "name": "Naveen Ganesan",
+  "parent_name": "Ganesan Rajan",
+  "dept": "CE",
+  "year": 1,
+  "parent_phone": "+919017606484",
+  "parent_email": "ganesan.rajan69@gmail.com",
+  "hosteller": false
+ },
+ {
+  "student_id": "26CS007",
+  "name": "Surya Anbu",
+  "parent_name": "Anbu Durai",
+  "dept": "CS",
+  "year": 1,
+  "parent_phone": "+919793675221",
+  "parent_email": "anbu.durai70@gmail.com",
+  "hosteller": false
+ },
+ {
+  "student_id": "23ME003",
+  "name": "Lakshmi Arumugam",
+  "parent_name": "Arumugam Swamy",
+  "dept": "ME",
+  "year": 4,
+  "parent_phone": "+919257182603",
+  "parent_email": "arumugam.swamy6@gmail.com",
+  "hosteller": false
+ },
+ {
+  "student_id": "26EC008",
+  "name": "Sharan Ravi",
+  "parent_name": "Ravi Iyer",
+  "dept": "EC",
+  "year": 1,
+  "parent_phone": "+919006836072",
+  "parent_email": "ravi.iyer20@gmail.com",
+  "hosteller": false
+ },
+ {
+  "student_id": "26ME009",
+  "name": "Keerthana Elango",
+  "parent_name": "Elango Arjunan",
+  "dept": "ME",
+  "year": 1,
+  "parent_phone": "+919212236387",
+  "parent_email": "elango.arjunan49@gmail.com",
+  "hosteller": false
+ },
+ {
+  "student_id": "26ME010",
+  "name": "Karthik Chandran",
+  "parent_name": "Chandran Pillai",
+  "dept": "ME",
+  "year": 1,
+  "parent_phone": "+919602485670",
+  "parent_email": "chandran.pillai80@gmail.com",
+  "hosteller": false
+ },
+ {
+  "student_id": "25ME006",
+  "name": "Vignesh Ravi",
+  "parent_name": "Ravi Gopal",
+  "dept": "ME",
+  "year": 2,
+  "parent_phone": "+919108982589",
+  "parent_email": "ravi.gopal95@gmail.com",
+  "hosteller": true
+ },
+ {
+  "student_id": "24CE010",
+  "name": "Arun Venkatesh",
+  "parent_name": "Venkatesh Arjunan",
+  "dept": "CE",
+  "year": 3,
+  "parent_phone": "+919965482171",
+  "parent_email": "venkatesh.arjunan83@gmail.com",
+  "hosteller": true
+ },
+ {
+  "student_id": "25AD009",
+  "name": "Sathish Suresh",
+  "parent_name": "Suresh Marimuthu",
+  "dept": "AD",
+  "year": 2,
+  "parent_phone": "+919106621567",
+  "parent_email": "suresh.marimuthu53@gmail.com",
+  "hosteller": false
+ },
+ {
+  "student_id": "25CS007",
+  "name": "Thaslima Murugan",
+  "parent_name": "Murugan Rajan",
+  "dept": "CS",
+  "year": 2,
+  "parent_phone": "+919871784192",
+  "parent_email": "murugan.rajan60@gmail.com",
+  "hosteller": false
+ },
+ {
+  "student_id": "24EC004",
+  "name": "Thaslima Mohan",
+  "parent_name": "Mohan Ponnusamy",
+  "dept": "EC",
+  "year": 3,
+  "parent_phone": "+919961932817",
+  "parent_email": "mohan.ponnusamy93@gmail.com",
+  "hosteller": false
+ },
+ {
+  "student_id": "25AD010",
+  "name": "Rahul Saravanan",
+  "parent_name": "Saravanan Marimuthu",
+  "dept": "AD",
+  "year": 2,
+  "parent_phone": "+919299003422",
+  "parent_email": "saravanan.marimuthu74@gmail.com",
+  "hosteller": false
+ },
+ {
+  "student_id": "26ME011",
+  "name": "Keerthana Ravi",
+  "parent_name": "Ravi Rajan",
+  "dept": "ME",
+  "year": 1,
+  "parent_phone": "+919773551939",
+  "parent_email": "ravi.rajan60@gmail.com",
+  "hosteller": false
+ },
+ {
+  "student_id": "26CE009",
+  "name": "Karthik Ganesan",
+  "parent_name": "Ganesan Velan",
+  "dept": "CE",
+  "year": 1,
+  "parent_phone": "+919632692229",
+  "parent_email": "ganesan.velan46@gmail.com",
+  "hosteller": true
+ },
+ {
+  "student_id": "24ME005",
+  "name": "Brindha Ilango",
+  "parent_name": "Ilango Rajan",
+  "dept": "ME",
+  "year": 3,
+  "parent_phone": "+919581788074",
+  "parent_email": "ilango.rajan60@gmail.com",
+  "hosteller": false
+ },
+ {
+  "student_id": "26CS008",
+  "name": "Kavya Venkatesh",
+  "parent_name": "Venkatesh Velan",
+  "dept": "CS",
+  "year": 1,
+  "parent_phone": "+919615612432",
+  "parent_email": "venkatesh.velan53@gmail.com",
+  "hosteller": false
+ },
+ {
+  "student_id": "26CE010",
+  "name": "Sowmya Palani",
+  "parent_name": "Palani Arjunan",
+  "dept": "CE",
+  "year": 1,
+  "parent_phone": "+919996573345",
+  "parent_email": "palani.arjunan53@gmail.com",
+  "hosteller": false
+ },
+ {
+  "student_id": "26CE011",
+  "name": "Brindha Senthil",
+  "parent_name": "Senthil Marimuthu",
+  "dept": "CE",
+  "year": 1,
+  "parent_phone": "+919018901711",
+  "parent_email": "senthil.marimuthu77@gmail.com",
+  "hosteller": false
+ },
+ {
+  "student_id": "25CS008",
+  "name": "Swetha Krishnan",
+  "parent_name": "Krishnan Arjunan",
+  "dept": "CS",
+  "year": 2,
+  "parent_phone": "+919636478599",
+  "parent_email": "krishnan.arjunan1@gmail.com",
+  "hosteller": false
+ },
+ {
+  "student_id": "25CE008",
+  "name": "Ashwin Ganesan",
+  "parent_name": "Ganesan Ponnusamy",
+  "dept": "CE",
+  "year": 2,
+  "parent_phone": "+919363806886",
+  "parent_email": "ganesan.ponnusamy74@gmail.com",
+  "hosteller": false
+ },
+ {
+  "student_id": "24ME006",
+  "name": "Revathi Mohan",
+  "parent_name": "Mohan Kumar",
+  "dept": "ME",
+  "year": 3,
+  "parent_phone": "+919234857417",
+  "parent_email": "mohan.kumar28@gmail.com",
+  "hosteller": false
+ },
+ {
+  "student_id": "25ME007",
+  "name": "Brindha Raja",
+  "parent_name": "Raja Swamy",
+  "dept": "ME",
+  "year": 2,
+  "parent_phone": "+919043409682",
+  "parent_email": "raja.swamy67@gmail.com",
+  "hosteller": false
+ },
+ {
+  "student_id": "26CE012",
+  "name": "Swetha Kannan",
+  "parent_name": "Kannan Marimuthu",
+  "dept": "CE",
+  "year": 1,
+  "parent_phone": "+919867343470",
+  "parent_email": "kannan.marimuthu89@gmail.com",
+  "hosteller": true
+ },
+ {
+  "student_id": "25CE009",
+  "name": "Nivetha Chandran",
+  "parent_name": "Chandran Rajan",
+  "dept": "CE",
+  "year": 2,
+  "parent_phone": "+919489980833",
+  "parent_email": "chandran.rajan78@gmail.com",
+  "hosteller": true
+ },
+ {
+  "student_id": "23CS003",
+  "name": "Keerthana Arumugam",
+  "parent_name": "Arumugam Kumar",
+  "dept": "CS",
+  "year": 4,
+  "parent_phone": "+919143701283",
+  "parent_email": "arumugam.kumar56@gmail.com",
+  "hosteller": false
+ },
+ {
+  "student_id": "23IT004",
+  "name": "Thaslima Venkatesh",
+  "parent_name": "Venkatesh Natesan",
+  "dept": "IT",
+  "year": 4,
+  "parent_phone": "+919548459698",
+  "parent_email": "venkatesh.natesan38@gmail.com",
+  "hosteller": false
+ },
+ {
+  "student_id": "26CS009",
+  "name": "Sharan Balaji",
+  "parent_name": "Balaji Marimuthu",
+  "dept": "CS",
+  "year": 1,
+  "parent_phone": "+919280541246",
+  "parent_email": "balaji.marimuthu71@gmail.com",
+  "hosteller": false
+ },
+ {
+  "student_id": "25ME008",
+  "name": "Revathi Murugan",
+  "parent_name": "Murugan Iyer",
+  "dept": "ME",
+  "year": 2,
+  "parent_phone": "+919426611360",
+  "parent_email": "murugan.iyer7@gmail.com",
+  "hosteller": false
+ },
+ {
+  "student_id": "26ME012",
+  "name": "Mohan Raja",
+  "parent_name": "Raja Raman",
+  "dept": "ME",
+  "year": 1,
+  "parent_phone": "+919821099517",
+  "parent_email": "raja.raman91@gmail.com",
+  "hosteller": false
+ },
+ {
+  "student_id": "23CE005",
+  "name": "Pradeep Ganesan",
+  "parent_name": "Ganesan Durai",
+  "dept": "CE",
+  "year": 4,
+  "parent_phone": "+919753725667",
+  "parent_email": "ganesan.durai87@gmail.com",
+  "hosteller": false
+ },
+ {
+  "student_id": "26EC009",
+  "name": "Aishwarya Murugan",
+  "parent_name": "Murugan Pandian",
+  "dept": "EC",
+  "year": 1,
+  "parent_phone": "+919825339231",
+  "parent_email": "murugan.pandian3@gmail.com",
+  "hosteller": false
+ },
+ {
+  "student_id": "25AD011",
+  "name": "Sanjay Murugan",
+  "parent_name": "Murugan Velan",
+  "dept": "AD",
+  "year": 2,
+  "parent_phone": "+919981882774",
+  "parent_email": "murugan.velan73@gmail.com",
+  "hosteller": false
+ },
+ {
+  "student_id": "23CS004",
+  "name": "Ramya Jayakumar",
+  "parent_name": "Jayakumar Iyer",
+  "dept": "CS",
+  "year": 4,
+  "parent_phone": "+919605164486",
+  "parent_email": "jayakumar.iyer23@gmail.com",
+  "hosteller": false
+ },
+ {
+  "student_id": "25AD012",
+  "name": "Karthik Kumar",
+  "parent_name": "Kumar Marimuthu",
+  "dept": "AD",
+  "year": 2,
+  "parent_phone": "+919526632918",
+  "parent_email": "kumar.marimuthu97@gmail.com",
+  "hosteller": true
+ },
+ {
+  "student_id": "26AD004",
+  "name": "Nivetha Arumugam",
+  "parent_name": "Arumugam Raman",
+  "dept": "AD",
+  "year": 1,
+  "parent_phone": "+919898116635",
+  "parent_email": "arumugam.raman19@gmail.com",
+  "hosteller": false
+ },
+ {
+  "student_id": "25AD013",
+  "name": "Nivetha Subramani",
+  "parent_name": "Subramani Iyer",
+  "dept": "AD",
+  "year": 2,
+  "parent_phone": "+919427334080",
+  "parent_email": "subramani.iyer62@gmail.com",
+  "hosteller": false
+ },
+ {
+  "student_id": "25CS009",
+  "name": "Ajith Raja",
+  "parent_name": "Raja Natesan",
+  "dept": "CS",
+  "year": 2,
+  "parent_phone": "+919783391873",
+  "parent_email": "raja.natesan20@gmail.com",
+  "hosteller": true
+ },
+ {
+  "student_id": "24AD008",
+  "name": "Manoj Selvam",
+  "parent_name": "Selvam Ponnusamy",
+  "dept": "AD",
+  "year": 3,
+  "parent_phone": "+919600942084",
+  "parent_email": "selvam.ponnusamy51@gmail.com",
+  "hosteller": false
+ },
+ {
+  "student_id": "26EC010",
+  "name": "Nivetha Krishnan",
+  "parent_name": "Krishnan Ponnusamy",
+  "dept": "EC",
+  "year": 1,
+  "parent_phone": "+919919320168",
+  "parent_email": "krishnan.ponnusamy4@gmail.com",
+  "hosteller": true
+ },
+ {
+  "student_id": "23CS005",
+  "name": "Rahul Chandran",
+  "parent_name": "Chandran Pandian",
+  "dept": "CS",
+  "year": 4,
+  "parent_phone": "+919562268347",
+  "parent_email": "chandran.pandian81@gmail.com",
+  "hosteller": false
+ },
+ {
+  "student_id": "23ME004",
+  "name": "Naveen Velu",
+  "parent_name": "Velu Durai",
+  "dept": "ME",
+  "year": 4,
+  "parent_phone": "+919660362845",
+  "parent_email": "velu.durai51@gmail.com",
+  "hosteller": true
+ },
+ {
+  "student_id": "23CE006",
+  "name": "Naveen Subramani",
+  "parent_name": "Subramani Velan",
+  "dept": "CE",
+  "year": 4,
+  "parent_phone": "+919877411077",
+  "parent_email": "subramani.velan63@gmail.com",
+  "hosteller": false
+ },
+ {
+  "student_id": "23EC009",
+  "name": "Harini Ganesan",
+  "parent_name": "Ganesan Sundaram",
+  "dept": "EC",
+  "year": 4,
+  "parent_phone": "+919995907096",
+  "parent_email": "ganesan.sundaram34@gmail.com",
+  "hosteller": true
+ },
+ {
+  "student_id": "25IT006",
+  "name": "Sanjay Sekar",
+  "parent_name": "Sekar Raman",
+  "dept": "IT",
+  "year": 2,
+  "parent_phone": "+919229937139",
+  "parent_email": "sekar.raman14@gmail.com",
+  "hosteller": false
+ },
+ {
+  "student_id": "23CS006",
+  "name": "Karthik Elango",
+  "parent_name": "Elango Sundaram",
+  "dept": "CS",
+  "year": 4,
+  "parent_phone": "+919088116017",
+  "parent_email": "elango.sundaram31@gmail.com",
+  "hosteller": false
+ },
+ {
+  "student_id": "24CE011",
+  "name": "Thaslima Subramani",
+  "parent_name": "Subramani Kumar",
+  "dept": "CE",
+  "year": 3,
+  "parent_phone": "+919145312062",
+  "parent_email": "subramani.kumar34@gmail.com",
+  "hosteller": false
+ },
+ {
+  "student_id": "25CE010",
+  "name": "Aishwarya Mohan",
+  "parent_name": "Mohan Marimuthu",
+  "dept": "CE",
+  "year": 2,
+  "parent_phone": "+919831359029",
+  "parent_email": "mohan.marimuthu31@gmail.com",
+  "hosteller": false
+ },
+ {
+  "student_id": "24CE012",
+  "name": "Sneha Chandran",
+  "parent_name": "Chandran Raman",
+  "dept": "CE",
+  "year": 3,
+  "parent_phone": "+919835997459",
+  "parent_email": "chandran.raman10@gmail.com",
+  "hosteller": true
+ },
+ {
+  "student_id": "26IT009",
+  "name": "Sneha Kumar",
+  "parent_name": "Kumar Iyer",
+  "dept": "IT",
+  "year": 1,
+  "parent_phone": "+919885811591",
+  "parent_email": "kumar.iyer70@gmail.com",
+  "hosteller": false
+ },
+ {
+  "student_id": "23EC010",
+  "name": "Priya Mani",
+  "parent_name": "Mani Natesan",
+  "dept": "EC",
+  "year": 4,
+  "parent_phone": "+919248858816",
+  "parent_email": "mani.natesan41@gmail.com",
+  "hosteller": false
+ },
+ {
+  "student_id": "25AD014",
+  "name": "Deepika Natarajan",
+  "parent_name": "Natarajan Pandian",
+  "dept": "AD",
+  "year": 2,
+  "parent_phone": "+919547475649",
+  "parent_email": "natarajan.pandian16@gmail.com",
+  "hosteller": false
+ },
+ {
+  "student_id": "26CE013",
+  "name": "Nivetha Saravanan",
+  "parent_name": "Saravanan Sundaram",
+  "dept": "CE",
+  "year": 1,
+  "parent_phone": "+919492471730",
+  "parent_email": "saravanan.sundaram70@gmail.com",
+  "hosteller": true
+ },
+ {
+  "student_id": "25CE011",
+  "name": "Nivetha Natarajan",
+  "parent_name": "Natarajan Iyer",
+  "dept": "CE",
+  "year": 2,
+  "parent_phone": "+919163196603",
+  "parent_email": "natarajan.iyer58@gmail.com",
+  "hosteller": false
+ },
+ {
+  "student_id": "24CE013",
+  "name": "Pooja Velu",
+  "parent_name": "Velu Pandian",
+  "dept": "CE",
+  "year": 3,
+  "parent_phone": "+919410690533",
+  "parent_email": "velu.pandian59@gmail.com",
+  "hosteller": false
+ },
+ {
+  "student_id": "24CS006",
+  "name": "Pradeep Prakash",
+  "parent_name": "Prakash Natesan",
+  "dept": "CS",
+  "year": 3,
+  "parent_phone": "+919265789198",
+  "parent_email": "prakash.natesan5@gmail.com",
+  "hosteller": false
+ },
+ {
+  "student_id": "25CE012",
+  "name": "Sneha Saravanan",
+  "parent_name": "Saravanan Iyer",
+  "dept": "CE",
+  "year": 2,
+  "parent_phone": "+919659565218",
+  "parent_email": "saravanan.iyer44@gmail.com",
+  "hosteller": false
+ },
+ {
+  "student_id": "26ME013",
+  "name": "Naveen Natarajan",
+  "parent_name": "Natarajan Durai",
+  "dept": "ME",
+  "year": 1,
+  "parent_phone": "+919624548964",
+  "parent_email": "natarajan.durai46@gmail.com",
+  "hosteller": false
+ },
+ {
+  "student_id": "23IT005",
+  "name": "Janani Velu",
+  "parent_name": "Velu Pillai",
+  "dept": "IT",
+  "year": 4,
+  "parent_phone": "+919445919430",
+  "parent_email": "velu.pillai79@gmail.com",
+  "hosteller": true
+ },
+ {
+  "student_id": "23CE007",
+  "name": "Gokul Chandran",
+  "parent_name": "Chandran Swamy",
+  "dept": "CE",
+  "year": 4,
+  "parent_phone": "+919453169571",
+  "parent_email": "chandran.swamy17@gmail.com",
+  "hosteller": false
+ },
+ {
+  "student_id": "25ME009",
+  "name": "Priya Prakash",
+  "parent_name": "Prakash Pillai",
+  "dept": "ME",
+  "year": 2,
+  "parent_phone": "+919477560667",
+  "parent_email": "prakash.pillai48@gmail.com",
+  "hosteller": true
+ },
+ {
+  "student_id": "26AD005",
+  "name": "Thaslima Kannan",
+  "parent_name": "Kannan Raman",
+  "dept": "AD",
+  "year": 1,
+  "parent_phone": "+919687373406",
+  "parent_email": "kannan.raman22@gmail.com",
+  "hosteller": false
+ },
+ {
+  "student_id": "25ME010",
+  "name": "Deepika Mani",
+  "parent_name": "Mani Rajan",
+  "dept": "ME",
+  "year": 2,
+  "parent_phone": "+919733293513",
+  "parent_email": "mani.rajan79@gmail.com",
+  "hosteller": false
+ },
+ {
+  "student_id": "25CE013",
+  "name": "Bharath Rajendran",
+  "parent_name": "Rajendran Swamy",
+  "dept": "CE",
+  "year": 2,
+  "parent_phone": "+919615523881",
+  "parent_email": "rajendran.swamy74@gmail.com",
+  "hosteller": false
+ },
+ {
+  "student_id": "23AD006",
+  "name": "Lakshmi Natarajan",
+  "parent_name": "Natarajan Marimuthu",
+  "dept": "AD",
+  "year": 4,
+  "parent_phone": "+919106353949",
+  "parent_email": "natarajan.marimuthu44@gmail.com",
+  "hosteller": false
+ },
+ {
+  "student_id": "25ME011",
+  "name": "Kavya Shankar",
+  "parent_name": "Shankar Sundaram",
+  "dept": "ME",
+  "year": 2,
+  "parent_phone": "+919458257329",
+  "parent_email": "shankar.sundaram65@gmail.com",
+  "hosteller": true
+ },
+ {
+  "student_id": "23CE008",
+  "name": "Ramya Palani",
+  "parent_name": "Palani Marimuthu",
+  "dept": "CE",
+  "year": 4,
+  "parent_phone": "+919306599503",
+  "parent_email": "palani.marimuthu63@gmail.com",
+  "hosteller": false
+ },
+ {
+  "student_id": "24AD009",
+  "name": "Pradeep Shankar",
+  "parent_name": "Shankar Kumar",
+  "dept": "AD",
+  "year": 3,
+  "parent_phone": "+919216165591",
+  "parent_email": "shankar.kumar62@gmail.com",
+  "hosteller": false
+ },
+ {
+  "student_id": "26IT010",
+  "name": "Mohan Elango",
+  "parent_name": "Elango Rajan",
+  "dept": "IT",
+  "year": 1,
+  "parent_phone": "+919183270330",
+  "parent_email": "elango.rajan38@gmail.com",
+  "hosteller": false
+ },
+ {
+  "student_id": "24AD010",
+  "name": "Sathish Chandran",
+  "parent_name": "Chandran Marimuthu",
+  "dept": "AD",
+  "year": 3,
+  "parent_phone": "+919221624790",
+  "parent_email": "chandran.marimuthu55@gmail.com",
+  "hosteller": false
+ },
+ {
+  "student_id": "26AD006",
+  "name": "Sowmya Anbu",
+  "parent_name": "Anbu Pandian",
+  "dept": "AD",
+  "year": 1,
+  "parent_phone": "+919069188270",
+  "parent_email": "anbu.pandian46@gmail.com",
+  "hosteller": true
+ },
+ {
+  "student_id": "26EC011",
+  "name": "Keerthana Prakash",
+  "parent_name": "Prakash Iyer",
+  "dept": "EC",
+  "year": 1,
+  "parent_phone": "+919655687032",
+  "parent_email": "prakash.iyer66@gmail.com",
+  "hosteller": false
+ },
+ {
+  "student_id": "23AD007",
+  "name": "Swetha Kumar",
+  "parent_name": "Kumar Sundaram",
+  "dept": "AD",
+  "year": 4,
+  "parent_phone": "+919113884037",
+  "parent_email": "kumar.sundaram65@gmail.com",
+  "hosteller": false
+ },
+ {
+  "student_id": "23EC011",
+  "name": "Surya Krishnan",
+  "parent_name": "Krishnan Iyer",
+  "dept": "EC",
+  "year": 4,
+  "parent_phone": "+919281759826",
+  "parent_email": "krishnan.iyer94@gmail.com",
+  "hosteller": false
+ },
+ {
+  "student_id": "24AD011",
+  "name": "Dinesh Palani",
+  "parent_name": "Palani Natesan",
+  "dept": "AD",
+  "year": 3,
+  "parent_phone": "+919782536106",
+  "parent_email": "palani.natesan43@gmail.com",
+  "hosteller": true
+ },
+ {
+  "student_id": "26CS010",
+  "name": "Gokul Subramani",
+  "parent_name": "Subramani Rajan",
+  "dept": "CS",
+  "year": 1,
+  "parent_phone": "+919083262918",
+  "parent_email": "subramani.rajan15@gmail.com",
+  "hosteller": false
+ },
+ {
+  "student_id": "26AD007",
+  "name": "Aishwarya Jayakumar",
+  "parent_name": "Jayakumar Natesan",
+  "dept": "AD",
+  "year": 1,
+  "parent_phone": "+919234564762",
+  "parent_email": "jayakumar.natesan37@gmail.com",
+  "hosteller": false
+ },
+ {
+  "student_id": "23ME005",
+  "name": "Naveen Elango",
+  "parent_name": "Elango Gopal",
+  "dept": "ME",
+  "year": 4,
+  "parent_phone": "+919367196948",
+  "parent_email": "elango.gopal57@gmail.com",
+  "hosteller": false
+ },
+ {
+  "student_id": "23AD008",
+  "name": "Pradeep Velu",
+  "parent_name": "Velu Swamy",
+  "dept": "AD",
+  "year": 4,
+  "parent_phone": "+919103571329",
+  "parent_email": "velu.swamy68@gmail.com",
+  "hosteller": true
+ },
+ {
+  "student_id": "26IT011",
+  "name": "Rahul Suresh",
+  "parent_name": "Suresh Gopal",
+  "dept": "IT",
+  "year": 1,
+  "parent_phone": "+919710218030",
+  "parent_email": "suresh.gopal49@gmail.com",
+  "hosteller": false
+ },
+ {
+  "student_id": "25CS010",
+  "name": "Ashwin Venkatesh",
+  "parent_name": "Venkatesh Ponnusamy",
+  "dept": "CS",
+  "year": 2,
+  "parent_phone": "+919442535747",
+  "parent_email": "venkatesh.ponnusamy86@gmail.com",
+  "hosteller": false
+ },
+ {
+  "student_id": "24IT010",
+  "name": "Meena Raja",
+  "parent_name": "Raja Velan",
+  "dept": "IT",
+  "year": 3,
+  "parent_phone": "+919437364389",
+  "parent_email": "raja.velan42@gmail.com",
+  "hosteller": true
+ },
+ {
+  "student_id": "23CS007",
+  "name": "Ramya Sekar",
+  "parent_name": "Sekar Pillai",
+  "dept": "CS",
+  "year": 4,
+  "parent_phone": "+919362108796",
+  "parent_email": "sekar.pillai23@gmail.com",
+  "hosteller": true
+ },
+ {
+  "student_id": "25CE014",
+  "name": "Dinesh Ilango",
+  "parent_name": "Ilango Iyer",
+  "dept": "CE",
+  "year": 2,
+  "parent_phone": "+919177969993",
+  "parent_email": "ilango.iyer23@gmail.com",
+  "hosteller": true
+ },
+ {
+  "student_id": "25ME012",
+  "name": "Sathish Kumar",
+  "parent_name": "Kumar Raman",
+  "dept": "ME",
+  "year": 2,
+  "parent_phone": "+919789776562",
+  "parent_email": "kumar.raman71@gmail.com",
+  "hosteller": true
+ },
+ {
+  "student_id": "24IT011",
+  "name": "Meena Mani",
+  "parent_name": "Mani Sundaram",
+  "dept": "IT",
+  "year": 3,
+  "parent_phone": "+919672582534",
+  "parent_email": "mani.sundaram63@gmail.com",
+  "hosteller": false
+ },
+ {
+  "student_id": "23EC012",
+  "name": "Aishwarya Raja",
+  "parent_name": "Raja Sundaram",
+  "dept": "EC",
+  "year": 4,
+  "parent_phone": "+919282952287",
+  "parent_email": "raja.sundaram79@gmail.com",
+  "hosteller": false
+ },
+ {
+  "student_id": "25CS011",
+  "name": "Sowmya Elango",
+  "parent_name": "Elango Durai",
+  "dept": "CS",
+  "year": 2,
+  "parent_phone": "+919868505413",
+  "parent_email": "elango.durai86@gmail.com",
+  "hosteller": false
+ },
+ {
+  "student_id": "23EC013",
+  "name": "Sharan Arumugam",
+  "parent_name": "Arumugam Iyer",
+  "dept": "EC",
+  "year": 4,
+  "parent_phone": "+919727819951",
+  "parent_email": "arumugam.iyer4@gmail.com",
+  "hosteller": false
+ },
+ {
+  "student_id": "25CS012",
+  "name": "Priya Chandran",
+  "parent_name": "Chandran Arjunan",
+  "dept": "CS",
+  "year": 2,
+  "parent_phone": "+919737851825",
+  "parent_email": "chandran.arjunan78@gmail.com",
+  "hosteller": false
+ },
+ {
+  "student_id": "23CE009",
+  "name": "Karthik Jayakumar",
+  "parent_name": "Jayakumar Pandian",
+  "dept": "CE",
+  "year": 4,
+  "parent_phone": "+919555327735",
+  "parent_email": "jayakumar.pandian24@gmail.com",
+  "hosteller": true
+ },
+ {
+  "student_id": "23ME006",
+  "name": "Sneha Kannan",
+  "parent_name": "Kannan Iyer",
+  "dept": "ME",
+  "year": 4,
+  "parent_phone": "+919979780092",
+  "parent_email": "kannan.iyer50@gmail.com",
+  "hosteller": false
+ },
+ {
+  "student_id": "24ME007",
+  "name": "Gokul Arumugam",
+  "parent_name": "Arumugam Pillai",
+  "dept": "ME",
+  "year": 3,
+  "parent_phone": "+919108127880",
+  "parent_email": "arumugam.pillai20@gmail.com",
+  "hosteller": false
+ },
+ {
+  "student_id": "24IT012",
+  "name": "Aishwarya Krishnan",
+  "parent_name": "Krishnan Marimuthu",
+  "dept": "IT",
+  "year": 3,
+  "parent_phone": "+919601285089",
+  "parent_email": "krishnan.marimuthu74@gmail.com",
+  "hosteller": false
+ },
+ {
+  "student_id": "26EC012",
+  "name": "Vignesh Mani",
+  "parent_name": "Mani Pandian",
+  "dept": "EC",
+  "year": 1,
+  "parent_phone": "+919250910112",
+  "parent_email": "mani.pandian16@gmail.com",
+  "hosteller": false
+ },
+ {
+  "student_id": "23CE010",
+  "name": "Kavya Arumugam",
+  "parent_name": "Arumugam Durai",
+  "dept": "CE",
+  "year": 4,
+  "parent_phone": "+919471176131",
+  "parent_email": "arumugam.durai24@gmail.com",
+  "hosteller": true
+ },
+ {
+  "student_id": "26ME014",
+  "name": "Gokul Kannan",
+  "parent_name": "Kannan Swamy",
+  "dept": "ME",
+  "year": 1,
+  "parent_phone": "+919476979167",
+  "parent_email": "kannan.swamy5@gmail.com",
+  "hosteller": false
+ },
+ {
+  "student_id": "23IT006",
+  "name": "Vishnu Subramani",
+  "parent_name": "Subramani Arjunan",
+  "dept": "IT",
+  "year": 4,
+  "parent_phone": "+919320166351",
+  "parent_email": "subramani.arjunan37@gmail.com",
+  "hosteller": true
+ },
+ {
+  "student_id": "24CS007",
+  "name": "Naveen Sekar",
+  "parent_name": "Sekar Iyer",
+  "dept": "CS",
+  "year": 3,
+  "parent_phone": "+919053598531",
+  "parent_email": "sekar.iyer77@gmail.com",
+  "hosteller": false
+ },
+ {
+  "student_id": "26IT012",
+  "name": "Dinesh Jayakumar",
+  "parent_name": "Jayakumar Rajan",
+  "dept": "IT",
+  "year": 1,
+  "parent_phone": "+919857397807",
+  "parent_email": "jayakumar.rajan84@gmail.com",
+  "hosteller": true
+ },
+ {
+  "student_id": "24IT013",
+  "name": "Arun Velu",
+  "parent_name": "Velu Iyer",
+  "dept": "IT",
+  "year": 3,
+  "parent_phone": "+919164009124",
+  "parent_email": "velu.iyer46@gmail.com",
+  "hosteller": false
+ },
+ {
+  "student_id": "24ME008",
+  "name": "Sneha Elango",
+  "parent_name": "Elango Iyer",
+  "dept": "ME",
+  "year": 3,
+  "parent_phone": "+919371820711",
+  "parent_email": "elango.iyer62@gmail.com",
+  "hosteller": false
+ },
+ {
+  "student_id": "26EC013",
+  "name": "Ramya Ravi",
+  "parent_name": "Ravi Pandian",
+  "dept": "EC",
+  "year": 1,
+  "parent_phone": "+919312405079",
+  "parent_email": "ravi.pandian56@gmail.com",
+  "hosteller": false
+ },
+ {
+  "student_id": "26ME015",
+  "name": "Divya Ilango",
+  "parent_name": "Ilango Pillai",
+  "dept": "ME",
+  "year": 1,
+  "parent_phone": "+919418591391",
+  "parent_email": "ilango.pillai88@gmail.com",
+  "hosteller": false
+ },
+ {
+  "student_id": "25CS013",
+  "name": "Surya Ramesh",
+  "parent_name": "Ramesh Sundaram",
+  "dept": "CS",
+  "year": 2,
+  "parent_phone": "+919780003995",
+  "parent_email": "ramesh.sundaram99@gmail.com",
+  "hosteller": false
+ },
+ {
+  "student_id": "23AD009",
+  "name": "Vignesh Prakash",
+  "parent_name": "Prakash Velan",
+  "dept": "AD",
+  "year": 4,
+  "parent_phone": "+919830469341",
+  "parent_email": "prakash.velan32@gmail.com",
+  "hosteller": false
+ },
+ {
+  "student_id": "25CS014",
+  "name": "Divya Velu",
+  "parent_name": "Velu Rajan",
+  "dept": "CS",
+  "year": 2,
+  "parent_phone": "+919824157750",
+  "parent_email": "velu.rajan4@gmail.com",
+  "hosteller": false
+ },
+ {
+  "student_id": "23CE011",
+  "name": "Revathi Kumar",
+  "parent_name": "Kumar Pandian",
+  "dept": "CE",
+  "year": 4,
+  "parent_phone": "+919513701555",
+  "parent_email": "kumar.pandian94@gmail.com",
+  "hosteller": false
+ },
+ {
+  "student_id": "26EC014",
+  "name": "Sathish Ganesan",
+  "parent_name": "Ganesan Natesan",
+  "dept": "EC",
+  "year": 1,
+  "parent_phone": "+919107974104",
+  "parent_email": "ganesan.natesan32@gmail.com",
+  "hosteller": true
+ },
+ {
+  "student_id": "25CE015",
+  "name": "Sanjay Subramani",
+  "parent_name": "Subramani Marimuthu",
+  "dept": "CE",
+  "year": 2,
+  "parent_phone": "+919398299414",
+  "parent_email": "subramani.marimuthu15@gmail.com",
+  "hosteller": false
+ },
+ {
+  "student_id": "26CS011",
+  "name": "Lakshmi Kannan",
+  "parent_name": "Kannan Rajan",
+  "dept": "CS",
+  "year": 1,
+  "parent_phone": "+919515534420",
+  "parent_email": "kannan.rajan16@gmail.com",
+  "hosteller": false
+ },
+ {
+  "student_id": "25AD015",
+  "name": "Arun Jayakumar",
+  "parent_name": "Jayakumar Ponnusamy",
+  "dept": "AD",
+  "year": 2,
+  "parent_phone": "+919987618998",
+  "parent_email": "jayakumar.ponnusamy51@gmail.com",
+  "hosteller": false
+ },
+ {
+  "student_id": "26IT013",
+  "name": "Harish Jayakumar",
+  "parent_name": "Jayakumar Sundaram",
+  "dept": "IT",
+  "year": 1,
+  "parent_phone": "+919302180024",
+  "parent_email": "jayakumar.sundaram13@gmail.com",
+  "hosteller": false
+ },
+ {
+  "student_id": "26AD008",
+  "name": "Ajith Senthil",
+  "parent_name": "Senthil Gopal",
+  "dept": "AD",
+  "year": 1,
+  "parent_phone": "+919770561206",
+  "parent_email": "senthil.gopal75@gmail.com",
+  "hosteller": true
+ },
+ {
+  "student_id": "26ME016",
+  "name": "Pooja Natarajan",
+  "parent_name": "Natarajan Rajan",
+  "dept": "ME",
+  "year": 1,
+  "parent_phone": "+919856765367",
+  "parent_email": "natarajan.rajan41@gmail.com",
+  "hosteller": false
+ },
+ {
+  "student_id": "24CS008",
+  "name": "Sanjay Kumar",
+  "parent_name": "Kumar Velan",
+  "dept": "CS",
+  "year": 3,
+  "parent_phone": "+919658288936",
+  "parent_email": "kumar.velan64@gmail.com",
+  "hosteller": false
+ },
+ {
+  "student_id": "26CE014",
+  "name": "Janani Senthil",
+  "parent_name": "Senthil Swamy",
+  "dept": "CE",
+  "year": 1,
+  "parent_phone": "+919156835243",
+  "parent_email": "senthil.swamy13@gmail.com",
+  "hosteller": true
+ },
+ {
+  "student_id": "24EC005",
+  "name": "Dinesh Chandran",
+  "parent_name": "Chandran Gopal",
+  "dept": "EC",
+  "year": 3,
+  "parent_phone": "+919945287426",
+  "parent_email": "chandran.gopal66@gmail.com",
+  "hosteller": false
+ },
+ {
+  "student_id": "24ME009",
+  "name": "Priya Balaji",
+  "parent_name": "Balaji Gopal",
+  "dept": "ME",
+  "year": 3,
+  "parent_phone": "+919599407914",
+  "parent_email": "balaji.gopal85@gmail.com",
+  "hosteller": true
+ },
+ {
+  "student_id": "23IT007",
+  "name": "Gokul Balaji",
+  "parent_name": "Balaji Ponnusamy",
+  "dept": "IT",
+  "year": 4,
+  "parent_phone": "+919049814866",
+  "parent_email": "balaji.ponnusamy81@gmail.com",
+  "hosteller": false
+ },
+ {
+  "student_id": "24CE014",
+  "name": "Dinesh Senthil",
+  "parent_name": "Senthil Sundaram",
+  "dept": "CE",
+  "year": 3,
+  "parent_phone": "+919099972675",
+  "parent_email": "senthil.sundaram77@gmail.com",
+  "hosteller": false
+ },
+ {
+  "student_id": "23ME007",
+  "name": "Yogesh Venkatesh",
+  "parent_name": "Venkatesh Pandian",
+  "dept": "ME",
+  "year": 4,
+  "parent_phone": "+919980408552",
+  "parent_email": "venkatesh.pandian85@gmail.com",
+  "hosteller": false
+ },
+ {
+  "student_id": "23CS008",
+  "name": "Sharan Ganesan",
+  "parent_name": "Ganesan Kumar",
+  "dept": "CS",
+  "year": 4,
+  "parent_phone": "+919831748359",
+  "parent_email": "ganesan.kumar74@gmail.com",
+  "hosteller": false
+ },
+ {
+  "student_id": "26EC015",
+  "name": "Naveen Shankar",
+  "parent_name": "Shankar Velan",
+  "dept": "EC",
+  "year": 1,
+  "parent_phone": "+919208552378",
+  "parent_email": "shankar.velan39@gmail.com",
+  "hosteller": false,
+  "_sibling": true
+ },
+ {
+  "student_id": "25CE016",
+  "name": "Keerthana Jayakumar",
+  "parent_name": "Jayakumar Arjunan",
+  "dept": "CE",
+  "year": 2,
+  "parent_phone": "+919606560501",
+  "parent_email": "jayakumar.arjunan36@gmail.com",
+  "hosteller": false,
+  "_sibling": true
+ },
+ {
+  "student_id": "26IT014",
+  "name": "Meena Venkatesh",
+  "parent_name": "Venkatesh Rajan",
+  "dept": "IT",
+  "year": 1,
+  "parent_phone": "+919114814108",
+  "parent_email": "venkatesh.rajan80@gmail.com",
+  "hosteller": false,
+  "_sibling": true
+ },
+ {
+  "student_id": "23CS009",
+  "name": "Manoj Murugan",
+  "parent_name": "Murugan Marimuthu",
+  "dept": "CS",
+  "year": 4,
+  "parent_phone": "+919283558107",
+  "parent_email": "murugan.marimuthu20@gmail.com",
+  "hosteller": false,
+  "_sibling": true
+ },
+ {
+  "student_id": "26CE015",
+  "name": "Thaslima Ganesan",
+  "parent_name": "Ganesan Natesan",
+  "dept": "CE",
+  "year": 1,
+  "parent_phone": "+919107974104",
+  "parent_email": "ganesan.natesan32@gmail.com",
+  "hosteller": false,
+  "_sibling": true
+ },
+ {
+  "student_id": "26CE016",
+  "name": "Bharath Balaji",
+  "parent_name": "Balaji Gopal",
+  "dept": "CE",
+  "year": 1,
+  "parent_phone": "+919599407914",
+  "parent_email": "balaji.gopal85@gmail.com",
+  "hosteller": false,
+  "_sibling": true
+ }
+]

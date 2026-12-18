@@ -1,0 +1,4274 @@
+[
+ {
+  "demand_id": "D-26ME001-TUI-EVEN-2026-27",
+  "student_id": "26ME001",
+  "fee_head": "TUITION",
+  "term": "EVEN-2026-27",
+  "amount": 65000,
+  "due_date": "2026-12-20"
+ },
+ {
+  "demand_id": "D-26ME001-TUI-ODD-2027-28",
+  "student_id": "26ME001",
+  "fee_head": "TUITION",
+  "term": "ODD-2027-28",
+  "amount": 65000,
+  "due_date": "2027-06-30"
+ },
+ {
+  "demand_id": "D-26EC015-TUI-EVEN-2026-27",
+  "student_id": "26EC015",
+  "fee_head": "TUITION",
+  "term": "EVEN-2026-27",
+  "amount": 75000,
+  "due_date": "2026-12-20"
+ },
+ {
+  "demand_id": "D-26EC015-TUI-ODD-2027-28",
+  "student_id": "26EC015",
+  "fee_head": "TUITION",
+  "term": "ODD-2027-28",
+  "amount": 75000,
+  "due_date": "2027-06-30"
+ },
+ {
+  "demand_id": "D-24IT001-TUI-EVEN-2026-27",
+  "student_id": "24IT001",
+  "fee_head": "TUITION",
+  "term": "EVEN-2026-27",
+  "amount": 80000,
+  "due_date": "2026-12-20"
+ },
+ {
+  "demand_id": "D-24IT001-TUI-ODD-2027-28",
+  "student_id": "24IT001",
+  "fee_head": "TUITION",
+  "term": "ODD-2027-28",
+  "amount": 80000,
+  "due_date": "2027-06-30"
+ },
+ {
+  "demand_id": "D-26AD001-TUI-EVEN-2026-27",
+  "student_id": "26AD001",
+  "fee_head": "TUITION",
+  "term": "EVEN-2026-27",
+  "amount": 90000,
+  "due_date": "2026-12-20"
+ },
+ {
+  "demand_id": "D-26AD001-TUI-ODD-2027-28",
+  "student_id": "26AD001",
+  "fee_head": "TUITION",
+  "term": "ODD-2027-28",
+  "amount": 90000,
+  "due_date": "2027-06-30"
+ },
+ {
+  "demand_id": "D-25AD001-TUI-EVEN-2026-27",
+  "student_id": "25AD001",
+  "fee_head": "TUITION",
+  "term": "EVEN-2026-27",
+  "amount": 90000,
+  "due_date": "2026-12-20"
+ },
+ {
+  "demand_id": "D-25AD001-TUI-ODD-2027-28",
+  "student_id": "25AD001",
+  "fee_head": "TUITION",
+  "term": "ODD-2027-28",
+  "amount": 90000,
+  "due_date": "2027-06-30"
+ },
+ {
+  "demand_id": "D-26ME002-TUI-EVEN-2026-27",
+  "student_id": "26ME002",
+  "fee_head": "TUITION",
+  "term": "EVEN-2026-27",
+  "amount": 65000,
+  "due_date": "2026-12-20"
+ },
+ {
+  "demand_id": "D-26ME002-TUI-ODD-2027-28",
+  "student_id": "26ME002",
+  "fee_head": "TUITION",
+  "term": "ODD-2027-28",
+  "amount": 65000,
+  "due_date": "2027-06-30"
+ },
+ {
+  "demand_id": "D-26ME002-HOS-EVEN-2026-27",
+  "student_id": "26ME002",
+  "fee_head": "HOSTEL",
+  "term": "EVEN-2026-27",
+  "amount": 45000,
+  "due_date": "2026-12-20"
+ },
+ {
+  "demand_id": "D-24AD001-TUI-EVEN-2026-27",
+  "student_id": "24AD001",
+  "fee_head": "TUITION",
+  "term": "EVEN-2026-27",
+  "amount": 90000,
+  "due_date": "2026-12-20"
+ },
+ {
+  "demand_id": "D-24AD001-TUI-ODD-2027-28",
+  "student_id": "24AD001",
+  "fee_head": "TUITION",
+  "term": "ODD-2027-28",
+  "amount": 90000,
+  "due_date": "2027-06-30"
+ },
+ {
+  "demand_id": "D-25EC001-TUI-EVEN-2026-27",
+  "student_id": "25EC001",
+  "fee_head": "TUITION",
+  "term": "EVEN-2026-27",
+  "amount": 75000,
+  "due_date": "2026-12-20"
+ },
+ {
+  "demand_id": "D-25EC001-TUI-ODD-2027-28",
+  "student_id": "25EC001",
+  "fee_head": "TUITION",
+  "term": "ODD-2027-28",
+  "amount": 75000,
+  "due_date": "2027-06-30"
+ },
+ {
+  "demand_id": "D-25EC001-HOS-EVEN-2026-27",
+  "student_id": "25EC001",
+  "fee_head": "HOSTEL",
+  "term": "EVEN-2026-27",
+  "amount": 45000,
+  "due_date": "2026-12-20"
+ },
+ {
+  "demand_id": "D-25IT001-TUI-EVEN-2026-27",
+  "student_id": "25IT001",
+  "fee_head": "TUITION",
+  "term": "EVEN-2026-27",
+  "amount": 80000,
+  "due_date": "2026-12-20"
+ },
+ {
+  "demand_id": "D-25IT001-TUI-ODD-2027-28",
+  "student_id": "25IT001",
+  "fee_head": "TUITION",
+  "term": "ODD-2027-28",
+  "amount": 80000,
+  "due_date": "2027-06-30"
+ },
+ {
+  "demand_id": "D-26ME003-TUI-EVEN-2026-27",
+  "student_id": "26ME003",
+  "fee_head": "TUITION",
+  "term": "EVEN-2026-27",
+  "amount": 65000,
+  "due_date": "2026-12-20"
+ },
+ {
+  "demand_id": "D-26ME003-TUI-ODD-2027-28",
+  "student_id": "26ME003",
+  "fee_head": "TUITION",
+  "term": "ODD-2027-28",
+  "amount": 65000,
+  "due_date": "2027-06-30"
+ },
+ {
+  "demand_id": "D-26IT001-TUI-EVEN-2026-27",
+  "student_id": "26IT001",
+  "fee_head": "TUITION",
+  "term": "EVEN-2026-27",
+  "amount": 80000,
+  "due_date": "2026-12-20"
+ },
+ {
+  "demand_id": "D-26IT001-TUI-ODD-2027-28",
+  "student_id": "26IT001",
+  "fee_head": "TUITION",
+  "term": "ODD-2027-28",
+  "amount": 80000,
+  "due_date": "2027-06-30"
+ },
+ {
+  "demand_id": "D-26EC001-TUI-EVEN-2026-27",
+  "student_id": "26EC001",
+  "fee_head": "TUITION",
+  "term": "EVEN-2026-27",
+  "amount": 75000,
+  "due_date": "2026-12-20"
+ },
+ {
+  "demand_id": "D-26EC001-TUI-ODD-2027-28",
+  "student_id": "26EC001",
+  "fee_head": "TUITION",
+  "term": "ODD-2027-28",
+  "amount": 75000,
+  "due_date": "2027-06-30"
+ },
+ {
+  "demand_id": "D-25IT002-TUI-EVEN-2026-27",
+  "student_id": "25IT002",
+  "fee_head": "TUITION",
+  "term": "EVEN-2026-27",
+  "amount": 80000,
+  "due_date": "2026-12-20"
+ },
+ {
+  "demand_id": "D-25IT002-TUI-ODD-2027-28",
+  "student_id": "25IT002",
+  "fee_head": "TUITION",
+  "term": "ODD-2027-28",
+  "amount": 80000,
+  "due_date": "2027-06-30"
+ },
+ {
+  "demand_id": "D-25AD002-TUI-EVEN-2026-27",
+  "student_id": "25AD002",
+  "fee_head": "TUITION",
+  "term": "EVEN-2026-27",
+  "amount": 90000,
+  "due_date": "2026-12-20"
+ },
+ {
+  "demand_id": "D-25AD002-TUI-ODD-2027-28",
+  "student_id": "25AD002",
+  "fee_head": "TUITION",
+  "term": "ODD-2027-28",
+  "amount": 90000,
+  "due_date": "2027-06-30"
+ },
+ {
+  "demand_id": "D-23IT001-TUI-EVEN-2026-27",
+  "student_id": "23IT001",
+  "fee_head": "TUITION",
+  "term": "EVEN-2026-27",
+  "amount": 80000,
+  "due_date": "2026-12-20"
+ },
+ {
+  "demand_id": "D-26AD002-TUI-EVEN-2026-27",
+  "student_id": "26AD002",
+  "fee_head": "TUITION",
+  "term": "EVEN-2026-27",
+  "amount": 90000,
+  "due_date": "2026-12-20"
+ },
+ {
+  "demand_id": "D-26AD002-TUI-ODD-2027-28",
+  "student_id": "26AD002",
+  "fee_head": "TUITION",
+  "term": "ODD-2027-28",
+  "amount": 90000,
+  "due_date": "2027-06-30"
+ },
+ {
+  "demand_id": "D-26CE001-TUI-EVEN-2026-27",
+  "student_id": "26CE001",
+  "fee_head": "TUITION",
+  "term": "EVEN-2026-27",
+  "amount": 60000,
+  "due_date": "2026-12-20"
+ },
+ {
+  "demand_id": "D-26CE001-TUI-ODD-2027-28",
+  "student_id": "26CE001",
+  "fee_head": "TUITION",
+  "term": "ODD-2027-28",
+  "amount": 60000,
+  "due_date": "2027-06-30"
+ },
+ {
+  "demand_id": "D-26CE002-TUI-EVEN-2026-27",
+  "student_id": "26CE002",
+  "fee_head": "TUITION",
+  "term": "EVEN-2026-27",
+  "amount": 60000,
+  "due_date": "2026-12-20"
+ },
+ {
+  "demand_id": "D-26CE002-TUI-ODD-2027-28",
+  "student_id": "26CE002",
+  "fee_head": "TUITION",
+  "term": "ODD-2027-28",
+  "amount": 60000,
+  "due_date": "2027-06-30"
+ },
+ {
+  "demand_id": "D-26EC002-TUI-EVEN-2026-27",
+  "student_id": "26EC002",
+  "fee_head": "TUITION",
+  "term": "EVEN-2026-27",
+  "amount": 75000,
+  "due_date": "2026-12-20"
+ },
+ {
+  "demand_id": "D-26EC002-TUI-ODD-2027-28",
+  "student_id": "26EC002",
+  "fee_head": "TUITION",
+  "term": "ODD-2027-28",
+  "amount": 75000,
+  "due_date": "2027-06-30"
+ },
+ {
+  "demand_id": "D-26CE003-TUI-EVEN-2026-27",
+  "student_id": "26CE003",
+  "fee_head": "TUITION",
+  "term": "EVEN-2026-27",
+  "amount": 60000,
+  "due_date": "2026-12-20"
+ },
+ {
+  "demand_id": "D-26CE003-TUI-ODD-2027-28",
+  "student_id": "26CE003",
+  "fee_head": "TUITION",
+  "term": "ODD-2027-28",
+  "amount": 60000,
+  "due_date": "2027-06-30"
+ },
+ {
+  "demand_id": "D-26CS001-TUI-EVEN-2026-27",
+  "student_id": "26CS001",
+  "fee_head": "TUITION",
+  "term": "EVEN-2026-27",
+  "amount": 85000,
+  "due_date": "2026-12-20"
+ },
+ {
+  "demand_id": "D-26CS001-TUI-ODD-2027-28",
+  "student_id": "26CS001",
+  "fee_head": "TUITION",
+  "term": "ODD-2027-28",
+  "amount": 85000,
+  "due_date": "2027-06-30"
+ },
+ {
+  "demand_id": "D-25EC002-TUI-EVEN-2026-27",
+  "student_id": "25EC002",
+  "fee_head": "TUITION",
+  "term": "EVEN-2026-27",
+  "amount": 75000,
+  "due_date": "2026-12-20"
+ },
+ {
+  "demand_id": "D-25EC002-TUI-ODD-2027-28",
+  "student_id": "25EC002",
+  "fee_head": "TUITION",
+  "term": "ODD-2027-28",
+  "amount": 75000,
+  "due_date": "2027-06-30"
+ },
+ {
+  "demand_id": "D-23IT002-TUI-EVEN-2026-27",
+  "student_id": "23IT002",
+  "fee_head": "TUITION",
+  "term": "EVEN-2026-27",
+  "amount": 80000,
+  "due_date": "2026-12-20"
+ },
+ {
+  "demand_id": "D-26IT002-TUI-EVEN-2026-27",
+  "student_id": "26IT002",
+  "fee_head": "TUITION",
+  "term": "EVEN-2026-27",
+  "amount": 80000,
+  "due_date": "2026-12-20"
+ },
+ {
+  "demand_id": "D-26IT002-TUI-ODD-2027-28",
+  "student_id": "26IT002",
+  "fee_head": "TUITION",
+  "term": "ODD-2027-28",
+  "amount": 80000,
+  "due_date": "2027-06-30"
+ },
+ {
+  "demand_id": "D-26EC003-TUI-EVEN-2026-27",
+  "student_id": "26EC003",
+  "fee_head": "TUITION",
+  "term": "EVEN-2026-27",
+  "amount": 75000,
+  "due_date": "2026-12-20"
+ },
+ {
+  "demand_id": "D-26EC003-TUI-ODD-2027-28",
+  "student_id": "26EC003",
+  "fee_head": "TUITION",
+  "term": "ODD-2027-28",
+  "amount": 75000,
+  "due_date": "2027-06-30"
+ },
+ {
+  "demand_id": "D-26EC003-HOS-EVEN-2026-27",
+  "student_id": "26EC003",
+  "fee_head": "HOSTEL",
+  "term": "EVEN-2026-27",
+  "amount": 45000,
+  "due_date": "2026-12-20"
+ },
+ {
+  "demand_id": "D-24CE001-TUI-EVEN-2026-27",
+  "student_id": "24CE001",
+  "fee_head": "TUITION",
+  "term": "EVEN-2026-27",
+  "amount": 60000,
+  "due_date": "2026-12-20"
+ },
+ {
+  "demand_id": "D-24CE001-TUI-ODD-2027-28",
+  "student_id": "24CE001",
+  "fee_head": "TUITION",
+  "term": "ODD-2027-28",
+  "amount": 60000,
+  "due_date": "2027-06-30"
+ },
+ {
+  "demand_id": "D-25CS001-TUI-EVEN-2026-27",
+  "student_id": "25CS001",
+  "fee_head": "TUITION",
+  "term": "EVEN-2026-27",
+  "amount": 85000,
+  "due_date": "2026-12-20"
+ },
+ {
+  "demand_id": "D-25CS001-TUI-ODD-2027-28",
+  "student_id": "25CS001",
+  "fee_head": "TUITION",
+  "term": "ODD-2027-28",
+  "amount": 85000,
+  "due_date": "2027-06-30"
+ },
+ {
+  "demand_id": "D-24CE002-TUI-EVEN-2026-27",
+  "student_id": "24CE002",
+  "fee_head": "TUITION",
+  "term": "EVEN-2026-27",
+  "amount": 60000,
+  "due_date": "2026-12-20"
+ },
+ {
+  "demand_id": "D-24CE002-TUI-ODD-2027-28",
+  "student_id": "24CE002",
+  "fee_head": "TUITION",
+  "term": "ODD-2027-28",
+  "amount": 60000,
+  "due_date": "2027-06-30"
+ },
+ {
+  "demand_id": "D-26CE004-TUI-EVEN-2026-27",
+  "student_id": "26CE004",
+  "fee_head": "TUITION",
+  "term": "EVEN-2026-27",
+  "amount": 60000,
+  "due_date": "2026-12-20"
+ },
+ {
+  "demand_id": "D-26CE004-TUI-ODD-2027-28",
+  "student_id": "26CE004",
+  "fee_head": "TUITION",
+  "term": "ODD-2027-28",
+  "amount": 60000,
+  "due_date": "2027-06-30"
+ },
+ {
+  "demand_id": "D-23ME001-TUI-EVEN-2026-27",
+  "student_id": "23ME001",
+  "fee_head": "TUITION",
+  "term": "EVEN-2026-27",
+  "amount": 65000,
+  "due_date": "2026-12-20"
+ },
+ {
+  "demand_id": "D-23CS001-TUI-EVEN-2026-27",
+  "student_id": "23CS001",
+  "fee_head": "TUITION",
+  "term": "EVEN-2026-27",
+  "amount": 85000,
+  "due_date": "2026-12-20"
+ },
+ {
+  "demand_id": "D-26CS002-TUI-EVEN-2026-27",
+  "student_id": "26CS002",
+  "fee_head": "TUITION",
+  "term": "EVEN-2026-27",
+  "amount": 85000,
+  "due_date": "2026-12-20"
+ },
+ {
+  "demand_id": "D-26CS002-TUI-ODD-2027-28",
+  "student_id": "26CS002",
+  "fee_head": "TUITION",
+  "term": "ODD-2027-28",
+  "amount": 85000,
+  "due_date": "2027-06-30"
+ },
+ {
+  "demand_id": "D-25EC003-TUI-EVEN-2026-27",
+  "student_id": "25EC003",
+  "fee_head": "TUITION",
+  "term": "EVEN-2026-27",
+  "amount": 75000,
+  "due_date": "2026-12-20"
+ },
+ {
+  "demand_id": "D-25EC003-TUI-ODD-2027-28",
+  "student_id": "25EC003",
+  "fee_head": "TUITION",
+  "term": "ODD-2027-28",
+  "amount": 75000,
+  "due_date": "2027-06-30"
+ },
+ {
+  "demand_id": "D-25CE016-TUI-EVEN-2026-27",
+  "student_id": "25CE016",
+  "fee_head": "TUITION",
+  "term": "EVEN-2026-27",
+  "amount": 60000,
+  "due_date": "2026-12-20"
+ },
+ {
+  "demand_id": "D-25CE016-TUI-ODD-2027-28",
+  "student_id": "25CE016",
+  "fee_head": "TUITION",
+  "term": "ODD-2027-28",
+  "amount": 60000,
+  "due_date": "2027-06-30"
+ },
+ {
+  "demand_id": "D-26EC004-TUI-EVEN-2026-27",
+  "student_id": "26EC004",
+  "fee_head": "TUITION",
+  "term": "EVEN-2026-27",
+  "amount": 75000,
+  "due_date": "2026-12-20"
+ },
+ {
+  "demand_id": "D-26EC004-TUI-ODD-2027-28",
+  "student_id": "26EC004",
+  "fee_head": "TUITION",
+  "term": "ODD-2027-28",
+  "amount": 75000,
+  "due_date": "2027-06-30"
+ },
+ {
+  "demand_id": "D-26EC004-HOS-EVEN-2026-27",
+  "student_id": "26EC004",
+  "fee_head": "HOSTEL",
+  "term": "EVEN-2026-27",
+  "amount": 45000,
+  "due_date": "2026-12-20"
+ },
+ {
+  "demand_id": "D-25CS002-TUI-EVEN-2026-27",
+  "student_id": "25CS002",
+  "fee_head": "TUITION",
+  "term": "EVEN-2026-27",
+  "amount": 85000,
+  "due_date": "2026-12-20"
+ },
+ {
+  "demand_id": "D-25CS002-TUI-ODD-2027-28",
+  "student_id": "25CS002",
+  "fee_head": "TUITION",
+  "term": "ODD-2027-28",
+  "amount": 85000,
+  "due_date": "2027-06-30"
+ },
+ {
+  "demand_id": "D-25EC004-TUI-EVEN-2026-27",
+  "student_id": "25EC004",
+  "fee_head": "TUITION",
+  "term": "EVEN-2026-27",
+  "amount": 75000,
+  "due_date": "2026-12-20"
+ },
+ {
+  "demand_id": "D-25EC004-TUI-ODD-2027-28",
+  "student_id": "25EC004",
+  "fee_head": "TUITION",
+  "term": "ODD-2027-28",
+  "amount": 75000,
+  "due_date": "2027-06-30"
+ },
+ {
+  "demand_id": "D-23CE001-TUI-EVEN-2026-27",
+  "student_id": "23CE001",
+  "fee_head": "TUITION",
+  "term": "EVEN-2026-27",
+  "amount": 60000,
+  "due_date": "2026-12-20"
+ },
+ {
+  "demand_id": "D-23CE001-HOS-EVEN-2026-27",
+  "student_id": "23CE001",
+  "fee_head": "HOSTEL",
+  "term": "EVEN-2026-27",
+  "amount": 45000,
+  "due_date": "2026-12-20"
+ },
+ {
+  "demand_id": "D-24CE003-TUI-EVEN-2026-27",
+  "student_id": "24CE003",
+  "fee_head": "TUITION",
+  "term": "EVEN-2026-27",
+  "amount": 60000,
+  "due_date": "2026-12-20"
+ },
+ {
+  "demand_id": "D-24CE003-TUI-ODD-2027-28",
+  "student_id": "24CE003",
+  "fee_head": "TUITION",
+  "term": "ODD-2027-28",
+  "amount": 60000,
+  "due_date": "2027-06-30"
+ },
+ {
+  "demand_id": "D-24AD002-TUI-EVEN-2026-27",
+  "student_id": "24AD002",
+  "fee_head": "TUITION",
+  "term": "EVEN-2026-27",
+  "amount": 90000,
+  "due_date": "2026-12-20"
+ },
+ {
+  "demand_id": "D-24AD002-TUI-ODD-2027-28",
+  "student_id": "24AD002",
+  "fee_head": "TUITION",
+  "term": "ODD-2027-28",
+  "amount": 90000,
+  "due_date": "2027-06-30"
+ },
+ {
+  "demand_id": "D-24AD002-HOS-EVEN-2026-27",
+  "student_id": "24AD002",
+  "fee_head": "HOSTEL",
+  "term": "EVEN-2026-27",
+  "amount": 45000,
+  "due_date": "2026-12-20"
+ },
+ {
+  "demand_id": "D-26CS003-TUI-EVEN-2026-27",
+  "student_id": "26CS003",
+  "fee_head": "TUITION",
+  "term": "EVEN-2026-27",
+  "amount": 85000,
+  "due_date": "2026-12-20"
+ },
+ {
+  "demand_id": "D-26CS003-TUI-ODD-2027-28",
+  "student_id": "26CS003",
+  "fee_head": "TUITION",
+  "term": "ODD-2027-28",
+  "amount": 85000,
+  "due_date": "2027-06-30"
+ },
+ {
+  "demand_id": "D-23EC001-TUI-EVEN-2026-27",
+  "student_id": "23EC001",
+  "fee_head": "TUITION",
+  "term": "EVEN-2026-27",
+  "amount": 75000,
+  "due_date": "2026-12-20"
+ },
+ {
+  "demand_id": "D-23EC001-HOS-EVEN-2026-27",
+  "student_id": "23EC001",
+  "fee_head": "HOSTEL",
+  "term": "EVEN-2026-27",
+  "amount": 45000,
+  "due_date": "2026-12-20"
+ },
+ {
+  "demand_id": "D-26ME004-TUI-EVEN-2026-27",
+  "student_id": "26ME004",
+  "fee_head": "TUITION",
+  "term": "EVEN-2026-27",
+  "amount": 65000,
+  "due_date": "2026-12-20"
+ },
+ {
+  "demand_id": "D-26ME004-TUI-ODD-2027-28",
+  "student_id": "26ME004",
+  "fee_head": "TUITION",
+  "term": "ODD-2027-28",
+  "amount": 65000,
+  "due_date": "2027-06-30"
+ },
+ {
+  "demand_id": "D-25CS003-TUI-EVEN-2026-27",
+  "student_id": "25CS003",
+  "fee_head": "TUITION",
+  "term": "EVEN-2026-27",
+  "amount": 85000,
+  "due_date": "2026-12-20"
+ },
+ {
+  "demand_id": "D-25CS003-TUI-ODD-2027-28",
+  "student_id": "25CS003",
+  "fee_head": "TUITION",
+  "term": "ODD-2027-28",
+  "amount": 85000,
+  "due_date": "2027-06-30"
+ },
+ {
+  "demand_id": "D-25CE001-TUI-EVEN-2026-27",
+  "student_id": "25CE001",
+  "fee_head": "TUITION",
+  "term": "EVEN-2026-27",
+  "amount": 60000,
+  "due_date": "2026-12-20"
+ },
+ {
+  "demand_id": "D-25CE001-TUI-ODD-2027-28",
+  "student_id": "25CE001",
+  "fee_head": "TUITION",
+  "term": "ODD-2027-28",
+  "amount": 60000,
+  "due_date": "2027-06-30"
+ },
+ {
+  "demand_id": "D-24AD003-TUI-EVEN-2026-27",
+  "student_id": "24AD003",
+  "fee_head": "TUITION",
+  "term": "EVEN-2026-27",
+  "amount": 90000,
+  "due_date": "2026-12-20"
+ },
+ {
+  "demand_id": "D-24AD003-TUI-ODD-2027-28",
+  "student_id": "24AD003",
+  "fee_head": "TUITION",
+  "term": "ODD-2027-28",
+  "amount": 90000,
+  "due_date": "2027-06-30"
+ },
+ {
+  "demand_id": "D-25CE002-TUI-EVEN-2026-27",
+  "student_id": "25CE002",
+  "fee_head": "TUITION",
+  "term": "EVEN-2026-27",
+  "amount": 60000,
+  "due_date": "2026-12-20"
+ },
+ {
+  "demand_id": "D-25CE002-TUI-ODD-2027-28",
+  "student_id": "25CE002",
+  "fee_head": "TUITION",
+  "term": "ODD-2027-28",
+  "amount": 60000,
+  "due_date": "2027-06-30"
+ },
+ {
+  "demand_id": "D-24IT002-TUI-EVEN-2026-27",
+  "student_id": "24IT002",
+  "fee_head": "TUITION",
+  "term": "EVEN-2026-27",
+  "amount": 80000,
+  "due_date": "2026-12-20"
+ },
+ {
+  "demand_id": "D-24IT002-TUI-ODD-2027-28",
+  "student_id": "24IT002",
+  "fee_head": "TUITION",
+  "term": "ODD-2027-28",
+  "amount": 80000,
+  "due_date": "2027-06-30"
+ },
+ {
+  "demand_id": "D-25CE003-TUI-EVEN-2026-27",
+  "student_id": "25CE003",
+  "fee_head": "TUITION",
+  "term": "EVEN-2026-27",
+  "amount": 60000,
+  "due_date": "2026-12-20"
+ },
+ {
+  "demand_id": "D-25CE003-TUI-ODD-2027-28",
+  "student_id": "25CE003",
+  "fee_head": "TUITION",
+  "term": "ODD-2027-28",
+  "amount": 60000,
+  "due_date": "2027-06-30"
+ },
+ {
+  "demand_id": "D-26IT003-TUI-EVEN-2026-27",
+  "student_id": "26IT003",
+  "fee_head": "TUITION",
+  "term": "EVEN-2026-27",
+  "amount": 80000,
+  "due_date": "2026-12-20"
+ },
+ {
+  "demand_id": "D-26IT003-TUI-ODD-2027-28",
+  "student_id": "26IT003",
+  "fee_head": "TUITION",
+  "term": "ODD-2027-28",
+  "amount": 80000,
+  "due_date": "2027-06-30"
+ },
+ {
+  "demand_id": "D-24CE004-TUI-EVEN-2026-27",
+  "student_id": "24CE004",
+  "fee_head": "TUITION",
+  "term": "EVEN-2026-27",
+  "amount": 60000,
+  "due_date": "2026-12-20"
+ },
+ {
+  "demand_id": "D-24CE004-TUI-ODD-2027-28",
+  "student_id": "24CE004",
+  "fee_head": "TUITION",
+  "term": "ODD-2027-28",
+  "amount": 60000,
+  "due_date": "2027-06-30"
+ },
+ {
+  "demand_id": "D-24CE004-HOS-EVEN-2026-27",
+  "student_id": "24CE004",
+  "fee_head": "HOSTEL",
+  "term": "EVEN-2026-27",
+  "amount": 45000,
+  "due_date": "2026-12-20"
+ },
+ {
+  "demand_id": "D-23AD001-TUI-EVEN-2026-27",
+  "student_id": "23AD001",
+  "fee_head": "TUITION",
+  "term": "EVEN-2026-27",
+  "amount": 90000,
+  "due_date": "2026-12-20"
+ },
+ {
+  "demand_id": "D-23AD001-HOS-EVEN-2026-27",
+  "student_id": "23AD001",
+  "fee_head": "HOSTEL",
+  "term": "EVEN-2026-27",
+  "amount": 45000,
+  "due_date": "2026-12-20"
+ },
+ {
+  "demand_id": "D-23EC002-TUI-EVEN-2026-27",
+  "student_id": "23EC002",
+  "fee_head": "TUITION",
+  "term": "EVEN-2026-27",
+  "amount": 75000,
+  "due_date": "2026-12-20"
+ },
+ {
+  "demand_id": "D-23CE002-TUI-EVEN-2026-27",
+  "student_id": "23CE002",
+  "fee_head": "TUITION",
+  "term": "EVEN-2026-27",
+  "amount": 60000,
+  "due_date": "2026-12-20"
+ },
+ {
+  "demand_id": "D-24AD004-TUI-EVEN-2026-27",
+  "student_id": "24AD004",
+  "fee_head": "TUITION",
+  "term": "EVEN-2026-27",
+  "amount": 90000,
+  "due_date": "2026-12-20"
+ },
+ {
+  "demand_id": "D-24AD004-TUI-ODD-2027-28",
+  "student_id": "24AD004",
+  "fee_head": "TUITION",
+  "term": "ODD-2027-28",
+  "amount": 90000,
+  "due_date": "2027-06-30"
+ },
+ {
+  "demand_id": "D-24AD004-HOS-EVEN-2026-27",
+  "student_id": "24AD004",
+  "fee_head": "HOSTEL",
+  "term": "EVEN-2026-27",
+  "amount": 45000,
+  "due_date": "2026-12-20"
+ },
+ {
+  "demand_id": "D-24CE005-TUI-EVEN-2026-27",
+  "student_id": "24CE005",
+  "fee_head": "TUITION",
+  "term": "EVEN-2026-27",
+  "amount": 60000,
+  "due_date": "2026-12-20"
+ },
+ {
+  "demand_id": "D-24CE005-TUI-ODD-2027-28",
+  "student_id": "24CE005",
+  "fee_head": "TUITION",
+  "term": "ODD-2027-28",
+  "amount": 60000,
+  "due_date": "2027-06-30"
+ },
+ {
+  "demand_id": "D-24CE005-HOS-EVEN-2026-27",
+  "student_id": "24CE005",
+  "fee_head": "HOSTEL",
+  "term": "EVEN-2026-27",
+  "amount": 45000,
+  "due_date": "2026-12-20"
+ },
+ {
+  "demand_id": "D-23AD002-TUI-EVEN-2026-27",
+  "student_id": "23AD002",
+  "fee_head": "TUITION",
+  "term": "EVEN-2026-27",
+  "amount": 90000,
+  "due_date": "2026-12-20"
+ },
+ {
+  "demand_id": "D-26EC005-TUI-EVEN-2026-27",
+  "student_id": "26EC005",
+  "fee_head": "TUITION",
+  "term": "EVEN-2026-27",
+  "amount": 75000,
+  "due_date": "2026-12-20"
+ },
+ {
+  "demand_id": "D-26EC005-TUI-ODD-2027-28",
+  "student_id": "26EC005",
+  "fee_head": "TUITION",
+  "term": "ODD-2027-28",
+  "amount": 75000,
+  "due_date": "2027-06-30"
+ },
+ {
+  "demand_id": "D-25AD003-TUI-EVEN-2026-27",
+  "student_id": "25AD003",
+  "fee_head": "TUITION",
+  "term": "EVEN-2026-27",
+  "amount": 90000,
+  "due_date": "2026-12-20"
+ },
+ {
+  "demand_id": "D-25AD003-TUI-ODD-2027-28",
+  "student_id": "25AD003",
+  "fee_head": "TUITION",
+  "term": "ODD-2027-28",
+  "amount": 90000,
+  "due_date": "2027-06-30"
+ },
+ {
+  "demand_id": "D-23EC003-TUI-EVEN-2026-27",
+  "student_id": "23EC003",
+  "fee_head": "TUITION",
+  "term": "EVEN-2026-27",
+  "amount": 75000,
+  "due_date": "2026-12-20"
+ },
+ {
+  "demand_id": "D-23CE003-TUI-EVEN-2026-27",
+  "student_id": "23CE003",
+  "fee_head": "TUITION",
+  "term": "EVEN-2026-27",
+  "amount": 60000,
+  "due_date": "2026-12-20"
+ },
+ {
+  "demand_id": "D-25ME001-TUI-EVEN-2026-27",
+  "student_id": "25ME001",
+  "fee_head": "TUITION",
+  "term": "EVEN-2026-27",
+  "amount": 65000,
+  "due_date": "2026-12-20"
+ },
+ {
+  "demand_id": "D-25ME001-TUI-ODD-2027-28",
+  "student_id": "25ME001",
+  "fee_head": "TUITION",
+  "term": "ODD-2027-28",
+  "amount": 65000,
+  "due_date": "2027-06-30"
+ },
+ {
+  "demand_id": "D-23AD003-TUI-EVEN-2026-27",
+  "student_id": "23AD003",
+  "fee_head": "TUITION",
+  "term": "EVEN-2026-27",
+  "amount": 90000,
+  "due_date": "2026-12-20"
+ },
+ {
+  "demand_id": "D-26IT014-TUI-EVEN-2026-27",
+  "student_id": "26IT014",
+  "fee_head": "TUITION",
+  "term": "EVEN-2026-27",
+  "amount": 80000,
+  "due_date": "2026-12-20"
+ },
+ {
+  "demand_id": "D-26IT014-TUI-ODD-2027-28",
+  "student_id": "26IT014",
+  "fee_head": "TUITION",
+  "term": "ODD-2027-28",
+  "amount": 80000,
+  "due_date": "2027-06-30"
+ },
+ {
+  "demand_id": "D-23AD003-HOS-EVEN-2026-27",
+  "student_id": "23AD003",
+  "fee_head": "HOSTEL",
+  "term": "EVEN-2026-27",
+  "amount": 45000,
+  "due_date": "2026-12-20"
+ },
+ {
+  "demand_id": "D-25CE004-TUI-EVEN-2026-27",
+  "student_id": "25CE004",
+  "fee_head": "TUITION",
+  "term": "EVEN-2026-27",
+  "amount": 60000,
+  "due_date": "2026-12-20"
+ },
+ {
+  "demand_id": "D-25CE004-TUI-ODD-2027-28",
+  "student_id": "25CE004",
+  "fee_head": "TUITION",
+  "term": "ODD-2027-28",
+  "amount": 60000,
+  "due_date": "2027-06-30"
+ },
+ {
+  "demand_id": "D-26IT004-TUI-EVEN-2026-27",
+  "student_id": "26IT004",
+  "fee_head": "TUITION",
+  "term": "EVEN-2026-27",
+  "amount": 80000,
+  "due_date": "2026-12-20"
+ },
+ {
+  "demand_id": "D-26IT004-TUI-ODD-2027-28",
+  "student_id": "26IT004",
+  "fee_head": "TUITION",
+  "term": "ODD-2027-28",
+  "amount": 80000,
+  "due_date": "2027-06-30"
+ },
+ {
+  "demand_id": "D-26CS004-TUI-EVEN-2026-27",
+  "student_id": "26CS004",
+  "fee_head": "TUITION",
+  "term": "EVEN-2026-27",
+  "amount": 85000,
+  "due_date": "2026-12-20"
+ },
+ {
+  "demand_id": "D-26CS004-TUI-ODD-2027-28",
+  "student_id": "26CS004",
+  "fee_head": "TUITION",
+  "term": "ODD-2027-28",
+  "amount": 85000,
+  "due_date": "2027-06-30"
+ },
+ {
+  "demand_id": "D-26CS004-HOS-EVEN-2026-27",
+  "student_id": "26CS004",
+  "fee_head": "HOSTEL",
+  "term": "EVEN-2026-27",
+  "amount": 45000,
+  "due_date": "2026-12-20"
+ },
+ {
+  "demand_id": "D-25CS004-TUI-EVEN-2026-27",
+  "student_id": "25CS004",
+  "fee_head": "TUITION",
+  "term": "EVEN-2026-27",
+  "amount": 85000,
+  "due_date": "2026-12-20"
+ },
+ {
+  "demand_id": "D-25CS004-TUI-ODD-2027-28",
+  "student_id": "25CS004",
+  "fee_head": "TUITION",
+  "term": "ODD-2027-28",
+  "amount": 85000,
+  "due_date": "2027-06-30"
+ },
+ {
+  "demand_id": "D-23EC004-TUI-EVEN-2026-27",
+  "student_id": "23EC004",
+  "fee_head": "TUITION",
+  "term": "EVEN-2026-27",
+  "amount": 75000,
+  "due_date": "2026-12-20"
+ },
+ {
+  "demand_id": "D-26IT005-TUI-EVEN-2026-27",
+  "student_id": "26IT005",
+  "fee_head": "TUITION",
+  "term": "EVEN-2026-27",
+  "amount": 80000,
+  "due_date": "2026-12-20"
+ },
+ {
+  "demand_id": "D-26IT005-TUI-ODD-2027-28",
+  "student_id": "26IT005",
+  "fee_head": "TUITION",
+  "term": "ODD-2027-28",
+  "amount": 80000,
+  "due_date": "2027-06-30"
+ },
+ {
+  "demand_id": "D-23IT003-TUI-EVEN-2026-27",
+  "student_id": "23IT003",
+  "fee_head": "TUITION",
+  "term": "EVEN-2026-27",
+  "amount": 80000,
+  "due_date": "2026-12-20"
+ },
+ {
+  "demand_id": "D-23AD004-TUI-EVEN-2026-27",
+  "student_id": "23AD004",
+  "fee_head": "TUITION",
+  "term": "EVEN-2026-27",
+  "amount": 90000,
+  "due_date": "2026-12-20"
+ },
+ {
+  "demand_id": "D-24CS001-TUI-EVEN-2026-27",
+  "student_id": "24CS001",
+  "fee_head": "TUITION",
+  "term": "EVEN-2026-27",
+  "amount": 85000,
+  "due_date": "2026-12-20"
+ },
+ {
+  "demand_id": "D-24CS001-TUI-ODD-2027-28",
+  "student_id": "24CS001",
+  "fee_head": "TUITION",
+  "term": "ODD-2027-28",
+  "amount": 85000,
+  "due_date": "2027-06-30"
+ },
+ {
+  "demand_id": "D-24CS001-HOS-EVEN-2026-27",
+  "student_id": "24CS001",
+  "fee_head": "HOSTEL",
+  "term": "EVEN-2026-27",
+  "amount": 45000,
+  "due_date": "2026-12-20"
+ },
+ {
+  "demand_id": "D-25AD004-TUI-EVEN-2026-27",
+  "student_id": "25AD004",
+  "fee_head": "TUITION",
+  "term": "EVEN-2026-27",
+  "amount": 90000,
+  "due_date": "2026-12-20"
+ },
+ {
+  "demand_id": "D-25AD004-TUI-ODD-2027-28",
+  "student_id": "25AD004",
+  "fee_head": "TUITION",
+  "term": "ODD-2027-28",
+  "amount": 90000,
+  "due_date": "2027-06-30"
+ },
+ {
+  "demand_id": "D-25AD004-HOS-EVEN-2026-27",
+  "student_id": "25AD004",
+  "fee_head": "HOSTEL",
+  "term": "EVEN-2026-27",
+  "amount": 45000,
+  "due_date": "2026-12-20"
+ },
+ {
+  "demand_id": "D-24EC001-TUI-EVEN-2026-27",
+  "student_id": "24EC001",
+  "fee_head": "TUITION",
+  "term": "EVEN-2026-27",
+  "amount": 75000,
+  "due_date": "2026-12-20"
+ },
+ {
+  "demand_id": "D-24EC001-TUI-ODD-2027-28",
+  "student_id": "24EC001",
+  "fee_head": "TUITION",
+  "term": "ODD-2027-28",
+  "amount": 75000,
+  "due_date": "2027-06-30"
+ },
+ {
+  "demand_id": "D-26CE005-TUI-EVEN-2026-27",
+  "student_id": "26CE005",
+  "fee_head": "TUITION",
+  "term": "EVEN-2026-27",
+  "amount": 60000,
+  "due_date": "2026-12-20"
+ },
+ {
+  "demand_id": "D-26CE005-TUI-ODD-2027-28",
+  "student_id": "26CE005",
+  "fee_head": "TUITION",
+  "term": "ODD-2027-28",
+  "amount": 60000,
+  "due_date": "2027-06-30"
+ },
+ {
+  "demand_id": "D-26CE005-HOS-EVEN-2026-27",
+  "student_id": "26CE005",
+  "fee_head": "HOSTEL",
+  "term": "EVEN-2026-27",
+  "amount": 45000,
+  "due_date": "2026-12-20"
+ },
+ {
+  "demand_id": "D-24EC002-TUI-EVEN-2026-27",
+  "student_id": "24EC002",
+  "fee_head": "TUITION",
+  "term": "EVEN-2026-27",
+  "amount": 75000,
+  "due_date": "2026-12-20"
+ },
+ {
+  "demand_id": "D-24EC002-TUI-ODD-2027-28",
+  "student_id": "24EC002",
+  "fee_head": "TUITION",
+  "term": "ODD-2027-28",
+  "amount": 75000,
+  "due_date": "2027-06-30"
+ },
+ {
+  "demand_id": "D-26IT006-TUI-EVEN-2026-27",
+  "student_id": "26IT006",
+  "fee_head": "TUITION",
+  "term": "EVEN-2026-27",
+  "amount": 80000,
+  "due_date": "2026-12-20"
+ },
+ {
+  "demand_id": "D-26IT006-TUI-ODD-2027-28",
+  "student_id": "26IT006",
+  "fee_head": "TUITION",
+  "term": "ODD-2027-28",
+  "amount": 80000,
+  "due_date": "2027-06-30"
+ },
+ {
+  "demand_id": "D-26IT006-HOS-EVEN-2026-27",
+  "student_id": "26IT006",
+  "fee_head": "HOSTEL",
+  "term": "EVEN-2026-27",
+  "amount": 45000,
+  "due_date": "2026-12-20"
+ },
+ {
+  "demand_id": "D-24EC003-TUI-EVEN-2026-27",
+  "student_id": "24EC003",
+  "fee_head": "TUITION",
+  "term": "EVEN-2026-27",
+  "amount": 75000,
+  "due_date": "2026-12-20"
+ },
+ {
+  "demand_id": "D-24EC003-TUI-ODD-2027-28",
+  "student_id": "24EC003",
+  "fee_head": "TUITION",
+  "term": "ODD-2027-28",
+  "amount": 75000,
+  "due_date": "2027-06-30"
+ },
+ {
+  "demand_id": "D-24IT003-TUI-EVEN-2026-27",
+  "student_id": "24IT003",
+  "fee_head": "TUITION",
+  "term": "EVEN-2026-27",
+  "amount": 80000,
+  "due_date": "2026-12-20"
+ },
+ {
+  "demand_id": "D-24IT003-TUI-ODD-2027-28",
+  "student_id": "24IT003",
+  "fee_head": "TUITION",
+  "term": "ODD-2027-28",
+  "amount": 80000,
+  "due_date": "2027-06-30"
+ },
+ {
+  "demand_id": "D-24IT003-HOS-EVEN-2026-27",
+  "student_id": "24IT003",
+  "fee_head": "HOSTEL",
+  "term": "EVEN-2026-27",
+  "amount": 45000,
+  "due_date": "2026-12-20"
+ },
+ {
+  "demand_id": "D-24ME001-TUI-EVEN-2026-27",
+  "student_id": "24ME001",
+  "fee_head": "TUITION",
+  "term": "EVEN-2026-27",
+  "amount": 65000,
+  "due_date": "2026-12-20"
+ },
+ {
+  "demand_id": "D-24ME001-TUI-ODD-2027-28",
+  "student_id": "24ME001",
+  "fee_head": "TUITION",
+  "term": "ODD-2027-28",
+  "amount": 65000,
+  "due_date": "2027-06-30"
+ },
+ {
+  "demand_id": "D-24ME002-TUI-EVEN-2026-27",
+  "student_id": "24ME002",
+  "fee_head": "TUITION",
+  "term": "EVEN-2026-27",
+  "amount": 65000,
+  "due_date": "2026-12-20"
+ },
+ {
+  "demand_id": "D-24ME002-TUI-ODD-2027-28",
+  "student_id": "24ME002",
+  "fee_head": "TUITION",
+  "term": "ODD-2027-28",
+  "amount": 65000,
+  "due_date": "2027-06-30"
+ },
+ {
+  "demand_id": "D-25EC005-TUI-EVEN-2026-27",
+  "student_id": "25EC005",
+  "fee_head": "TUITION",
+  "term": "EVEN-2026-27",
+  "amount": 75000,
+  "due_date": "2026-12-20"
+ },
+ {
+  "demand_id": "D-25EC005-TUI-ODD-2027-28",
+  "student_id": "25EC005",
+  "fee_head": "TUITION",
+  "term": "ODD-2027-28",
+  "amount": 75000,
+  "due_date": "2027-06-30"
+ },
+ {
+  "demand_id": "D-24IT004-TUI-EVEN-2026-27",
+  "student_id": "24IT004",
+  "fee_head": "TUITION",
+  "term": "EVEN-2026-27",
+  "amount": 80000,
+  "due_date": "2026-12-20"
+ },
+ {
+  "demand_id": "D-24IT004-TUI-ODD-2027-28",
+  "student_id": "24IT004",
+  "fee_head": "TUITION",
+  "term": "ODD-2027-28",
+  "amount": 80000,
+  "due_date": "2027-06-30"
+ },
+ {
+  "demand_id": "D-23CS009-TUI-EVEN-2026-27",
+  "student_id": "23CS009",
+  "fee_head": "TUITION",
+  "term": "EVEN-2026-27",
+  "amount": 85000,
+  "due_date": "2026-12-20"
+ },
+ {
+  "demand_id": "D-26EC006-TUI-EVEN-2026-27",
+  "student_id": "26EC006",
+  "fee_head": "TUITION",
+  "term": "EVEN-2026-27",
+  "amount": 75000,
+  "due_date": "2026-12-20"
+ },
+ {
+  "demand_id": "D-26EC006-TUI-ODD-2027-28",
+  "student_id": "26EC006",
+  "fee_head": "TUITION",
+  "term": "ODD-2027-28",
+  "amount": 75000,
+  "due_date": "2027-06-30"
+ },
+ {
+  "demand_id": "D-24CE006-TUI-EVEN-2026-27",
+  "student_id": "24CE006",
+  "fee_head": "TUITION",
+  "term": "EVEN-2026-27",
+  "amount": 60000,
+  "due_date": "2026-12-20"
+ },
+ {
+  "demand_id": "D-24CE006-TUI-ODD-2027-28",
+  "student_id": "24CE006",
+  "fee_head": "TUITION",
+  "term": "ODD-2027-28",
+  "amount": 60000,
+  "due_date": "2027-06-30"
+ },
+ {
+  "demand_id": "D-23EC005-TUI-EVEN-2026-27",
+  "student_id": "23EC005",
+  "fee_head": "TUITION",
+  "term": "EVEN-2026-27",
+  "amount": 75000,
+  "due_date": "2026-12-20"
+ },
+ {
+  "demand_id": "D-26ME005-TUI-EVEN-2026-27",
+  "student_id": "26ME005",
+  "fee_head": "TUITION",
+  "term": "EVEN-2026-27",
+  "amount": 65000,
+  "due_date": "2026-12-20"
+ },
+ {
+  "demand_id": "D-26ME005-TUI-ODD-2027-28",
+  "student_id": "26ME005",
+  "fee_head": "TUITION",
+  "term": "ODD-2027-28",
+  "amount": 65000,
+  "due_date": "2027-06-30"
+ },
+ {
+  "demand_id": "D-23CE004-TUI-EVEN-2026-27",
+  "student_id": "23CE004",
+  "fee_head": "TUITION",
+  "term": "EVEN-2026-27",
+  "amount": 60000,
+  "due_date": "2026-12-20"
+ },
+ {
+  "demand_id": "D-25CS005-TUI-EVEN-2026-27",
+  "student_id": "25CS005",
+  "fee_head": "TUITION",
+  "term": "EVEN-2026-27",
+  "amount": 85000,
+  "due_date": "2026-12-20"
+ },
+ {
+  "demand_id": "D-25CS005-TUI-ODD-2027-28",
+  "student_id": "25CS005",
+  "fee_head": "TUITION",
+  "term": "ODD-2027-28",
+  "amount": 85000,
+  "due_date": "2027-06-30"
+ },
+ {
+  "demand_id": "D-24CE007-TUI-EVEN-2026-27",
+  "student_id": "24CE007",
+  "fee_head": "TUITION",
+  "term": "EVEN-2026-27",
+  "amount": 60000,
+  "due_date": "2026-12-20"
+ },
+ {
+  "demand_id": "D-24CE007-TUI-ODD-2027-28",
+  "student_id": "24CE007",
+  "fee_head": "TUITION",
+  "term": "ODD-2027-28",
+  "amount": 60000,
+  "due_date": "2027-06-30"
+ },
+ {
+  "demand_id": "D-23EC006-TUI-EVEN-2026-27",
+  "student_id": "23EC006",
+  "fee_head": "TUITION",
+  "term": "EVEN-2026-27",
+  "amount": 75000,
+  "due_date": "2026-12-20"
+ },
+ {
+  "demand_id": "D-25CE005-TUI-EVEN-2026-27",
+  "student_id": "25CE005",
+  "fee_head": "TUITION",
+  "term": "EVEN-2026-27",
+  "amount": 60000,
+  "due_date": "2026-12-20"
+ },
+ {
+  "demand_id": "D-25CE005-TUI-ODD-2027-28",
+  "student_id": "25CE005",
+  "fee_head": "TUITION",
+  "term": "ODD-2027-28",
+  "amount": 60000,
+  "due_date": "2027-06-30"
+ },
+ {
+  "demand_id": "D-25AD005-TUI-EVEN-2026-27",
+  "student_id": "25AD005",
+  "fee_head": "TUITION",
+  "term": "EVEN-2026-27",
+  "amount": 90000,
+  "due_date": "2026-12-20"
+ },
+ {
+  "demand_id": "D-25AD005-TUI-ODD-2027-28",
+  "student_id": "25AD005",
+  "fee_head": "TUITION",
+  "term": "ODD-2027-28",
+  "amount": 90000,
+  "due_date": "2027-06-30"
+ },
+ {
+  "demand_id": "D-25AD005-HOS-EVEN-2026-27",
+  "student_id": "25AD005",
+  "fee_head": "HOSTEL",
+  "term": "EVEN-2026-27",
+  "amount": 45000,
+  "due_date": "2026-12-20"
+ },
+ {
+  "demand_id": "D-24IT005-TUI-EVEN-2026-27",
+  "student_id": "24IT005",
+  "fee_head": "TUITION",
+  "term": "EVEN-2026-27",
+  "amount": 80000,
+  "due_date": "2026-12-20"
+ },
+ {
+  "demand_id": "D-24IT005-TUI-ODD-2027-28",
+  "student_id": "24IT005",
+  "fee_head": "TUITION",
+  "term": "ODD-2027-28",
+  "amount": 80000,
+  "due_date": "2027-06-30"
+ },
+ {
+  "demand_id": "D-23CS002-TUI-EVEN-2026-27",
+  "student_id": "23CS002",
+  "fee_head": "TUITION",
+  "term": "EVEN-2026-27",
+  "amount": 85000,
+  "due_date": "2026-12-20"
+ },
+ {
+  "demand_id": "D-23EC007-TUI-EVEN-2026-27",
+  "student_id": "23EC007",
+  "fee_head": "TUITION",
+  "term": "EVEN-2026-27",
+  "amount": 75000,
+  "due_date": "2026-12-20"
+ },
+ {
+  "demand_id": "D-24ME003-TUI-EVEN-2026-27",
+  "student_id": "24ME003",
+  "fee_head": "TUITION",
+  "term": "EVEN-2026-27",
+  "amount": 65000,
+  "due_date": "2026-12-20"
+ },
+ {
+  "demand_id": "D-24ME003-TUI-ODD-2027-28",
+  "student_id": "24ME003",
+  "fee_head": "TUITION",
+  "term": "ODD-2027-28",
+  "amount": 65000,
+  "due_date": "2027-06-30"
+ },
+ {
+  "demand_id": "D-23ME002-TUI-EVEN-2026-27",
+  "student_id": "23ME002",
+  "fee_head": "TUITION",
+  "term": "EVEN-2026-27",
+  "amount": 65000,
+  "due_date": "2026-12-20"
+ },
+ {
+  "demand_id": "D-26AD003-TUI-EVEN-2026-27",
+  "student_id": "26AD003",
+  "fee_head": "TUITION",
+  "term": "EVEN-2026-27",
+  "amount": 90000,
+  "due_date": "2026-12-20"
+ },
+ {
+  "demand_id": "D-26AD003-TUI-ODD-2027-28",
+  "student_id": "26AD003",
+  "fee_head": "TUITION",
+  "term": "ODD-2027-28",
+  "amount": 90000,
+  "due_date": "2027-06-30"
+ },
+ {
+  "demand_id": "D-26CS005-TUI-EVEN-2026-27",
+  "student_id": "26CS005",
+  "fee_head": "TUITION",
+  "term": "EVEN-2026-27",
+  "amount": 85000,
+  "due_date": "2026-12-20"
+ },
+ {
+  "demand_id": "D-26CS005-TUI-ODD-2027-28",
+  "student_id": "26CS005",
+  "fee_head": "TUITION",
+  "term": "ODD-2027-28",
+  "amount": 85000,
+  "due_date": "2027-06-30"
+ },
+ {
+  "demand_id": "D-24AD005-TUI-EVEN-2026-27",
+  "student_id": "24AD005",
+  "fee_head": "TUITION",
+  "term": "EVEN-2026-27",
+  "amount": 90000,
+  "due_date": "2026-12-20"
+ },
+ {
+  "demand_id": "D-24AD005-TUI-ODD-2027-28",
+  "student_id": "24AD005",
+  "fee_head": "TUITION",
+  "term": "ODD-2027-28",
+  "amount": 90000,
+  "due_date": "2027-06-30"
+ },
+ {
+  "demand_id": "D-25AD006-TUI-EVEN-2026-27",
+  "student_id": "25AD006",
+  "fee_head": "TUITION",
+  "term": "EVEN-2026-27",
+  "amount": 90000,
+  "due_date": "2026-12-20"
+ },
+ {
+  "demand_id": "D-25AD006-TUI-ODD-2027-28",
+  "student_id": "25AD006",
+  "fee_head": "TUITION",
+  "term": "ODD-2027-28",
+  "amount": 90000,
+  "due_date": "2027-06-30"
+ },
+ {
+  "demand_id": "D-24CS002-TUI-EVEN-2026-27",
+  "student_id": "24CS002",
+  "fee_head": "TUITION",
+  "term": "EVEN-2026-27",
+  "amount": 85000,
+  "due_date": "2026-12-20"
+ },
+ {
+  "demand_id": "D-24CS002-TUI-ODD-2027-28",
+  "student_id": "24CS002",
+  "fee_head": "TUITION",
+  "term": "ODD-2027-28",
+  "amount": 85000,
+  "due_date": "2027-06-30"
+ },
+ {
+  "demand_id": "D-24CS002-HOS-EVEN-2026-27",
+  "student_id": "24CS002",
+  "fee_head": "HOSTEL",
+  "term": "EVEN-2026-27",
+  "amount": 45000,
+  "due_date": "2026-12-20"
+ },
+ {
+  "demand_id": "D-25AD007-TUI-EVEN-2026-27",
+  "student_id": "25AD007",
+  "fee_head": "TUITION",
+  "term": "EVEN-2026-27",
+  "amount": 90000,
+  "due_date": "2026-12-20"
+ },
+ {
+  "demand_id": "D-25AD007-TUI-ODD-2027-28",
+  "student_id": "25AD007",
+  "fee_head": "TUITION",
+  "term": "ODD-2027-28",
+  "amount": 90000,
+  "due_date": "2027-06-30"
+ },
+ {
+  "demand_id": "D-25EC006-TUI-EVEN-2026-27",
+  "student_id": "25EC006",
+  "fee_head": "TUITION",
+  "term": "EVEN-2026-27",
+  "amount": 75000,
+  "due_date": "2026-12-20"
+ },
+ {
+  "demand_id": "D-25EC006-TUI-ODD-2027-28",
+  "student_id": "25EC006",
+  "fee_head": "TUITION",
+  "term": "ODD-2027-28",
+  "amount": 75000,
+  "due_date": "2027-06-30"
+ },
+ {
+  "demand_id": "D-23EC008-TUI-EVEN-2026-27",
+  "student_id": "23EC008",
+  "fee_head": "TUITION",
+  "term": "EVEN-2026-27",
+  "amount": 75000,
+  "due_date": "2026-12-20"
+ },
+ {
+  "demand_id": "D-24CS003-TUI-EVEN-2026-27",
+  "student_id": "24CS003",
+  "fee_head": "TUITION",
+  "term": "EVEN-2026-27",
+  "amount": 85000,
+  "due_date": "2026-12-20"
+ },
+ {
+  "demand_id": "D-24CS003-TUI-ODD-2027-28",
+  "student_id": "24CS003",
+  "fee_head": "TUITION",
+  "term": "ODD-2027-28",
+  "amount": 85000,
+  "due_date": "2027-06-30"
+ },
+ {
+  "demand_id": "D-26CS006-TUI-EVEN-2026-27",
+  "student_id": "26CS006",
+  "fee_head": "TUITION",
+  "term": "EVEN-2026-27",
+  "amount": 85000,
+  "due_date": "2026-12-20"
+ },
+ {
+  "demand_id": "D-26CS006-TUI-ODD-2027-28",
+  "student_id": "26CS006",
+  "fee_head": "TUITION",
+  "term": "ODD-2027-28",
+  "amount": 85000,
+  "due_date": "2027-06-30"
+ },
+ {
+  "demand_id": "D-25EC007-TUI-EVEN-2026-27",
+  "student_id": "25EC007",
+  "fee_head": "TUITION",
+  "term": "EVEN-2026-27",
+  "amount": 75000,
+  "due_date": "2026-12-20"
+ },
+ {
+  "demand_id": "D-25EC007-TUI-ODD-2027-28",
+  "student_id": "25EC007",
+  "fee_head": "TUITION",
+  "term": "ODD-2027-28",
+  "amount": 75000,
+  "due_date": "2027-06-30"
+ },
+ {
+  "demand_id": "D-26CE006-TUI-EVEN-2026-27",
+  "student_id": "26CE006",
+  "fee_head": "TUITION",
+  "term": "EVEN-2026-27",
+  "amount": 60000,
+  "due_date": "2026-12-20"
+ },
+ {
+  "demand_id": "D-26CE006-TUI-ODD-2027-28",
+  "student_id": "26CE006",
+  "fee_head": "TUITION",
+  "term": "ODD-2027-28",
+  "amount": 60000,
+  "due_date": "2027-06-30"
+ },
+ {
+  "demand_id": "D-26ME006-TUI-EVEN-2026-27",
+  "student_id": "26ME006",
+  "fee_head": "TUITION",
+  "term": "EVEN-2026-27",
+  "amount": 65000,
+  "due_date": "2026-12-20"
+ },
+ {
+  "demand_id": "D-26ME006-TUI-ODD-2027-28",
+  "student_id": "26ME006",
+  "fee_head": "TUITION",
+  "term": "ODD-2027-28",
+  "amount": 65000,
+  "due_date": "2027-06-30"
+ },
+ {
+  "demand_id": "D-24ME004-TUI-EVEN-2026-27",
+  "student_id": "24ME004",
+  "fee_head": "TUITION",
+  "term": "EVEN-2026-27",
+  "amount": 65000,
+  "due_date": "2026-12-20"
+ },
+ {
+  "demand_id": "D-24ME004-TUI-ODD-2027-28",
+  "student_id": "24ME004",
+  "fee_head": "TUITION",
+  "term": "ODD-2027-28",
+  "amount": 65000,
+  "due_date": "2027-06-30"
+ },
+ {
+  "demand_id": "D-26ME007-TUI-EVEN-2026-27",
+  "student_id": "26ME007",
+  "fee_head": "TUITION",
+  "term": "EVEN-2026-27",
+  "amount": 65000,
+  "due_date": "2026-12-20"
+ },
+ {
+  "demand_id": "D-26ME007-TUI-ODD-2027-28",
+  "student_id": "26ME007",
+  "fee_head": "TUITION",
+  "term": "ODD-2027-28",
+  "amount": 65000,
+  "due_date": "2027-06-30"
+ },
+ {
+  "demand_id": "D-26IT007-TUI-EVEN-2026-27",
+  "student_id": "26IT007",
+  "fee_head": "TUITION",
+  "term": "EVEN-2026-27",
+  "amount": 80000,
+  "due_date": "2026-12-20"
+ },
+ {
+  "demand_id": "D-26IT007-TUI-ODD-2027-28",
+  "student_id": "26IT007",
+  "fee_head": "TUITION",
+  "term": "ODD-2027-28",
+  "amount": 80000,
+  "due_date": "2027-06-30"
+ },
+ {
+  "demand_id": "D-25AD008-TUI-EVEN-2026-27",
+  "student_id": "25AD008",
+  "fee_head": "TUITION",
+  "term": "EVEN-2026-27",
+  "amount": 90000,
+  "due_date": "2026-12-20"
+ },
+ {
+  "demand_id": "D-25AD008-TUI-ODD-2027-28",
+  "student_id": "25AD008",
+  "fee_head": "TUITION",
+  "term": "ODD-2027-28",
+  "amount": 90000,
+  "due_date": "2027-06-30"
+ },
+ {
+  "demand_id": "D-24AD006-TUI-EVEN-2026-27",
+  "student_id": "24AD006",
+  "fee_head": "TUITION",
+  "term": "EVEN-2026-27",
+  "amount": 90000,
+  "due_date": "2026-12-20"
+ },
+ {
+  "demand_id": "D-24AD006-TUI-ODD-2027-28",
+  "student_id": "24AD006",
+  "fee_head": "TUITION",
+  "term": "ODD-2027-28",
+  "amount": 90000,
+  "due_date": "2027-06-30"
+ },
+ {
+  "demand_id": "D-25ME002-TUI-EVEN-2026-27",
+  "student_id": "25ME002",
+  "fee_head": "TUITION",
+  "term": "EVEN-2026-27",
+  "amount": 65000,
+  "due_date": "2026-12-20"
+ },
+ {
+  "demand_id": "D-25ME002-TUI-ODD-2027-28",
+  "student_id": "25ME002",
+  "fee_head": "TUITION",
+  "term": "ODD-2027-28",
+  "amount": 65000,
+  "due_date": "2027-06-30"
+ },
+ {
+  "demand_id": "D-25ME002-HOS-EVEN-2026-27",
+  "student_id": "25ME002",
+  "fee_head": "HOSTEL",
+  "term": "EVEN-2026-27",
+  "amount": 45000,
+  "due_date": "2026-12-20"
+ },
+ {
+  "demand_id": "D-24IT006-TUI-EVEN-2026-27",
+  "student_id": "24IT006",
+  "fee_head": "TUITION",
+  "term": "EVEN-2026-27",
+  "amount": 80000,
+  "due_date": "2026-12-20"
+ },
+ {
+  "demand_id": "D-24IT006-TUI-ODD-2027-28",
+  "student_id": "24IT006",
+  "fee_head": "TUITION",
+  "term": "ODD-2027-28",
+  "amount": 80000,
+  "due_date": "2027-06-30"
+ },
+ {
+  "demand_id": "D-24CS004-TUI-EVEN-2026-27",
+  "student_id": "24CS004",
+  "fee_head": "TUITION",
+  "term": "EVEN-2026-27",
+  "amount": 85000,
+  "due_date": "2026-12-20"
+ },
+ {
+  "demand_id": "D-24CS004-TUI-ODD-2027-28",
+  "student_id": "24CS004",
+  "fee_head": "TUITION",
+  "term": "ODD-2027-28",
+  "amount": 85000,
+  "due_date": "2027-06-30"
+ },
+ {
+  "demand_id": "D-25CE006-TUI-EVEN-2026-27",
+  "student_id": "25CE006",
+  "fee_head": "TUITION",
+  "term": "EVEN-2026-27",
+  "amount": 60000,
+  "due_date": "2026-12-20"
+ },
+ {
+  "demand_id": "D-25CE006-TUI-ODD-2027-28",
+  "student_id": "25CE006",
+  "fee_head": "TUITION",
+  "term": "ODD-2027-28",
+  "amount": 60000,
+  "due_date": "2027-06-30"
+ },
+ {
+  "demand_id": "D-26EC007-TUI-EVEN-2026-27",
+  "student_id": "26EC007",
+  "fee_head": "TUITION",
+  "term": "EVEN-2026-27",
+  "amount": 75000,
+  "due_date": "2026-12-20"
+ },
+ {
+  "demand_id": "D-26EC007-TUI-ODD-2027-28",
+  "student_id": "26EC007",
+  "fee_head": "TUITION",
+  "term": "ODD-2027-28",
+  "amount": 75000,
+  "due_date": "2027-06-30"
+ },
+ {
+  "demand_id": "D-26EC007-HOS-EVEN-2026-27",
+  "student_id": "26EC007",
+  "fee_head": "HOSTEL",
+  "term": "EVEN-2026-27",
+  "amount": 45000,
+  "due_date": "2026-12-20"
+ },
+ {
+  "demand_id": "D-24IT007-TUI-EVEN-2026-27",
+  "student_id": "24IT007",
+  "fee_head": "TUITION",
+  "term": "EVEN-2026-27",
+  "amount": 80000,
+  "due_date": "2026-12-20"
+ },
+ {
+  "demand_id": "D-24IT007-TUI-ODD-2027-28",
+  "student_id": "24IT007",
+  "fee_head": "TUITION",
+  "term": "ODD-2027-28",
+  "amount": 80000,
+  "due_date": "2027-06-30"
+ },
+ {
+  "demand_id": "D-26IT008-TUI-EVEN-2026-27",
+  "student_id": "26IT008",
+  "fee_head": "TUITION",
+  "term": "EVEN-2026-27",
+  "amount": 80000,
+  "due_date": "2026-12-20"
+ },
+ {
+  "demand_id": "D-26IT008-TUI-ODD-2027-28",
+  "student_id": "26IT008",
+  "fee_head": "TUITION",
+  "term": "ODD-2027-28",
+  "amount": 80000,
+  "due_date": "2027-06-30"
+ },
+ {
+  "demand_id": "D-26IT008-HOS-EVEN-2026-27",
+  "student_id": "26IT008",
+  "fee_head": "HOSTEL",
+  "term": "EVEN-2026-27",
+  "amount": 45000,
+  "due_date": "2026-12-20"
+ },
+ {
+  "demand_id": "D-24AD007-TUI-EVEN-2026-27",
+  "student_id": "24AD007",
+  "fee_head": "TUITION",
+  "term": "EVEN-2026-27",
+  "amount": 90000,
+  "due_date": "2026-12-20"
+ },
+ {
+  "demand_id": "D-24AD007-TUI-ODD-2027-28",
+  "student_id": "24AD007",
+  "fee_head": "TUITION",
+  "term": "ODD-2027-28",
+  "amount": 90000,
+  "due_date": "2027-06-30"
+ },
+ {
+  "demand_id": "D-24AD007-HOS-EVEN-2026-27",
+  "student_id": "24AD007",
+  "fee_head": "HOSTEL",
+  "term": "EVEN-2026-27",
+  "amount": 45000,
+  "due_date": "2026-12-20"
+ },
+ {
+  "demand_id": "D-24CS005-TUI-EVEN-2026-27",
+  "student_id": "24CS005",
+  "fee_head": "TUITION",
+  "term": "EVEN-2026-27",
+  "amount": 85000,
+  "due_date": "2026-12-20"
+ },
+ {
+  "demand_id": "D-24CS005-TUI-ODD-2027-28",
+  "student_id": "24CS005",
+  "fee_head": "TUITION",
+  "term": "ODD-2027-28",
+  "amount": 85000,
+  "due_date": "2027-06-30"
+ },
+ {
+  "demand_id": "D-25ME003-TUI-EVEN-2026-27",
+  "student_id": "25ME003",
+  "fee_head": "TUITION",
+  "term": "EVEN-2026-27",
+  "amount": 65000,
+  "due_date": "2026-12-20"
+ },
+ {
+  "demand_id": "D-25ME003-TUI-ODD-2027-28",
+  "student_id": "25ME003",
+  "fee_head": "TUITION",
+  "term": "ODD-2027-28",
+  "amount": 65000,
+  "due_date": "2027-06-30"
+ },
+ {
+  "demand_id": "D-24IT008-TUI-EVEN-2026-27",
+  "student_id": "24IT008",
+  "fee_head": "TUITION",
+  "term": "EVEN-2026-27",
+  "amount": 80000,
+  "due_date": "2026-12-20"
+ },
+ {
+  "demand_id": "D-24IT008-TUI-ODD-2027-28",
+  "student_id": "24IT008",
+  "fee_head": "TUITION",
+  "term": "ODD-2027-28",
+  "amount": 80000,
+  "due_date": "2027-06-30"
+ },
+ {
+  "demand_id": "D-26CE007-TUI-EVEN-2026-27",
+  "student_id": "26CE007",
+  "fee_head": "TUITION",
+  "term": "EVEN-2026-27",
+  "amount": 60000,
+  "due_date": "2026-12-20"
+ },
+ {
+  "demand_id": "D-26CE007-TUI-ODD-2027-28",
+  "student_id": "26CE007",
+  "fee_head": "TUITION",
+  "term": "ODD-2027-28",
+  "amount": 60000,
+  "due_date": "2027-06-30"
+ },
+ {
+  "demand_id": "D-23AD005-TUI-EVEN-2026-27",
+  "student_id": "23AD005",
+  "fee_head": "TUITION",
+  "term": "EVEN-2026-27",
+  "amount": 90000,
+  "due_date": "2026-12-20"
+ },
+ {
+  "demand_id": "D-23AD005-HOS-EVEN-2026-27",
+  "student_id": "23AD005",
+  "fee_head": "HOSTEL",
+  "term": "EVEN-2026-27",
+  "amount": 45000,
+  "due_date": "2026-12-20"
+ },
+ {
+  "demand_id": "D-24CE008-TUI-EVEN-2026-27",
+  "student_id": "24CE008",
+  "fee_head": "TUITION",
+  "term": "EVEN-2026-27",
+  "amount": 60000,
+  "due_date": "2026-12-20"
+ },
+ {
+  "demand_id": "D-24CE008-TUI-ODD-2027-28",
+  "student_id": "24CE008",
+  "fee_head": "TUITION",
+  "term": "ODD-2027-28",
+  "amount": 60000,
+  "due_date": "2027-06-30"
+ },
+ {
+  "demand_id": "D-24IT009-TUI-EVEN-2026-27",
+  "student_id": "24IT009",
+  "fee_head": "TUITION",
+  "term": "EVEN-2026-27",
+  "amount": 80000,
+  "due_date": "2026-12-20"
+ },
+ {
+  "demand_id": "D-24IT009-TUI-ODD-2027-28",
+  "student_id": "24IT009",
+  "fee_head": "TUITION",
+  "term": "ODD-2027-28",
+  "amount": 80000,
+  "due_date": "2027-06-30"
+ },
+ {
+  "demand_id": "D-25IT003-TUI-EVEN-2026-27",
+  "student_id": "25IT003",
+  "fee_head": "TUITION",
+  "term": "EVEN-2026-27",
+  "amount": 80000,
+  "due_date": "2026-12-20"
+ },
+ {
+  "demand_id": "D-25IT003-TUI-ODD-2027-28",
+  "student_id": "25IT003",
+  "fee_head": "TUITION",
+  "term": "ODD-2027-28",
+  "amount": 80000,
+  "due_date": "2027-06-30"
+ },
+ {
+  "demand_id": "D-25IT003-HOS-EVEN-2026-27",
+  "student_id": "25IT003",
+  "fee_head": "HOSTEL",
+  "term": "EVEN-2026-27",
+  "amount": 45000,
+  "due_date": "2026-12-20"
+ },
+ {
+  "demand_id": "D-25CE007-TUI-EVEN-2026-27",
+  "student_id": "25CE007",
+  "fee_head": "TUITION",
+  "term": "EVEN-2026-27",
+  "amount": 60000,
+  "due_date": "2026-12-20"
+ },
+ {
+  "demand_id": "D-25CE007-TUI-ODD-2027-28",
+  "student_id": "25CE007",
+  "fee_head": "TUITION",
+  "term": "ODD-2027-28",
+  "amount": 60000,
+  "due_date": "2027-06-30"
+ },
+ {
+  "demand_id": "D-25ME004-TUI-EVEN-2026-27",
+  "student_id": "25ME004",
+  "fee_head": "TUITION",
+  "term": "EVEN-2026-27",
+  "amount": 65000,
+  "due_date": "2026-12-20"
+ },
+ {
+  "demand_id": "D-25ME004-TUI-ODD-2027-28",
+  "student_id": "25ME004",
+  "fee_head": "TUITION",
+  "term": "ODD-2027-28",
+  "amount": 65000,
+  "due_date": "2027-06-30"
+ },
+ {
+  "demand_id": "D-24CE009-TUI-EVEN-2026-27",
+  "student_id": "24CE009",
+  "fee_head": "TUITION",
+  "term": "EVEN-2026-27",
+  "amount": 60000,
+  "due_date": "2026-12-20"
+ },
+ {
+  "demand_id": "D-24CE009-TUI-ODD-2027-28",
+  "student_id": "24CE009",
+  "fee_head": "TUITION",
+  "term": "ODD-2027-28",
+  "amount": 60000,
+  "due_date": "2027-06-30"
+ },
+ {
+  "demand_id": "D-25ME005-TUI-EVEN-2026-27",
+  "student_id": "25ME005",
+  "fee_head": "TUITION",
+  "term": "EVEN-2026-27",
+  "amount": 65000,
+  "due_date": "2026-12-20"
+ },
+ {
+  "demand_id": "D-25ME005-TUI-ODD-2027-28",
+  "student_id": "25ME005",
+  "fee_head": "TUITION",
+  "term": "ODD-2027-28",
+  "amount": 65000,
+  "due_date": "2027-06-30"
+ },
+ {
+  "demand_id": "D-25ME005-HOS-EVEN-2026-27",
+  "student_id": "25ME005",
+  "fee_head": "HOSTEL",
+  "term": "EVEN-2026-27",
+  "amount": 45000,
+  "due_date": "2026-12-20"
+ },
+ {
+  "demand_id": "D-25CS006-TUI-EVEN-2026-27",
+  "student_id": "25CS006",
+  "fee_head": "TUITION",
+  "term": "EVEN-2026-27",
+  "amount": 85000,
+  "due_date": "2026-12-20"
+ },
+ {
+  "demand_id": "D-25CS006-TUI-ODD-2027-28",
+  "student_id": "25CS006",
+  "fee_head": "TUITION",
+  "term": "ODD-2027-28",
+  "amount": 85000,
+  "due_date": "2027-06-30"
+ },
+ {
+  "demand_id": "D-25IT004-TUI-EVEN-2026-27",
+  "student_id": "25IT004",
+  "fee_head": "TUITION",
+  "term": "EVEN-2026-27",
+  "amount": 80000,
+  "due_date": "2026-12-20"
+ },
+ {
+  "demand_id": "D-25IT004-TUI-ODD-2027-28",
+  "student_id": "25IT004",
+  "fee_head": "TUITION",
+  "term": "ODD-2027-28",
+  "amount": 80000,
+  "due_date": "2027-06-30"
+ },
+ {
+  "demand_id": "D-25IT005-TUI-EVEN-2026-27",
+  "student_id": "25IT005",
+  "fee_head": "TUITION",
+  "term": "EVEN-2026-27",
+  "amount": 80000,
+  "due_date": "2026-12-20"
+ },
+ {
+  "demand_id": "D-25IT005-TUI-ODD-2027-28",
+  "student_id": "25IT005",
+  "fee_head": "TUITION",
+  "term": "ODD-2027-28",
+  "amount": 80000,
+  "due_date": "2027-06-30"
+ },
+ {
+  "demand_id": "D-26ME008-TUI-EVEN-2026-27",
+  "student_id": "26ME008",
+  "fee_head": "TUITION",
+  "term": "EVEN-2026-27",
+  "amount": 65000,
+  "due_date": "2026-12-20"
+ },
+ {
+  "demand_id": "D-26ME008-TUI-ODD-2027-28",
+  "student_id": "26ME008",
+  "fee_head": "TUITION",
+  "term": "ODD-2027-28",
+  "amount": 65000,
+  "due_date": "2027-06-30"
+ },
+ {
+  "demand_id": "D-26ME008-HOS-EVEN-2026-27",
+  "student_id": "26ME008",
+  "fee_head": "HOSTEL",
+  "term": "EVEN-2026-27",
+  "amount": 45000,
+  "due_date": "2026-12-20"
+ },
+ {
+  "demand_id": "D-26CE008-TUI-EVEN-2026-27",
+  "student_id": "26CE008",
+  "fee_head": "TUITION",
+  "term": "EVEN-2026-27",
+  "amount": 60000,
+  "due_date": "2026-12-20"
+ },
+ {
+  "demand_id": "D-26CE008-TUI-ODD-2027-28",
+  "student_id": "26CE008",
+  "fee_head": "TUITION",
+  "term": "ODD-2027-28",
+  "amount": 60000,
+  "due_date": "2027-06-30"
+ },
+ {
+  "demand_id": "D-26CS007-TUI-EVEN-2026-27",
+  "student_id": "26CS007",
+  "fee_head": "TUITION",
+  "term": "EVEN-2026-27",
+  "amount": 85000,
+  "due_date": "2026-12-20"
+ },
+ {
+  "demand_id": "D-26CS007-TUI-ODD-2027-28",
+  "student_id": "26CS007",
+  "fee_head": "TUITION",
+  "term": "ODD-2027-28",
+  "amount": 85000,
+  "due_date": "2027-06-30"
+ },
+ {
+  "demand_id": "D-23ME003-TUI-EVEN-2026-27",
+  "student_id": "23ME003",
+  "fee_head": "TUITION",
+  "term": "EVEN-2026-27",
+  "amount": 65000,
+  "due_date": "2026-12-20"
+ },
+ {
+  "demand_id": "D-26EC008-TUI-EVEN-2026-27",
+  "student_id": "26EC008",
+  "fee_head": "TUITION",
+  "term": "EVEN-2026-27",
+  "amount": 75000,
+  "due_date": "2026-12-20"
+ },
+ {
+  "demand_id": "D-26EC008-TUI-ODD-2027-28",
+  "student_id": "26EC008",
+  "fee_head": "TUITION",
+  "term": "ODD-2027-28",
+  "amount": 75000,
+  "due_date": "2027-06-30"
+ },
+ {
+  "demand_id": "D-26ME009-TUI-EVEN-2026-27",
+  "student_id": "26ME009",
+  "fee_head": "TUITION",
+  "term": "EVEN-2026-27",
+  "amount": 65000,
+  "due_date": "2026-12-20"
+ },
+ {
+  "demand_id": "D-26ME009-TUI-ODD-2027-28",
+  "student_id": "26ME009",
+  "fee_head": "TUITION",
+  "term": "ODD-2027-28",
+  "amount": 65000,
+  "due_date": "2027-06-30"
+ },
+ {
+  "demand_id": "D-26ME010-TUI-EVEN-2026-27",
+  "student_id": "26ME010",
+  "fee_head": "TUITION",
+  "term": "EVEN-2026-27",
+  "amount": 65000,
+  "due_date": "2026-12-20"
+ },
+ {
+  "demand_id": "D-26ME010-TUI-ODD-2027-28",
+  "student_id": "26ME010",
+  "fee_head": "TUITION",
+  "term": "ODD-2027-28",
+  "amount": 65000,
+  "due_date": "2027-06-30"
+ },
+ {
+  "demand_id": "D-25ME006-TUI-EVEN-2026-27",
+  "student_id": "25ME006",
+  "fee_head": "TUITION",
+  "term": "EVEN-2026-27",
+  "amount": 65000,
+  "due_date": "2026-12-20"
+ },
+ {
+  "demand_id": "D-25ME006-TUI-ODD-2027-28",
+  "student_id": "25ME006",
+  "fee_head": "TUITION",
+  "term": "ODD-2027-28",
+  "amount": 65000,
+  "due_date": "2027-06-30"
+ },
+ {
+  "demand_id": "D-25ME006-HOS-EVEN-2026-27",
+  "student_id": "25ME006",
+  "fee_head": "HOSTEL",
+  "term": "EVEN-2026-27",
+  "amount": 45000,
+  "due_date": "2026-12-20"
+ },
+ {
+  "demand_id": "D-24CE010-TUI-EVEN-2026-27",
+  "student_id": "24CE010",
+  "fee_head": "TUITION",
+  "term": "EVEN-2026-27",
+  "amount": 60000,
+  "due_date": "2026-12-20"
+ },
+ {
+  "demand_id": "D-24CE010-TUI-ODD-2027-28",
+  "student_id": "24CE010",
+  "fee_head": "TUITION",
+  "term": "ODD-2027-28",
+  "amount": 60000,
+  "due_date": "2027-06-30"
+ },
+ {
+  "demand_id": "D-24CE010-HOS-EVEN-2026-27",
+  "student_id": "24CE010",
+  "fee_head": "HOSTEL",
+  "term": "EVEN-2026-27",
+  "amount": 45000,
+  "due_date": "2026-12-20"
+ },
+ {
+  "demand_id": "D-25AD009-TUI-EVEN-2026-27",
+  "student_id": "25AD009",
+  "fee_head": "TUITION",
+  "term": "EVEN-2026-27",
+  "amount": 90000,
+  "due_date": "2026-12-20"
+ },
+ {
+  "demand_id": "D-25AD009-TUI-ODD-2027-28",
+  "student_id": "25AD009",
+  "fee_head": "TUITION",
+  "term": "ODD-2027-28",
+  "amount": 90000,
+  "due_date": "2027-06-30"
+ },
+ {
+  "demand_id": "D-25CS007-TUI-EVEN-2026-27",
+  "student_id": "25CS007",
+  "fee_head": "TUITION",
+  "term": "EVEN-2026-27",
+  "amount": 85000,
+  "due_date": "2026-12-20"
+ },
+ {
+  "demand_id": "D-25CS007-TUI-ODD-2027-28",
+  "student_id": "25CS007",
+  "fee_head": "TUITION",
+  "term": "ODD-2027-28",
+  "amount": 85000,
+  "due_date": "2027-06-30"
+ },
+ {
+  "demand_id": "D-24EC004-TUI-EVEN-2026-27",
+  "student_id": "24EC004",
+  "fee_head": "TUITION",
+  "term": "EVEN-2026-27",
+  "amount": 75000,
+  "due_date": "2026-12-20"
+ },
+ {
+  "demand_id": "D-24EC004-TUI-ODD-2027-28",
+  "student_id": "24EC004",
+  "fee_head": "TUITION",
+  "term": "ODD-2027-28",
+  "amount": 75000,
+  "due_date": "2027-06-30"
+ },
+ {
+  "demand_id": "D-25AD010-TUI-EVEN-2026-27",
+  "student_id": "25AD010",
+  "fee_head": "TUITION",
+  "term": "EVEN-2026-27",
+  "amount": 90000,
+  "due_date": "2026-12-20"
+ },
+ {
+  "demand_id": "D-25AD010-TUI-ODD-2027-28",
+  "student_id": "25AD010",
+  "fee_head": "TUITION",
+  "term": "ODD-2027-28",
+  "amount": 90000,
+  "due_date": "2027-06-30"
+ },
+ {
+  "demand_id": "D-26ME011-TUI-EVEN-2026-27",
+  "student_id": "26ME011",
+  "fee_head": "TUITION",
+  "term": "EVEN-2026-27",
+  "amount": 65000,
+  "due_date": "2026-12-20"
+ },
+ {
+  "demand_id": "D-26ME011-TUI-ODD-2027-28",
+  "student_id": "26ME011",
+  "fee_head": "TUITION",
+  "term": "ODD-2027-28",
+  "amount": 65000,
+  "due_date": "2027-06-30"
+ },
+ {
+  "demand_id": "D-26CE009-TUI-EVEN-2026-27",
+  "student_id": "26CE009",
+  "fee_head": "TUITION",
+  "term": "EVEN-2026-27",
+  "amount": 60000,
+  "due_date": "2026-12-20"
+ },
+ {
+  "demand_id": "D-26CE009-TUI-ODD-2027-28",
+  "student_id": "26CE009",
+  "fee_head": "TUITION",
+  "term": "ODD-2027-28",
+  "amount": 60000,
+  "due_date": "2027-06-30"
+ },
+ {
+  "demand_id": "D-26CE009-HOS-EVEN-2026-27",
+  "student_id": "26CE009",
+  "fee_head": "HOSTEL",
+  "term": "EVEN-2026-27",
+  "amount": 45000,
+  "due_date": "2026-12-20"
+ },
+ {
+  "demand_id": "D-24ME005-TUI-EVEN-2026-27",
+  "student_id": "24ME005",
+  "fee_head": "TUITION",
+  "term": "EVEN-2026-27",
+  "amount": 65000,
+  "due_date": "2026-12-20"
+ },
+ {
+  "demand_id": "D-24ME005-TUI-ODD-2027-28",
+  "student_id": "24ME005",
+  "fee_head": "TUITION",
+  "term": "ODD-2027-28",
+  "amount": 65000,
+  "due_date": "2027-06-30"
+ },
+ {
+  "demand_id": "D-26CS008-TUI-EVEN-2026-27",
+  "student_id": "26CS008",
+  "fee_head": "TUITION",
+  "term": "EVEN-2026-27",
+  "amount": 85000,
+  "due_date": "2026-12-20"
+ },
+ {
+  "demand_id": "D-26CS008-TUI-ODD-2027-28",
+  "student_id": "26CS008",
+  "fee_head": "TUITION",
+  "term": "ODD-2027-28",
+  "amount": 85000,
+  "due_date": "2027-06-30"
+ },
+ {
+  "demand_id": "D-26CE010-TUI-EVEN-2026-27",
+  "student_id": "26CE010",
+  "fee_head": "TUITION",
+  "term": "EVEN-2026-27",
+  "amount": 60000,
+  "due_date": "2026-12-20"
+ },
+ {
+  "demand_id": "D-26CE010-TUI-ODD-2027-28",
+  "student_id": "26CE010",
+  "fee_head": "TUITION",
+  "term": "ODD-2027-28",
+  "amount": 60000,
+  "due_date": "2027-06-30"
+ },
+ {
+  "demand_id": "D-26CE011-TUI-EVEN-2026-27",
+  "student_id": "26CE011",
+  "fee_head": "TUITION",
+  "term": "EVEN-2026-27",
+  "amount": 60000,
+  "due_date": "2026-12-20"
+ },
+ {
+  "demand_id": "D-26CE011-TUI-ODD-2027-28",
+  "student_id": "26CE011",
+  "fee_head": "TUITION",
+  "term": "ODD-2027-28",
+  "amount": 60000,
+  "due_date": "2027-06-30"
+ },
+ {
+  "demand_id": "D-25CS008-TUI-EVEN-2026-27",
+  "student_id": "25CS008",
+  "fee_head": "TUITION",
+  "term": "EVEN-2026-27",
+  "amount": 85000,
+  "due_date": "2026-12-20"
+ },
+ {
+  "demand_id": "D-25CS008-TUI-ODD-2027-28",
+  "student_id": "25CS008",
+  "fee_head": "TUITION",
+  "term": "ODD-2027-28",
+  "amount": 85000,
+  "due_date": "2027-06-30"
+ },
+ {
+  "demand_id": "D-25CE008-TUI-EVEN-2026-27",
+  "student_id": "25CE008",
+  "fee_head": "TUITION",
+  "term": "EVEN-2026-27",
+  "amount": 60000,
+  "due_date": "2026-12-20"
+ },
+ {
+  "demand_id": "D-25CE008-TUI-ODD-2027-28",
+  "student_id": "25CE008",
+  "fee_head": "TUITION",
+  "term": "ODD-2027-28",
+  "amount": 60000,
+  "due_date": "2027-06-30"
+ },
+ {
+  "demand_id": "D-24ME006-TUI-EVEN-2026-27",
+  "student_id": "24ME006",
+  "fee_head": "TUITION",
+  "term": "EVEN-2026-27",
+  "amount": 65000,
+  "due_date": "2026-12-20"
+ },
+ {
+  "demand_id": "D-24ME006-TUI-ODD-2027-28",
+  "student_id": "24ME006",
+  "fee_head": "TUITION",
+  "term": "ODD-2027-28",
+  "amount": 65000,
+  "due_date": "2027-06-30"
+ },
+ {
+  "demand_id": "D-25ME007-TUI-EVEN-2026-27",
+  "student_id": "25ME007",
+  "fee_head": "TUITION",
+  "term": "EVEN-2026-27",
+  "amount": 65000,
+  "due_date": "2026-12-20"
+ },
+ {
+  "demand_id": "D-25ME007-TUI-ODD-2027-28",
+  "student_id": "25ME007",
+  "fee_head": "TUITION",
+  "term": "ODD-2027-28",
+  "amount": 65000,
+  "due_date": "2027-06-30"
+ },
+ {
+  "demand_id": "D-26CE012-TUI-EVEN-2026-27",
+  "student_id": "26CE012",
+  "fee_head": "TUITION",
+  "term": "EVEN-2026-27",
+  "amount": 60000,
+  "due_date": "2026-12-20"
+ },
+ {
+  "demand_id": "D-26CE012-TUI-ODD-2027-28",
+  "student_id": "26CE012",
+  "fee_head": "TUITION",
+  "term": "ODD-2027-28",
+  "amount": 60000,
+  "due_date": "2027-06-30"
+ },
+ {
+  "demand_id": "D-26CE012-HOS-EVEN-2026-27",
+  "student_id": "26CE012",
+  "fee_head": "HOSTEL",
+  "term": "EVEN-2026-27",
+  "amount": 45000,
+  "due_date": "2026-12-20"
+ },
+ {
+  "demand_id": "D-25CE009-TUI-EVEN-2026-27",
+  "student_id": "25CE009",
+  "fee_head": "TUITION",
+  "term": "EVEN-2026-27",
+  "amount": 60000,
+  "due_date": "2026-12-20"
+ },
+ {
+  "demand_id": "D-25CE009-TUI-ODD-2027-28",
+  "student_id": "25CE009",
+  "fee_head": "TUITION",
+  "term": "ODD-2027-28",
+  "amount": 60000,
+  "due_date": "2027-06-30"
+ },
+ {
+  "demand_id": "D-25CE009-HOS-EVEN-2026-27",
+  "student_id": "25CE009",
+  "fee_head": "HOSTEL",
+  "term": "EVEN-2026-27",
+  "amount": 45000,
+  "due_date": "2026-12-20"
+ },
+ {
+  "demand_id": "D-23CS003-TUI-EVEN-2026-27",
+  "student_id": "23CS003",
+  "fee_head": "TUITION",
+  "term": "EVEN-2026-27",
+  "amount": 85000,
+  "due_date": "2026-12-20"
+ },
+ {
+  "demand_id": "D-23IT004-TUI-EVEN-2026-27",
+  "student_id": "23IT004",
+  "fee_head": "TUITION",
+  "term": "EVEN-2026-27",
+  "amount": 80000,
+  "due_date": "2026-12-20"
+ },
+ {
+  "demand_id": "D-26CS009-TUI-EVEN-2026-27",
+  "student_id": "26CS009",
+  "fee_head": "TUITION",
+  "term": "EVEN-2026-27",
+  "amount": 85000,
+  "due_date": "2026-12-20"
+ },
+ {
+  "demand_id": "D-26CS009-TUI-ODD-2027-28",
+  "student_id": "26CS009",
+  "fee_head": "TUITION",
+  "term": "ODD-2027-28",
+  "amount": 85000,
+  "due_date": "2027-06-30"
+ },
+ {
+  "demand_id": "D-25ME008-TUI-EVEN-2026-27",
+  "student_id": "25ME008",
+  "fee_head": "TUITION",
+  "term": "EVEN-2026-27",
+  "amount": 65000,
+  "due_date": "2026-12-20"
+ },
+ {
+  "demand_id": "D-25ME008-TUI-ODD-2027-28",
+  "student_id": "25ME008",
+  "fee_head": "TUITION",
+  "term": "ODD-2027-28",
+  "amount": 65000,
+  "due_date": "2027-06-30"
+ },
+ {
+  "demand_id": "D-26ME012-TUI-EVEN-2026-27",
+  "student_id": "26ME012",
+  "fee_head": "TUITION",
+  "term": "EVEN-2026-27",
+  "amount": 65000,
+  "due_date": "2026-12-20"
+ },
+ {
+  "demand_id": "D-26ME012-TUI-ODD-2027-28",
+  "student_id": "26ME012",
+  "fee_head": "TUITION",
+  "term": "ODD-2027-28",
+  "amount": 65000,
+  "due_date": "2027-06-30"
+ },
+ {
+  "demand_id": "D-23CE005-TUI-EVEN-2026-27",
+  "student_id": "23CE005",
+  "fee_head": "TUITION",
+  "term": "EVEN-2026-27",
+  "amount": 60000,
+  "due_date": "2026-12-20"
+ },
+ {
+  "demand_id": "D-26EC009-TUI-EVEN-2026-27",
+  "student_id": "26EC009",
+  "fee_head": "TUITION",
+  "term": "EVEN-2026-27",
+  "amount": 75000,
+  "due_date": "2026-12-20"
+ },
+ {
+  "demand_id": "D-26EC009-TUI-ODD-2027-28",
+  "student_id": "26EC009",
+  "fee_head": "TUITION",
+  "term": "ODD-2027-28",
+  "amount": 75000,
+  "due_date": "2027-06-30"
+ },
+ {
+  "demand_id": "D-25AD011-TUI-EVEN-2026-27",
+  "student_id": "25AD011",
+  "fee_head": "TUITION",
+  "term": "EVEN-2026-27",
+  "amount": 90000,
+  "due_date": "2026-12-20"
+ },
+ {
+  "demand_id": "D-25AD011-TUI-ODD-2027-28",
+  "student_id": "25AD011",
+  "fee_head": "TUITION",
+  "term": "ODD-2027-28",
+  "amount": 90000,
+  "due_date": "2027-06-30"
+ },
+ {
+  "demand_id": "D-23CS004-TUI-EVEN-2026-27",
+  "student_id": "23CS004",
+  "fee_head": "TUITION",
+  "term": "EVEN-2026-27",
+  "amount": 85000,
+  "due_date": "2026-12-20"
+ },
+ {
+  "demand_id": "D-25AD012-TUI-EVEN-2026-27",
+  "student_id": "25AD012",
+  "fee_head": "TUITION",
+  "term": "EVEN-2026-27",
+  "amount": 90000,
+  "due_date": "2026-12-20"
+ },
+ {
+  "demand_id": "D-25AD012-TUI-ODD-2027-28",
+  "student_id": "25AD012",
+  "fee_head": "TUITION",
+  "term": "ODD-2027-28",
+  "amount": 90000,
+  "due_date": "2027-06-30"
+ },
+ {
+  "demand_id": "D-25AD012-HOS-EVEN-2026-27",
+  "student_id": "25AD012",
+  "fee_head": "HOSTEL",
+  "term": "EVEN-2026-27",
+  "amount": 45000,
+  "due_date": "2026-12-20"
+ },
+ {
+  "demand_id": "D-26AD004-TUI-EVEN-2026-27",
+  "student_id": "26AD004",
+  "fee_head": "TUITION",
+  "term": "EVEN-2026-27",
+  "amount": 90000,
+  "due_date": "2026-12-20"
+ },
+ {
+  "demand_id": "D-26AD004-TUI-ODD-2027-28",
+  "student_id": "26AD004",
+  "fee_head": "TUITION",
+  "term": "ODD-2027-28",
+  "amount": 90000,
+  "due_date": "2027-06-30"
+ },
+ {
+  "demand_id": "D-25AD013-TUI-EVEN-2026-27",
+  "student_id": "25AD013",
+  "fee_head": "TUITION",
+  "term": "EVEN-2026-27",
+  "amount": 90000,
+  "due_date": "2026-12-20"
+ },
+ {
+  "demand_id": "D-25AD013-TUI-ODD-2027-28",
+  "student_id": "25AD013",
+  "fee_head": "TUITION",
+  "term": "ODD-2027-28",
+  "amount": 90000,
+  "due_date": "2027-06-30"
+ },
+ {
+  "demand_id": "D-25CS009-TUI-EVEN-2026-27",
+  "student_id": "25CS009",
+  "fee_head": "TUITION",
+  "term": "EVEN-2026-27",
+  "amount": 85000,
+  "due_date": "2026-12-20"
+ },
+ {
+  "demand_id": "D-25CS009-TUI-ODD-2027-28",
+  "student_id": "25CS009",
+  "fee_head": "TUITION",
+  "term": "ODD-2027-28",
+  "amount": 85000,
+  "due_date": "2027-06-30"
+ },
+ {
+  "demand_id": "D-25CS009-HOS-EVEN-2026-27",
+  "student_id": "25CS009",
+  "fee_head": "HOSTEL",
+  "term": "EVEN-2026-27",
+  "amount": 45000,
+  "due_date": "2026-12-20"
+ },
+ {
+  "demand_id": "D-24AD008-TUI-EVEN-2026-27",
+  "student_id": "24AD008",
+  "fee_head": "TUITION",
+  "term": "EVEN-2026-27",
+  "amount": 90000,
+  "due_date": "2026-12-20"
+ },
+ {
+  "demand_id": "D-24AD008-TUI-ODD-2027-28",
+  "student_id": "24AD008",
+  "fee_head": "TUITION",
+  "term": "ODD-2027-28",
+  "amount": 90000,
+  "due_date": "2027-06-30"
+ },
+ {
+  "demand_id": "D-26EC010-TUI-EVEN-2026-27",
+  "student_id": "26EC010",
+  "fee_head": "TUITION",
+  "term": "EVEN-2026-27",
+  "amount": 75000,
+  "due_date": "2026-12-20"
+ },
+ {
+  "demand_id": "D-26EC010-TUI-ODD-2027-28",
+  "student_id": "26EC010",
+  "fee_head": "TUITION",
+  "term": "ODD-2027-28",
+  "amount": 75000,
+  "due_date": "2027-06-30"
+ },
+ {
+  "demand_id": "D-26EC010-HOS-EVEN-2026-27",
+  "student_id": "26EC010",
+  "fee_head": "HOSTEL",
+  "term": "EVEN-2026-27",
+  "amount": 45000,
+  "due_date": "2026-12-20"
+ },
+ {
+  "demand_id": "D-23CS005-TUI-EVEN-2026-27",
+  "student_id": "23CS005",
+  "fee_head": "TUITION",
+  "term": "EVEN-2026-27",
+  "amount": 85000,
+  "due_date": "2026-12-20"
+ },
+ {
+  "demand_id": "D-23ME004-TUI-EVEN-2026-27",
+  "student_id": "23ME004",
+  "fee_head": "TUITION",
+  "term": "EVEN-2026-27",
+  "amount": 65000,
+  "due_date": "2026-12-20"
+ },
+ {
+  "demand_id": "D-23ME004-HOS-EVEN-2026-27",
+  "student_id": "23ME004",
+  "fee_head": "HOSTEL",
+  "term": "EVEN-2026-27",
+  "amount": 45000,
+  "due_date": "2026-12-20"
+ },
+ {
+  "demand_id": "D-23CE006-TUI-EVEN-2026-27",
+  "student_id": "23CE006",
+  "fee_head": "TUITION",
+  "term": "EVEN-2026-27",
+  "amount": 60000,
+  "due_date": "2026-12-20"
+ },
+ {
+  "demand_id": "D-23EC009-TUI-EVEN-2026-27",
+  "student_id": "23EC009",
+  "fee_head": "TUITION",
+  "term": "EVEN-2026-27",
+  "amount": 75000,
+  "due_date": "2026-12-20"
+ },
+ {
+  "demand_id": "D-23EC009-HOS-EVEN-2026-27",
+  "student_id": "23EC009",
+  "fee_head": "HOSTEL",
+  "term": "EVEN-2026-27",
+  "amount": 45000,
+  "due_date": "2026-12-20"
+ },
+ {
+  "demand_id": "D-25IT006-TUI-EVEN-2026-27",
+  "student_id": "25IT006",
+  "fee_head": "TUITION",
+  "term": "EVEN-2026-27",
+  "amount": 80000,
+  "due_date": "2026-12-20"
+ },
+ {
+  "demand_id": "D-25IT006-TUI-ODD-2027-28",
+  "student_id": "25IT006",
+  "fee_head": "TUITION",
+  "term": "ODD-2027-28",
+  "amount": 80000,
+  "due_date": "2027-06-30"
+ },
+ {
+  "demand_id": "D-23CS006-TUI-EVEN-2026-27",
+  "student_id": "23CS006",
+  "fee_head": "TUITION",
+  "term": "EVEN-2026-27",
+  "amount": 85000,
+  "due_date": "2026-12-20"
+ },
+ {
+  "demand_id": "D-24CE011-TUI-EVEN-2026-27",
+  "student_id": "24CE011",
+  "fee_head": "TUITION",
+  "term": "EVEN-2026-27",
+  "amount": 60000,
+  "due_date": "2026-12-20"
+ },
+ {
+  "demand_id": "D-24CE011-TUI-ODD-2027-28",
+  "student_id": "24CE011",
+  "fee_head": "TUITION",
+  "term": "ODD-2027-28",
+  "amount": 60000,
+  "due_date": "2027-06-30"
+ },
+ {
+  "demand_id": "D-25CE010-TUI-EVEN-2026-27",
+  "student_id": "25CE010",
+  "fee_head": "TUITION",
+  "term": "EVEN-2026-27",
+  "amount": 60000,
+  "due_date": "2026-12-20"
+ },
+ {
+  "demand_id": "D-25CE010-TUI-ODD-2027-28",
+  "student_id": "25CE010",
+  "fee_head": "TUITION",
+  "term": "ODD-2027-28",
+  "amount": 60000,
+  "due_date": "2027-06-30"
+ },
+ {
+  "demand_id": "D-24CE012-TUI-EVEN-2026-27",
+  "student_id": "24CE012",
+  "fee_head": "TUITION",
+  "term": "EVEN-2026-27",
+  "amount": 60000,
+  "due_date": "2026-12-20"
+ },
+ {
+  "demand_id": "D-24CE012-TUI-ODD-2027-28",
+  "student_id": "24CE012",
+  "fee_head": "TUITION",
+  "term": "ODD-2027-28",
+  "amount": 60000,
+  "due_date": "2027-06-30"
+ },
+ {
+  "demand_id": "D-24CE012-HOS-EVEN-2026-27",
+  "student_id": "24CE012",
+  "fee_head": "HOSTEL",
+  "term": "EVEN-2026-27",
+  "amount": 45000,
+  "due_date": "2026-12-20"
+ },
+ {
+  "demand_id": "D-26IT009-TUI-EVEN-2026-27",
+  "student_id": "26IT009",
+  "fee_head": "TUITION",
+  "term": "EVEN-2026-27",
+  "amount": 80000,
+  "due_date": "2026-12-20"
+ },
+ {
+  "demand_id": "D-26IT009-TUI-ODD-2027-28",
+  "student_id": "26IT009",
+  "fee_head": "TUITION",
+  "term": "ODD-2027-28",
+  "amount": 80000,
+  "due_date": "2027-06-30"
+ },
+ {
+  "demand_id": "D-23EC010-TUI-EVEN-2026-27",
+  "student_id": "23EC010",
+  "fee_head": "TUITION",
+  "term": "EVEN-2026-27",
+  "amount": 75000,
+  "due_date": "2026-12-20"
+ },
+ {
+  "demand_id": "D-25AD014-TUI-EVEN-2026-27",
+  "student_id": "25AD014",
+  "fee_head": "TUITION",
+  "term": "EVEN-2026-27",
+  "amount": 90000,
+  "due_date": "2026-12-20"
+ },
+ {
+  "demand_id": "D-25AD014-TUI-ODD-2027-28",
+  "student_id": "25AD014",
+  "fee_head": "TUITION",
+  "term": "ODD-2027-28",
+  "amount": 90000,
+  "due_date": "2027-06-30"
+ },
+ {
+  "demand_id": "D-26CE013-TUI-EVEN-2026-27",
+  "student_id": "26CE013",
+  "fee_head": "TUITION",
+  "term": "EVEN-2026-27",
+  "amount": 60000,
+  "due_date": "2026-12-20"
+ },
+ {
+  "demand_id": "D-26CE013-TUI-ODD-2027-28",
+  "student_id": "26CE013",
+  "fee_head": "TUITION",
+  "term": "ODD-2027-28",
+  "amount": 60000,
+  "due_date": "2027-06-30"
+ },
+ {
+  "demand_id": "D-26CE013-HOS-EVEN-2026-27",
+  "student_id": "26CE013",
+  "fee_head": "HOSTEL",
+  "term": "EVEN-2026-27",
+  "amount": 45000,
+  "due_date": "2026-12-20"
+ },
+ {
+  "demand_id": "D-25CE011-TUI-EVEN-2026-27",
+  "student_id": "25CE011",
+  "fee_head": "TUITION",
+  "term": "EVEN-2026-27",
+  "amount": 60000,
+  "due_date": "2026-12-20"
+ },
+ {
+  "demand_id": "D-25CE011-TUI-ODD-2027-28",
+  "student_id": "25CE011",
+  "fee_head": "TUITION",
+  "term": "ODD-2027-28",
+  "amount": 60000,
+  "due_date": "2027-06-30"
+ },
+ {
+  "demand_id": "D-24CE013-TUI-EVEN-2026-27",
+  "student_id": "24CE013",
+  "fee_head": "TUITION",
+  "term": "EVEN-2026-27",
+  "amount": 60000,
+  "due_date": "2026-12-20"
+ },
+ {
+  "demand_id": "D-24CE013-TUI-ODD-2027-28",
+  "student_id": "24CE013",
+  "fee_head": "TUITION",
+  "term": "ODD-2027-28",
+  "amount": 60000,
+  "due_date": "2027-06-30"
+ },
+ {
+  "demand_id": "D-24CS006-TUI-EVEN-2026-27",
+  "student_id": "24CS006",
+  "fee_head": "TUITION",
+  "term": "EVEN-2026-27",
+  "amount": 85000,
+  "due_date": "2026-12-20"
+ },
+ {
+  "demand_id": "D-24CS006-TUI-ODD-2027-28",
+  "student_id": "24CS006",
+  "fee_head": "TUITION",
+  "term": "ODD-2027-28",
+  "amount": 85000,
+  "due_date": "2027-06-30"
+ },
+ {
+  "demand_id": "D-25CE012-TUI-EVEN-2026-27",
+  "student_id": "25CE012",
+  "fee_head": "TUITION",
+  "term": "EVEN-2026-27",
+  "amount": 60000,
+  "due_date": "2026-12-20"
+ },
+ {
+  "demand_id": "D-25CE012-TUI-ODD-2027-28",
+  "student_id": "25CE012",
+  "fee_head": "TUITION",
+  "term": "ODD-2027-28",
+  "amount": 60000,
+  "due_date": "2027-06-30"
+ },
+ {
+  "demand_id": "D-26ME013-TUI-EVEN-2026-27",
+  "student_id": "26ME013",
+  "fee_head": "TUITION",
+  "term": "EVEN-2026-27",
+  "amount": 65000,
+  "due_date": "2026-12-20"
+ },
+ {
+  "demand_id": "D-26ME013-TUI-ODD-2027-28",
+  "student_id": "26ME013",
+  "fee_head": "TUITION",
+  "term": "ODD-2027-28",
+  "amount": 65000,
+  "due_date": "2027-06-30"
+ },
+ {
+  "demand_id": "D-23IT005-TUI-EVEN-2026-27",
+  "student_id": "23IT005",
+  "fee_head": "TUITION",
+  "term": "EVEN-2026-27",
+  "amount": 80000,
+  "due_date": "2026-12-20"
+ },
+ {
+  "demand_id": "D-23IT005-HOS-EVEN-2026-27",
+  "student_id": "23IT005",
+  "fee_head": "HOSTEL",
+  "term": "EVEN-2026-27",
+  "amount": 45000,
+  "due_date": "2026-12-20"
+ },
+ {
+  "demand_id": "D-23CE007-TUI-EVEN-2026-27",
+  "student_id": "23CE007",
+  "fee_head": "TUITION",
+  "term": "EVEN-2026-27",
+  "amount": 60000,
+  "due_date": "2026-12-20"
+ },
+ {
+  "demand_id": "D-25ME009-TUI-EVEN-2026-27",
+  "student_id": "25ME009",
+  "fee_head": "TUITION",
+  "term": "EVEN-2026-27",
+  "amount": 65000,
+  "due_date": "2026-12-20"
+ },
+ {
+  "demand_id": "D-25ME009-TUI-ODD-2027-28",
+  "student_id": "25ME009",
+  "fee_head": "TUITION",
+  "term": "ODD-2027-28",
+  "amount": 65000,
+  "due_date": "2027-06-30"
+ },
+ {
+  "demand_id": "D-25ME009-HOS-EVEN-2026-27",
+  "student_id": "25ME009",
+  "fee_head": "HOSTEL",
+  "term": "EVEN-2026-27",
+  "amount": 45000,
+  "due_date": "2026-12-20"
+ },
+ {
+  "demand_id": "D-26AD005-TUI-EVEN-2026-27",
+  "student_id": "26AD005",
+  "fee_head": "TUITION",
+  "term": "EVEN-2026-27",
+  "amount": 90000,
+  "due_date": "2026-12-20"
+ },
+ {
+  "demand_id": "D-26AD005-TUI-ODD-2027-28",
+  "student_id": "26AD005",
+  "fee_head": "TUITION",
+  "term": "ODD-2027-28",
+  "amount": 90000,
+  "due_date": "2027-06-30"
+ },
+ {
+  "demand_id": "D-25ME010-TUI-EVEN-2026-27",
+  "student_id": "25ME010",
+  "fee_head": "TUITION",
+  "term": "EVEN-2026-27",
+  "amount": 65000,
+  "due_date": "2026-12-20"
+ },
+ {
+  "demand_id": "D-25ME010-TUI-ODD-2027-28",
+  "student_id": "25ME010",
+  "fee_head": "TUITION",
+  "term": "ODD-2027-28",
+  "amount": 65000,
+  "due_date": "2027-06-30"
+ },
+ {
+  "demand_id": "D-25CE013-TUI-EVEN-2026-27",
+  "student_id": "25CE013",
+  "fee_head": "TUITION",
+  "term": "EVEN-2026-27",
+  "amount": 60000,
+  "due_date": "2026-12-20"
+ },
+ {
+  "demand_id": "D-25CE013-TUI-ODD-2027-28",
+  "student_id": "25CE013",
+  "fee_head": "TUITION",
+  "term": "ODD-2027-28",
+  "amount": 60000,
+  "due_date": "2027-06-30"
+ },
+ {
+  "demand_id": "D-23AD006-TUI-EVEN-2026-27",
+  "student_id": "23AD006",
+  "fee_head": "TUITION",
+  "term": "EVEN-2026-27",
+  "amount": 90000,
+  "due_date": "2026-12-20"
+ },
+ {
+  "demand_id": "D-25ME011-TUI-EVEN-2026-27",
+  "student_id": "25ME011",
+  "fee_head": "TUITION",
+  "term": "EVEN-2026-27",
+  "amount": 65000,
+  "due_date": "2026-12-20"
+ },
+ {
+  "demand_id": "D-25ME011-TUI-ODD-2027-28",
+  "student_id": "25ME011",
+  "fee_head": "TUITION",
+  "term": "ODD-2027-28",
+  "amount": 65000,
+  "due_date": "2027-06-30"
+ },
+ {
+  "demand_id": "D-25ME011-HOS-EVEN-2026-27",
+  "student_id": "25ME011",
+  "fee_head": "HOSTEL",
+  "term": "EVEN-2026-27",
+  "amount": 45000,
+  "due_date": "2026-12-20"
+ },
+ {
+  "demand_id": "D-23CE008-TUI-EVEN-2026-27",
+  "student_id": "23CE008",
+  "fee_head": "TUITION",
+  "term": "EVEN-2026-27",
+  "amount": 60000,
+  "due_date": "2026-12-20"
+ },
+ {
+  "demand_id": "D-24AD009-TUI-EVEN-2026-27",
+  "student_id": "24AD009",
+  "fee_head": "TUITION",
+  "term": "EVEN-2026-27",
+  "amount": 90000,
+  "due_date": "2026-12-20"
+ },
+ {
+  "demand_id": "D-24AD009-TUI-ODD-2027-28",
+  "student_id": "24AD009",
+  "fee_head": "TUITION",
+  "term": "ODD-2027-28",
+  "amount": 90000,
+  "due_date": "2027-06-30"
+ },
+ {
+  "demand_id": "D-26IT010-TUI-EVEN-2026-27",
+  "student_id": "26IT010",
+  "fee_head": "TUITION",
+  "term": "EVEN-2026-27",
+  "amount": 80000,
+  "due_date": "2026-12-20"
+ },
+ {
+  "demand_id": "D-26IT010-TUI-ODD-2027-28",
+  "student_id": "26IT010",
+  "fee_head": "TUITION",
+  "term": "ODD-2027-28",
+  "amount": 80000,
+  "due_date": "2027-06-30"
+ },
+ {
+  "demand_id": "D-24AD010-TUI-EVEN-2026-27",
+  "student_id": "24AD010",
+  "fee_head": "TUITION",
+  "term": "EVEN-2026-27",
+  "amount": 90000,
+  "due_date": "2026-12-20"
+ },
+ {
+  "demand_id": "D-24AD010-TUI-ODD-2027-28",
+  "student_id": "24AD010",
+  "fee_head": "TUITION",
+  "term": "ODD-2027-28",
+  "amount": 90000,
+  "due_date": "2027-06-30"
+ },
+ {
+  "demand_id": "D-26AD006-TUI-EVEN-2026-27",
+  "student_id": "26AD006",
+  "fee_head": "TUITION",
+  "term": "EVEN-2026-27",
+  "amount": 90000,
+  "due_date": "2026-12-20"
+ },
+ {
+  "demand_id": "D-26AD006-TUI-ODD-2027-28",
+  "student_id": "26AD006",
+  "fee_head": "TUITION",
+  "term": "ODD-2027-28",
+  "amount": 90000,
+  "due_date": "2027-06-30"
+ },
+ {
+  "demand_id": "D-26AD006-HOS-EVEN-2026-27",
+  "student_id": "26AD006",
+  "fee_head": "HOSTEL",
+  "term": "EVEN-2026-27",
+  "amount": 45000,
+  "due_date": "2026-12-20"
+ },
+ {
+  "demand_id": "D-26EC011-TUI-EVEN-2026-27",
+  "student_id": "26EC011",
+  "fee_head": "TUITION",
+  "term": "EVEN-2026-27",
+  "amount": 75000,
+  "due_date": "2026-12-20"
+ },
+ {
+  "demand_id": "D-26EC011-TUI-ODD-2027-28",
+  "student_id": "26EC011",
+  "fee_head": "TUITION",
+  "term": "ODD-2027-28",
+  "amount": 75000,
+  "due_date": "2027-06-30"
+ },
+ {
+  "demand_id": "D-23AD007-TUI-EVEN-2026-27",
+  "student_id": "23AD007",
+  "fee_head": "TUITION",
+  "term": "EVEN-2026-27",
+  "amount": 90000,
+  "due_date": "2026-12-20"
+ },
+ {
+  "demand_id": "D-23EC011-TUI-EVEN-2026-27",
+  "student_id": "23EC011",
+  "fee_head": "TUITION",
+  "term": "EVEN-2026-27",
+  "amount": 75000,
+  "due_date": "2026-12-20"
+ },
+ {
+  "demand_id": "D-24AD011-TUI-EVEN-2026-27",
+  "student_id": "24AD011",
+  "fee_head": "TUITION",
+  "term": "EVEN-2026-27",
+  "amount": 90000,
+  "due_date": "2026-12-20"
+ },
+ {
+  "demand_id": "D-24AD011-TUI-ODD-2027-28",
+  "student_id": "24AD011",
+  "fee_head": "TUITION",
+  "term": "ODD-2027-28",
+  "amount": 90000,
+  "due_date": "2027-06-30"
+ },
+ {
+  "demand_id": "D-24AD011-HOS-EVEN-2026-27",
+  "student_id": "24AD011",
+  "fee_head": "HOSTEL",
+  "term": "EVEN-2026-27",
+  "amount": 45000,
+  "due_date": "2026-12-20"
+ },
+ {
+  "demand_id": "D-26CS010-TUI-EVEN-2026-27",
+  "student_id": "26CS010",
+  "fee_head": "TUITION",
+  "term": "EVEN-2026-27",
+  "amount": 85000,
+  "due_date": "2026-12-20"
+ },
+ {
+  "demand_id": "D-26CS010-TUI-ODD-2027-28",
+  "student_id": "26CS010",
+  "fee_head": "TUITION",
+  "term": "ODD-2027-28",
+  "amount": 85000,
+  "due_date": "2027-06-30"
+ },
+ {
+  "demand_id": "D-26AD007-TUI-EVEN-2026-27",
+  "student_id": "26AD007",
+  "fee_head": "TUITION",
+  "term": "EVEN-2026-27",
+  "amount": 90000,
+  "due_date": "2026-12-20"
+ },
+ {
+  "demand_id": "D-26AD007-TUI-ODD-2027-28",
+  "student_id": "26AD007",
+  "fee_head": "TUITION",
+  "term": "ODD-2027-28",
+  "amount": 90000,
+  "due_date": "2027-06-30"
+ },
+ {
+  "demand_id": "D-23ME005-TUI-EVEN-2026-27",
+  "student_id": "23ME005",
+  "fee_head": "TUITION",
+  "term": "EVEN-2026-27",
+  "amount": 65000,
+  "due_date": "2026-12-20"
+ },
+ {
+  "demand_id": "D-23AD008-TUI-EVEN-2026-27",
+  "student_id": "23AD008",
+  "fee_head": "TUITION",
+  "term": "EVEN-2026-27",
+  "amount": 90000,
+  "due_date": "2026-12-20"
+ },
+ {
+  "demand_id": "D-23AD008-HOS-EVEN-2026-27",
+  "student_id": "23AD008",
+  "fee_head": "HOSTEL",
+  "term": "EVEN-2026-27",
+  "amount": 45000,
+  "due_date": "2026-12-20"
+ },
+ {
+  "demand_id": "D-26IT011-TUI-EVEN-2026-27",
+  "student_id": "26IT011",
+  "fee_head": "TUITION",
+  "term": "EVEN-2026-27",
+  "amount": 80000,
+  "due_date": "2026-12-20"
+ },
+ {
+  "demand_id": "D-26IT011-TUI-ODD-2027-28",
+  "student_id": "26IT011",
+  "fee_head": "TUITION",
+  "term": "ODD-2027-28",
+  "amount": 80000,
+  "due_date": "2027-06-30"
+ },
+ {
+  "demand_id": "D-25CS010-TUI-EVEN-2026-27",
+  "student_id": "25CS010",
+  "fee_head": "TUITION",
+  "term": "EVEN-2026-27",
+  "amount": 85000,
+  "due_date": "2026-12-20"
+ },
+ {
+  "demand_id": "D-25CS010-TUI-ODD-2027-28",
+  "student_id": "25CS010",
+  "fee_head": "TUITION",
+  "term": "ODD-2027-28",
+  "amount": 85000,
+  "due_date": "2027-06-30"
+ },
+ {
+  "demand_id": "D-24IT010-TUI-EVEN-2026-27",
+  "student_id": "24IT010",
+  "fee_head": "TUITION",
+  "term": "EVEN-2026-27",
+  "amount": 80000,
+  "due_date": "2026-12-20"
+ },
+ {
+  "demand_id": "D-24IT010-TUI-ODD-2027-28",
+  "student_id": "24IT010",
+  "fee_head": "TUITION",
+  "term": "ODD-2027-28",
+  "amount": 80000,
+  "due_date": "2027-06-30"
+ },
+ {
+  "demand_id": "D-24IT010-HOS-EVEN-2026-27",
+  "student_id": "24IT010",
+  "fee_head": "HOSTEL",
+  "term": "EVEN-2026-27",
+  "amount": 45000,
+  "due_date": "2026-12-20"
+ },
+ {
+  "demand_id": "D-23CS007-TUI-EVEN-2026-27",
+  "student_id": "23CS007",
+  "fee_head": "TUITION",
+  "term": "EVEN-2026-27",
+  "amount": 85000,
+  "due_date": "2026-12-20"
+ },
+ {
+  "demand_id": "D-23CS007-HOS-EVEN-2026-27",
+  "student_id": "23CS007",
+  "fee_head": "HOSTEL",
+  "term": "EVEN-2026-27",
+  "amount": 45000,
+  "due_date": "2026-12-20"
+ },
+ {
+  "demand_id": "D-25CE014-TUI-EVEN-2026-27",
+  "student_id": "25CE014",
+  "fee_head": "TUITION",
+  "term": "EVEN-2026-27",
+  "amount": 60000,
+  "due_date": "2026-12-20"
+ },
+ {
+  "demand_id": "D-25CE014-TUI-ODD-2027-28",
+  "student_id": "25CE014",
+  "fee_head": "TUITION",
+  "term": "ODD-2027-28",
+  "amount": 60000,
+  "due_date": "2027-06-30"
+ },
+ {
+  "demand_id": "D-25CE014-HOS-EVEN-2026-27",
+  "student_id": "25CE014",
+  "fee_head": "HOSTEL",
+  "term": "EVEN-2026-27",
+  "amount": 45000,
+  "due_date": "2026-12-20"
+ },
+ {
+  "demand_id": "D-25ME012-TUI-EVEN-2026-27",
+  "student_id": "25ME012",
+  "fee_head": "TUITION",
+  "term": "EVEN-2026-27",
+  "amount": 65000,
+  "due_date": "2026-12-20"
+ },
+ {
+  "demand_id": "D-25ME012-TUI-ODD-2027-28",
+  "student_id": "25ME012",
+  "fee_head": "TUITION",
+  "term": "ODD-2027-28",
+  "amount": 65000,
+  "due_date": "2027-06-30"
+ },
+ {
+  "demand_id": "D-25ME012-HOS-EVEN-2026-27",
+  "student_id": "25ME012",
+  "fee_head": "HOSTEL",
+  "term": "EVEN-2026-27",
+  "amount": 45000,
+  "due_date": "2026-12-20"
+ },
+ {
+  "demand_id": "D-24IT011-TUI-EVEN-2026-27",
+  "student_id": "24IT011",
+  "fee_head": "TUITION",
+  "term": "EVEN-2026-27",
+  "amount": 80000,
+  "due_date": "2026-12-20"
+ },
+ {
+  "demand_id": "D-24IT011-TUI-ODD-2027-28",
+  "student_id": "24IT011",
+  "fee_head": "TUITION",
+  "term": "ODD-2027-28",
+  "amount": 80000,
+  "due_date": "2027-06-30"
+ },
+ {
+  "demand_id": "D-23EC012-TUI-EVEN-2026-27",
+  "student_id": "23EC012",
+  "fee_head": "TUITION",
+  "term": "EVEN-2026-27",
+  "amount": 75000,
+  "due_date": "2026-12-20"
+ },
+ {
+  "demand_id": "D-25CS011-TUI-EVEN-2026-27",
+  "student_id": "25CS011",
+  "fee_head": "TUITION",
+  "term": "EVEN-2026-27",
+  "amount": 85000,
+  "due_date": "2026-12-20"
+ },
+ {
+  "demand_id": "D-25CS011-TUI-ODD-2027-28",
+  "student_id": "25CS011",
+  "fee_head": "TUITION",
+  "term": "ODD-2027-28",
+  "amount": 85000,
+  "due_date": "2027-06-30"
+ },
+ {
+  "demand_id": "D-23EC013-TUI-EVEN-2026-27",
+  "student_id": "23EC013",
+  "fee_head": "TUITION",
+  "term": "EVEN-2026-27",
+  "amount": 75000,
+  "due_date": "2026-12-20"
+ },
+ {
+  "demand_id": "D-25CS012-TUI-EVEN-2026-27",
+  "student_id": "25CS012",
+  "fee_head": "TUITION",
+  "term": "EVEN-2026-27",
+  "amount": 85000,
+  "due_date": "2026-12-20"
+ },
+ {
+  "demand_id": "D-25CS012-TUI-ODD-2027-28",
+  "student_id": "25CS012",
+  "fee_head": "TUITION",
+  "term": "ODD-2027-28",
+  "amount": 85000,
+  "due_date": "2027-06-30"
+ },
+ {
+  "demand_id": "D-23CE009-TUI-EVEN-2026-27",
+  "student_id": "23CE009",
+  "fee_head": "TUITION",
+  "term": "EVEN-2026-27",
+  "amount": 60000,
+  "due_date": "2026-12-20"
+ },
+ {
+  "demand_id": "D-23CE009-HOS-EVEN-2026-27",
+  "student_id": "23CE009",
+  "fee_head": "HOSTEL",
+  "term": "EVEN-2026-27",
+  "amount": 45000,
+  "due_date": "2026-12-20"
+ },
+ {
+  "demand_id": "D-23ME006-TUI-EVEN-2026-27",
+  "student_id": "23ME006",
+  "fee_head": "TUITION",
+  "term": "EVEN-2026-27",
+  "amount": 65000,
+  "due_date": "2026-12-20"
+ },
+ {
+  "demand_id": "D-24ME007-TUI-EVEN-2026-27",
+  "student_id": "24ME007",
+  "fee_head": "TUITION",
+  "term": "EVEN-2026-27",
+  "amount": 65000,
+  "due_date": "2026-12-20"
+ },
+ {
+  "demand_id": "D-24ME007-TUI-ODD-2027-28",
+  "student_id": "24ME007",
+  "fee_head": "TUITION",
+  "term": "ODD-2027-28",
+  "amount": 65000,
+  "due_date": "2027-06-30"
+ },
+ {
+  "demand_id": "D-24IT012-TUI-EVEN-2026-27",
+  "student_id": "24IT012",
+  "fee_head": "TUITION",
+  "term": "EVEN-2026-27",
+  "amount": 80000,
+  "due_date": "2026-12-20"
+ },
+ {
+  "demand_id": "D-24IT012-TUI-ODD-2027-28",
+  "student_id": "24IT012",
+  "fee_head": "TUITION",
+  "term": "ODD-2027-28",
+  "amount": 80000,
+  "due_date": "2027-06-30"
+ },
+ {
+  "demand_id": "D-26EC012-TUI-EVEN-2026-27",
+  "student_id": "26EC012",
+  "fee_head": "TUITION",
+  "term": "EVEN-2026-27",
+  "amount": 75000,
+  "due_date": "2026-12-20"
+ },
+ {
+  "demand_id": "D-26EC012-TUI-ODD-2027-28",
+  "student_id": "26EC012",
+  "fee_head": "TUITION",
+  "term": "ODD-2027-28",
+  "amount": 75000,
+  "due_date": "2027-06-30"
+ },
+ {
+  "demand_id": "D-23CE010-TUI-EVEN-2026-27",
+  "student_id": "23CE010",
+  "fee_head": "TUITION",
+  "term": "EVEN-2026-27",
+  "amount": 60000,
+  "due_date": "2026-12-20"
+ },
+ {
+  "demand_id": "D-23CE010-HOS-EVEN-2026-27",
+  "student_id": "23CE010",
+  "fee_head": "HOSTEL",
+  "term": "EVEN-2026-27",
+  "amount": 45000,
+  "due_date": "2026-12-20"
+ },
+ {
+  "demand_id": "D-26ME014-TUI-EVEN-2026-27",
+  "student_id": "26ME014",
+  "fee_head": "TUITION",
+  "term": "EVEN-2026-27",
+  "amount": 65000,
+  "due_date": "2026-12-20"
+ },
+ {
+  "demand_id": "D-26ME014-TUI-ODD-2027-28",
+  "student_id": "26ME014",
+  "fee_head": "TUITION",
+  "term": "ODD-2027-28",
+  "amount": 65000,
+  "due_date": "2027-06-30"
+ },
+ {
+  "demand_id": "D-23IT006-TUI-EVEN-2026-27",
+  "student_id": "23IT006",
+  "fee_head": "TUITION",
+  "term": "EVEN-2026-27",
+  "amount": 80000,
+  "due_date": "2026-12-20"
+ },
+ {
+  "demand_id": "D-23IT006-HOS-EVEN-2026-27",
+  "student_id": "23IT006",
+  "fee_head": "HOSTEL",
+  "term": "EVEN-2026-27",
+  "amount": 45000,
+  "due_date": "2026-12-20"
+ },
+ {
+  "demand_id": "D-24CS007-TUI-EVEN-2026-27",
+  "student_id": "24CS007",
+  "fee_head": "TUITION",
+  "term": "EVEN-2026-27",
+  "amount": 85000,
+  "due_date": "2026-12-20"
+ },
+ {
+  "demand_id": "D-24CS007-TUI-ODD-2027-28",
+  "student_id": "24CS007",
+  "fee_head": "TUITION",
+  "term": "ODD-2027-28",
+  "amount": 85000,
+  "due_date": "2027-06-30"
+ },
+ {
+  "demand_id": "D-26IT012-TUI-EVEN-2026-27",
+  "student_id": "26IT012",
+  "fee_head": "TUITION",
+  "term": "EVEN-2026-27",
+  "amount": 80000,
+  "due_date": "2026-12-20"
+ },
+ {
+  "demand_id": "D-26IT012-TUI-ODD-2027-28",
+  "student_id": "26IT012",
+  "fee_head": "TUITION",
+  "term": "ODD-2027-28",
+  "amount": 80000,
+  "due_date": "2027-06-30"
+ },
+ {
+  "demand_id": "D-26IT012-HOS-EVEN-2026-27",
+  "student_id": "26IT012",
+  "fee_head": "HOSTEL",
+  "term": "EVEN-2026-27",
+  "amount": 45000,
+  "due_date": "2026-12-20"
+ },
+ {
+  "demand_id": "D-24IT013-TUI-EVEN-2026-27",
+  "student_id": "24IT013",
+  "fee_head": "TUITION",
+  "term": "EVEN-2026-27",
+  "amount": 80000,
+  "due_date": "2026-12-20"
+ },
+ {
+  "demand_id": "D-24IT013-TUI-ODD-2027-28",
+  "student_id": "24IT013",
+  "fee_head": "TUITION",
+  "term": "ODD-2027-28",
+  "amount": 80000,
+  "due_date": "2027-06-30"
+ },
+ {
+  "demand_id": "D-24ME008-TUI-EVEN-2026-27",
+  "student_id": "24ME008",
+  "fee_head": "TUITION",
+  "term": "EVEN-2026-27",
+  "amount": 65000,
+  "due_date": "2026-12-20"
+ },
+ {
+  "demand_id": "D-24ME008-TUI-ODD-2027-28",
+  "student_id": "24ME008",
+  "fee_head": "TUITION",
+  "term": "ODD-2027-28",
+  "amount": 65000,
+  "due_date": "2027-06-30"
+ },
+ {
+  "demand_id": "D-26EC013-TUI-EVEN-2026-27",
+  "student_id": "26EC013",
+  "fee_head": "TUITION",
+  "term": "EVEN-2026-27",
+  "amount": 75000,
+  "due_date": "2026-12-20"
+ },
+ {
+  "demand_id": "D-26EC013-TUI-ODD-2027-28",
+  "student_id": "26EC013",
+  "fee_head": "TUITION",
+  "term": "ODD-2027-28",
+  "amount": 75000,
+  "due_date": "2027-06-30"
+ },
+ {
+  "demand_id": "D-26ME015-TUI-EVEN-2026-27",
+  "student_id": "26ME015",
+  "fee_head": "TUITION",
+  "term": "EVEN-2026-27",
+  "amount": 65000,
+  "due_date": "2026-12-20"
+ },
+ {
+  "demand_id": "D-26ME015-TUI-ODD-2027-28",
+  "student_id": "26ME015",
+  "fee_head": "TUITION",
+  "term": "ODD-2027-28",
+  "amount": 65000,
+  "due_date": "2027-06-30"
+ },
+ {
+  "demand_id": "D-25CS013-TUI-EVEN-2026-27",
+  "student_id": "25CS013",
+  "fee_head": "TUITION",
+  "term": "EVEN-2026-27",
+  "amount": 85000,
+  "due_date": "2026-12-20"
+ },
+ {
+  "demand_id": "D-25CS013-TUI-ODD-2027-28",
+  "student_id": "25CS013",
+  "fee_head": "TUITION",
+  "term": "ODD-2027-28",
+  "amount": 85000,
+  "due_date": "2027-06-30"
+ },
+ {
+  "demand_id": "D-23AD009-TUI-EVEN-2026-27",
+  "student_id": "23AD009",
+  "fee_head": "TUITION",
+  "term": "EVEN-2026-27",
+  "amount": 90000,
+  "due_date": "2026-12-20"
+ },
+ {
+  "demand_id": "D-25CS014-TUI-EVEN-2026-27",
+  "student_id": "25CS014",
+  "fee_head": "TUITION",
+  "term": "EVEN-2026-27",
+  "amount": 85000,
+  "due_date": "2026-12-20"
+ },
+ {
+  "demand_id": "D-25CS014-TUI-ODD-2027-28",
+  "student_id": "25CS014",
+  "fee_head": "TUITION",
+  "term": "ODD-2027-28",
+  "amount": 85000,
+  "due_date": "2027-06-30"
+ },
+ {
+  "demand_id": "D-23CE011-TUI-EVEN-2026-27",
+  "student_id": "23CE011",
+  "fee_head": "TUITION",
+  "term": "EVEN-2026-27",
+  "amount": 60000,
+  "due_date": "2026-12-20"
+ },
+ {
+  "demand_id": "D-26EC014-TUI-EVEN-2026-27",
+  "student_id": "26EC014",
+  "fee_head": "TUITION",
+  "term": "EVEN-2026-27",
+  "amount": 75000,
+  "due_date": "2026-12-20"
+ },
+ {
+  "demand_id": "D-26EC014-TUI-ODD-2027-28",
+  "student_id": "26EC014",
+  "fee_head": "TUITION",
+  "term": "ODD-2027-28",
+  "amount": 75000,
+  "due_date": "2027-06-30"
+ },
+ {
+  "demand_id": "D-26CE015-TUI-EVEN-2026-27",
+  "student_id": "26CE015",
+  "fee_head": "TUITION",
+  "term": "EVEN-2026-27",
+  "amount": 60000,
+  "due_date": "2026-12-20"
+ },
+ {
+  "demand_id": "D-26CE015-TUI-ODD-2027-28",
+  "student_id": "26CE015",
+  "fee_head": "TUITION",
+  "term": "ODD-2027-28",
+  "amount": 60000,
+  "due_date": "2027-06-30"
+ },
+ {
+  "demand_id": "D-26EC014-HOS-EVEN-2026-27",
+  "student_id": "26EC014",
+  "fee_head": "HOSTEL",
+  "term": "EVEN-2026-27",
+  "amount": 45000,
+  "due_date": "2026-12-20"
+ },
+ {
+  "demand_id": "D-25CE015-TUI-EVEN-2026-27",
+  "student_id": "25CE015",
+  "fee_head": "TUITION",
+  "term": "EVEN-2026-27",
+  "amount": 60000,
+  "due_date": "2026-12-20"
+ },
+ {
+  "demand_id": "D-25CE015-TUI-ODD-2027-28",
+  "student_id": "25CE015",
+  "fee_head": "TUITION",
+  "term": "ODD-2027-28",
+  "amount": 60000,
+  "due_date": "2027-06-30"
+ },
+ {
+  "demand_id": "D-26CS011-TUI-EVEN-2026-27",
+  "student_id": "26CS011",
+  "fee_head": "TUITION",
+  "term": "EVEN-2026-27",
+  "amount": 85000,
+  "due_date": "2026-12-20"
+ },
+ {
+  "demand_id": "D-26CS011-TUI-ODD-2027-28",
+  "student_id": "26CS011",
+  "fee_head": "TUITION",
+  "term": "ODD-2027-28",
+  "amount": 85000,
+  "due_date": "2027-06-30"
+ },
+ {
+  "demand_id": "D-25AD015-TUI-EVEN-2026-27",
+  "student_id": "25AD015",
+  "fee_head": "TUITION",
+  "term": "EVEN-2026-27",
+  "amount": 90000,
+  "due_date": "2026-12-20"
+ },
+ {
+  "demand_id": "D-25AD015-TUI-ODD-2027-28",
+  "student_id": "25AD015",
+  "fee_head": "TUITION",
+  "term": "ODD-2027-28",
+  "amount": 90000,
+  "due_date": "2027-06-30"
+ },
+ {
+  "demand_id": "D-26IT013-TUI-EVEN-2026-27",
+  "student_id": "26IT013",
+  "fee_head": "TUITION",
+  "term": "EVEN-2026-27",
+  "amount": 80000,
+  "due_date": "2026-12-20"
+ },
+ {
+  "demand_id": "D-26IT013-TUI-ODD-2027-28",
+  "student_id": "26IT013",
+  "fee_head": "TUITION",
+  "term": "ODD-2027-28",
+  "amount": 80000,
+  "due_date": "2027-06-30"
+ },
+ {
+  "demand_id": "D-26AD008-TUI-EVEN-2026-27",
+  "student_id": "26AD008",
+  "fee_head": "TUITION",
+  "term": "EVEN-2026-27",
+  "amount": 90000,
+  "due_date": "2026-12-20"
+ },
+ {
+  "demand_id": "D-26AD008-TUI-ODD-2027-28",
+  "student_id": "26AD008",
+  "fee_head": "TUITION",
+  "term": "ODD-2027-28",
+  "amount": 90000,
+  "due_date": "2027-06-30"
+ },
+ {
+  "demand_id": "D-26AD008-HOS-EVEN-2026-27",
+  "student_id": "26AD008",
+  "fee_head": "HOSTEL",
+  "term": "EVEN-2026-27",
+  "amount": 45000,
+  "due_date": "2026-12-20"
+ },
+ {
+  "demand_id": "D-26ME016-TUI-EVEN-2026-27",
+  "student_id": "26ME016",
+  "fee_head": "TUITION",
+  "term": "EVEN-2026-27",
+  "amount": 65000,
+  "due_date": "2026-12-20"
+ },
+ {
+  "demand_id": "D-26ME016-TUI-ODD-2027-28",
+  "student_id": "26ME016",
+  "fee_head": "TUITION",
+  "term": "ODD-2027-28",
+  "amount": 65000,
+  "due_date": "2027-06-30"
+ },
+ {
+  "demand_id": "D-24CS008-TUI-EVEN-2026-27",
+  "student_id": "24CS008",
+  "fee_head": "TUITION",
+  "term": "EVEN-2026-27",
+  "amount": 85000,
+  "due_date": "2026-12-20"
+ },
+ {
+  "demand_id": "D-24CS008-TUI-ODD-2027-28",
+  "student_id": "24CS008",
+  "fee_head": "TUITION",
+  "term": "ODD-2027-28",
+  "amount": 85000,
+  "due_date": "2027-06-30"
+ },
+ {
+  "demand_id": "D-26CE014-TUI-EVEN-2026-27",
+  "student_id": "26CE014",
+  "fee_head": "TUITION",
+  "term": "EVEN-2026-27",
+  "amount": 60000,
+  "due_date": "2026-12-20"
+ },
+ {
+  "demand_id": "D-26CE014-TUI-ODD-2027-28",
+  "student_id": "26CE014",
+  "fee_head": "TUITION",
+  "term": "ODD-2027-28",
+  "amount": 60000,
+  "due_date": "2027-06-30"
+ },
+ {
+  "demand_id": "D-26CE014-HOS-EVEN-2026-27",
+  "student_id": "26CE014",
+  "fee_head": "HOSTEL",
+  "term": "EVEN-2026-27",
+  "amount": 45000,
+  "due_date": "2026-12-20"
+ },
+ {
+  "demand_id": "D-24EC005-TUI-EVEN-2026-27",
+  "student_id": "24EC005",
+  "fee_head": "TUITION",
+  "term": "EVEN-2026-27",
+  "amount": 75000,
+  "due_date": "2026-12-20"
+ },
+ {
+  "demand_id": "D-24EC005-TUI-ODD-2027-28",
+  "student_id": "24EC005",
+  "fee_head": "TUITION",
+  "term": "ODD-2027-28",
+  "amount": 75000,
+  "due_date": "2027-06-30"
+ },
+ {
+  "demand_id": "D-24ME009-TUI-EVEN-2026-27",
+  "student_id": "24ME009",
+  "fee_head": "TUITION",
+  "term": "EVEN-2026-27",
+  "amount": 65000,
+  "due_date": "2026-12-20"
+ },
+ {
+  "demand_id": "D-24ME009-TUI-ODD-2027-28",
+  "student_id": "24ME009",
+  "fee_head": "TUITION",
+  "term": "ODD-2027-28",
+  "amount": 65000,
+  "due_date": "2027-06-30"
+ },
+ {
+  "demand_id": "D-26CE016-TUI-EVEN-2026-27",
+  "student_id": "26CE016",
+  "fee_head": "TUITION",
+  "term": "EVEN-2026-27",
+  "amount": 60000,
+  "due_date": "2026-12-20"
+ },
+ {
+  "demand_id": "D-26CE016-TUI-ODD-2027-28",
+  "student_id": "26CE016",
+  "fee_head": "TUITION",
+  "term": "ODD-2027-28",
+  "amount": 60000,
+  "due_date": "2027-06-30"
+ },
+ {
+  "demand_id": "D-24ME009-HOS-EVEN-2026-27",
+  "student_id": "24ME009",
+  "fee_head": "HOSTEL",
+  "term": "EVEN-2026-27",
+  "amount": 45000,
+  "due_date": "2026-12-20"
+ },
+ {
+  "demand_id": "D-23IT007-TUI-EVEN-2026-27",
+  "student_id": "23IT007",
+  "fee_head": "TUITION",
+  "term": "EVEN-2026-27",
+  "amount": 80000,
+  "due_date": "2026-12-20"
+ },
+ {
+  "demand_id": "D-24CE014-TUI-EVEN-2026-27",
+  "student_id": "24CE014",
+  "fee_head": "TUITION",
+  "term": "EVEN-2026-27",
+  "amount": 60000,
+  "due_date": "2026-12-20"
+ },
+ {
+  "demand_id": "D-24CE014-TUI-ODD-2027-28",
+  "student_id": "24CE014",
+  "fee_head": "TUITION",
+  "term": "ODD-2027-28",
+  "amount": 60000,
+  "due_date": "2027-06-30"
+ },
+ {
+  "demand_id": "D-23ME007-TUI-EVEN-2026-27",
+  "student_id": "23ME007",
+  "fee_head": "TUITION",
+  "term": "EVEN-2026-27",
+  "amount": 65000,
+  "due_date": "2026-12-20"
+ },
+ {
+  "demand_id": "D-23CS008-TUI-EVEN-2026-27",
+  "student_id": "23CS008",
+  "fee_head": "TUITION",
+  "term": "EVEN-2026-27",
+  "amount": 85000,
+  "due_date": "2026-12-20"
+ }
+]
